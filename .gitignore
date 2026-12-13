@@ -1,0 +1,8 @@
+.tools/
+lean/.lake/
+.DS_Store
+__pycache__/
+report/*.aux
+report/*.out
+report/*.log
+report/*.toc

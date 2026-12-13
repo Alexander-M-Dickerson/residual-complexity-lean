@@ -1,0 +1,9 @@
+# Verification evidence
+
+The [build record](build.log) and [toolchain output](toolchain.log) identify the Windows run. [kernel.log](kernel.log) starts with the imported public namespace inventory, declaration kinds and Lean expression hashes. Printed types and transitive axiom results follow. Ordinary intermediate theorems count toward the 141. There are 21 definitions and 18 additional local instance and automatically generated equation or congruence declarations. The runner checks all 180 entries. The expression hash is a comparison aid. The source files and their SHA-256 hashes identify the exact syntax.
+
+[verification.json](verification.json) records the nine dependency revisions, per-file complete diagnostics, importer counts, independent language-server axiom output and positive and negative controls. The Lean server was local. The source scanner flags local notation for Euclidean space and local aliases of the existing continuous norm instance for matrix entries. These are distinct from compiler warnings. The axiom comparisons allow any subset of propext, Classical.choice and Quot.sound, including the empty set.
+
+The ordinary [runner](../lean/Recheck.lean) uses Lean directly. It compares output after whitespace normalization. For an additional offline consistency check with Python 3.10 or later, run `python -B check.py` at the extracted root. This checks the saved records and regenerates the reader in memory for comparison. It does not execute Lean.
+
+The trusted inputs include the local toolchain and its kernel, the pinned imports, the executable checks and the correspondence between the paper and the formal statements. Dependency revisions are checked at Git HEAD. Use clean packages for independent verification. The file check cannot detect changes to installed dependencies or to the compiler.

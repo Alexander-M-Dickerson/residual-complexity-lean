@@ -1,0 +1,2918 @@
+[
+  {
+    "name": "ResidualComplexity.realize_predictor_space",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 18,
+    "last": 36,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "aa417c3aec3f4b354ae18c038a6ea509444a821e57fee1980009ee4e41d2634e",
+    "type_hash": "1323719134",
+    "printed": "ResidualComplexity.realize_predictor_space.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (H : Matrix ι ι ℝ)\n  (hH : IsUnit H) (U : Submodule ℝ (EuclideanSpace ℝ ι)) (hU : Module.finrank ℝ ↥U = k) :\n  ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ (Matrix.toEuclideanLin (H * V)).range = U",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.transformed_directions_injective",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 39,
+    "last": 47,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "e6d74cbed1fd53c2648310cc2e79937abd26447fc72ead9b1ecd283c87c30fc4",
+    "type_hash": "2451491864",
+    "printed": "ResidualComplexity.transformed_directions_injective.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}\n  (H : Matrix ι ι ℝ) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ) (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :\n  Function.Injective ⇑(Matrix.toEuclideanLin (H * V))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.trace_eigenspace",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 52,
+    "last": 59,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "7ab06ec942b95153f78e87f05a5ea36d4e73a589de7090a91e641a752a6ac09e",
+    "type_hash": "2623640372",
+    "printed": "ResidualComplexity.trace_eigenspace.{u_1, u_3} {ι : Type u_1} [Fintype ι] {α : Type u_3} [Fintype α] [DecidableEq α]\n  [DecidableEq (EuclideanSpace ℝ ι)] (T : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι)\n  (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ) (heig : ∀ (i : α), T (b i) = a i • b i) (J : Finset α)\n  (U : Submodule ℝ (EuclideanSpace ℝ ι)) (hU : U = Submodule.span ℝ ↑(Finset.image (⇑b) J)) :\n  (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (T ∘ₗ ↑U.starProjection) = ∑ i ∈ J, a i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare_maximum_of_trace",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 63,
+    "last": 102,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "53a331bc8f3cc43ef2d46a20aa94769a476c69f8ba1270fd615203cd8af0c1df",
+    "type_hash": "2828306790",
+    "printed": "ResidualComplexity.simpleShare_maximum_of_trace.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}\n  (H : Matrix ι ι ℝ) (hH : IsUnit H) (T : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι) (hT : T.IsSymmetric)\n  (hpos : ∀ (x : EuclideanSpace ℝ ι), 0 ≤ inner ℝ x (T x)) (htr : 0 < (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (s : Matrix ι (Fin k) ℝ → ℝ)\n  (hs :\n    ∀ (V : Matrix ι (Fin k) ℝ),\n      s V =\n        (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (T ∘ₗ ↑(Matrix.toEuclideanLin (H * V)).range.starProjection) /\n          (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T) :\n  IsGreatest {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ s V = r}\n    ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.trace_euclidean",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 105,
+    "last": 107,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "415fa388d11a1d2e19556f29bc04b2ba5af6597fc7abb8a8ef7246b9810f7fc3",
+    "type_hash": "3602989789",
+    "printed": "ResidualComplexity.trace_euclidean.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι ℝ) :\n  (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (Matrix.toEuclideanLin A) = A.trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.expected_transformed_inner",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 113,
+    "last": 132,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "29abdabcd2b9b6512670bc9851ba50a91d95ad57dc573c0f352e3e011124b3c2",
+    "type_hash": "3420694707",
+    "printed": "ResidualComplexity.expected_transformed_inner.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ)\n  (L : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι) :\n  ∫ (ω : X), inner ℝ (L (WithLp.toLp 2 (H.mulVec (β ω)))) (WithLp.toLp 2 (H.mulVec (β ω))) ∂μ =\n    (LinearMap.trace ℝ (EuclideanSpace ℝ ι))\n      (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose) ∘ₗ L)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare",
+    "kind": "def",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 136,
+    "last": 140,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "90ce812d60783252833af5313c3b7f500a8d1eca8f0cbb3b8fef8b941498c4c3",
+    "type_hash": "197980030",
+    "printed": "ResidualComplexity.simpleShare.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X] {k : ℕ}\n  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare_eq_trace",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 143,
+    "last": 161,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "9f244931b16af17c73c5a59696b3639554dd5eb4ddfd4f166590e66aebc2285c",
+    "type_hash": "2687285039",
+    "printed": "ResidualComplexity.simpleShare_eq_trace.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ)\n  (V : Matrix ι (Fin k) ℝ) :\n  ResidualComplexity.simpleShare μ β H V =\n    (LinearMap.trace ℝ (EuclideanSpace ℝ ι))\n        (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose) ∘ₗ\n          ↑(Matrix.toEuclideanLin (H * V)).range.starProjection) /\n      (LinearMap.trace ℝ (EuclideanSpace ℝ ι))\n        (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.predictive_content_posSemidef",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 165,
+    "last": 194,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "d7e6ead7177f8406a74fb5d3a22808f5b426ce537634232f4a9a8b01bcafe9e1",
+    "type_hash": "3213843446",
+    "printed": "ResidualComplexity.predictive_content_posSemidef.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) :\n  (H * ResidualComplexity.secondMoment μ β * H.transpose).PosSemidef",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare_maximum",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 198,
+    "last": 217,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "10398c4d7087e8912dec79cfd80e461da19ffaca4f24c47416e2a3025bd1844d",
+    "type_hash": "2598331595",
+    "printed": "ResidualComplexity.simpleShare_maximum.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :\n  let T := Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose);\n  have hT := ⋯;\n  IsGreatest {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ ResidualComplexity.simpleShare μ β H V = r}\n    ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare_eigenspace",
+    "kind": "theorem",
+    "module": "Approximation",
+    "file": "ResidualComplexity/Approximation.lean",
+    "line": 221,
+    "last": 239,
+    "source_sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+    "code_sha256": "f859637d63fbf5148cf193c873253985f8703233f496b701ca7c91d3f7579294",
+    "type_hash": "579478575",
+    "printed": "ResidualComplexity.simpleShare_eigenspace.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} [DecidableEq (EuclideanSpace ℝ ι)] {α : Type u_3} [Fintype α] [DecidableEq α]\n  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ)\n  (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ)\n  (heig : ∀ (i : α), (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose)) (b i) = a i • b i)\n  (J : Finset α) (hU : (Matrix.toEuclideanLin (H * V)).range = Submodule.span ℝ ↑(Finset.image (⇑b) J))\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) :\n  ResidualComplexity.simpleShare μ β H V =\n      (∑ i ∈ J, a i) / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace ∧\n    0 < ∫ (ω : X), ‖WithLp.toLp 2 (H.mulVec (β ω))‖ ^ 2 ∂μ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.predictor_gram_invertible",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 15,
+    "last": 22,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "c855ffb3502eeb3c25a763f42e693c52372fdb581d980b02329a616b1edb58b8",
+    "type_hash": "2027482582",
+    "printed": "ResidualComplexity.predictor_gram_invertible.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}\n  (A : Matrix ι (Fin k) ℝ) (hA : Function.Injective ⇑(Matrix.toEuclideanLin A)) : IsUnit (A.transpose * A)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ols_projection",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 26,
+    "last": 41,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "3ee496ef00c43ba2ce995f820f5ba46b89891304d93b2a618d6b8dabf23c5c8b",
+    "type_hash": "4054326885",
+    "printed": "ResidualComplexity.ols_projection.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (A : Matrix ι (Fin k) ℝ)\n  (hA : Function.Injective ⇑(Matrix.toEuclideanLin A)) (x : ι → ℝ) :\n  (Matrix.toEuclideanLin A).range.starProjection (WithLp.toLp 2 x) =\n    WithLp.toLp 2 (A.mulVec ((A.transpose * A)⁻¹.mulVec (A.transpose.mulVec x)))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ols_captured_variance",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 45,
+    "last": 60,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "fd487366473cdaddc0630c56bf3f24f004aed842ea4cdfd19e565999e464c18e",
+    "type_hash": "2753396592",
+    "printed": "ResidualComplexity.ols_captured_variance.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (Ψ H : Matrix ι ι ℝ)\n  (hΨ : H.transpose * H = Ψ) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (b : ι → ℝ) :\n  ‖(Matrix.toEuclideanLin (H * V)).range.starProjection (WithLp.toLp 2 (H.mulVec b))‖ ^ 2 =\n    b ⬝ᵥ (Ψ * V * (V.transpose * Ψ * V)⁻¹ * V.transpose * Ψ).mulVec b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.predictive_spectrum_invariant",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 65,
+    "last": 78,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "fc14a9e1274b15e257399dd6af04c46cca49111fc6b214b0f2693980d809adbe",
+    "type_hash": "4059073360",
+    "printed": "ResidualComplexity.predictive_spectrum_invariant.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]\n  (H G M B : Matrix ι ι ℝ) (hM : IsUnit M) (hG : G.transpose * G = M.transpose * (H.transpose * H) * M)\n  (hOld : (H * B * H.transpose).IsHermitian) (hNew : (G * (M⁻¹ * B * M⁻¹.transpose) * G.transpose).IsHermitian) :\n  hNew.eigenvalues = hOld.eigenvalues",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.signal_energy",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 85,
+    "last": 97,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "295b6586272b0173a2e5dad9f2f521f0482bd1a0aaa22e74cdca40a9adc434da",
+    "type_hash": "4018327919",
+    "printed": "ResidualComplexity.signal_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)\n  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)\n  (hH : H.transpose * H = ResidualComplexity.secondMoment ν S) (w : ι → ℝ) :\n  ∫ (x : X), (S x ⬝ᵥ w) ^ 2 ∂ν = ‖WithLp.toLp 2 (H.mulVec w)‖ ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.populationSlope",
+    "kind": "def",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 100,
+    "last": 102,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "2a869441e25291f957d760ef2020cf680968708c7479a9d5ace125a510c0ca58",
+    "type_hash": "1022173888",
+    "printed": "ResidualComplexity.populationSlope.{u_1} {ι : Type u_1} [Fintype ι] {k : ℕ} (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ)\n  (b : ι → ℝ) : Fin k → ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.populationSlope_minimizes",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 106,
+    "last": 122,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "c7d84af8dd9ca237ef526e2f83a890627321e2b2c21aaeef707c629a200c2794",
+    "type_hash": "25402089",
+    "printed": "ResidualComplexity.populationSlope_minimizes.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)\n  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)\n  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (b : ι → ℝ) (c : Fin k → ℝ) :\n  ∫ (x : X), (S x ⬝ᵥ b - S x ⬝ᵥ V.mulVec (ResidualComplexity.populationSlope H V b)) ^ 2 ∂ν ≤\n    ∫ (x : X), (S x ⬝ᵥ b - S x ⬝ᵥ V.mulVec c) ^ 2 ∂ν",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.simpleShare_eq_population",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 126,
+    "last": 137,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "dc4d60958a90b2b4e91aaf95475200a25a402b574eb31ee2cb35678318d88488",
+    "type_hash": "1663834193",
+    "printed": "ResidualComplexity.simpleShare_eq_population.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)\n  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)\n  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) {Y : Type u_3} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)\n  (β : Y → ι → ℝ) :\n  ResidualComplexity.simpleShare μ β H V =\n    (∫ (ω : Y), ∫ (x : X), (S x ⬝ᵥ V.mulVec (ResidualComplexity.populationSlope H V (β ω))) ^ 2 ∂ν ∂μ) /\n      ∫ (ω : Y), ∫ (x : X), (S x ⬝ᵥ β ω) ^ 2 ∂ν ∂μ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.covariance_factor_exists",
+    "kind": "theorem",
+    "module": "ApproximationOLS",
+    "file": "ResidualComplexity/ApproximationOLS.lean",
+    "line": 142,
+    "last": 149,
+    "source_sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+    "code_sha256": "eb90f0a4ec6d894aee3267bdab82c73fd24cff2d522bd69d16cbcd45da0c7d4c",
+    "type_hash": "3955606451",
+    "printed": "ResidualComplexity.covariance_factor_exists.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (Ψ : Matrix ι ι ℝ)\n  (hΨ : Ψ.PosDef) : ∃ H, H.PosDef ∧ IsUnit H ∧ H.transpose = H ∧ H.transpose * H = Ψ ∧ H * H.transpose = Ψ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.BoundaryChecks.singularCov",
+    "kind": "def",
+    "module": "BoundaryChecks",
+    "file": "ResidualComplexity/BoundaryChecks.lean",
+    "line": 13,
+    "last": 13,
+    "source_sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+    "code_sha256": "fa76e81c9702524d59e4c1082e0a4171d040c64b0ce916bc1fd52dc16bd451cb",
+    "type_hash": "2344372637",
+    "printed": "ResidualComplexity.BoundaryChecks.singularCov : Matrix (Fin 2) (Fin 2) ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.BoundaryChecks.singularCov_psd",
+    "kind": "theorem",
+    "module": "BoundaryChecks",
+    "file": "ResidualComplexity/BoundaryChecks.lean",
+    "line": 15,
+    "last": 18,
+    "source_sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+    "code_sha256": "0e55b50e50c3f8e605176947ae8a5d245a1a2a0290e4449db5d50c4f222ffae6",
+    "type_hash": "2911464446",
+    "printed": "ResidualComplexity.BoundaryChecks.singularCov_psd : ResidualComplexity.BoundaryChecks.singularCov.PosSemidef",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.BoundaryChecks.singular_finite_sharpe",
+    "kind": "theorem",
+    "module": "BoundaryChecks",
+    "file": "ResidualComplexity/BoundaryChecks.lean",
+    "line": 21,
+    "last": 23,
+    "source_sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+    "code_sha256": "1fb127423028dd9f800f0c82d84480cad33a6b96bbd6e103f0895d82eca3e81e",
+    "type_hash": "1553478842",
+    "printed": "ResidualComplexity.BoundaryChecks.singular_finite_sharpe :\n  ResidualComplexity.AllPortfolioSharpeBound ![1, 0] ResidualComplexity.BoundaryChecks.singularCov 1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.BoundaryChecks.singular_premium_bound",
+    "kind": "theorem",
+    "module": "BoundaryChecks",
+    "file": "ResidualComplexity/BoundaryChecks.lean",
+    "line": 26,
+    "last": 30,
+    "source_sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+    "code_sha256": "a3c99c7a848c13a4e2cfd0c76dc5b2ee6f7d620d53abcdc4a6e9d4df9d4ff65a",
+    "type_hash": "3922333672",
+    "printed": "ResidualComplexity.BoundaryChecks.singular_premium_bound : 1 ≤ ResidualComplexity.largestEigenvalue ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.BoundaryChecks.null_direction_arbitrage",
+    "kind": "theorem",
+    "module": "BoundaryChecks",
+    "file": "ResidualComplexity/BoundaryChecks.lean",
+    "line": 33,
+    "last": 39,
+    "source_sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+    "code_sha256": "42c8c605990bd4c6fa0539b4ce99b670ff5cb939479ae064105af15007d385b7",
+    "type_hash": "2340921535",
+    "printed": "ResidualComplexity.BoundaryChecks.null_direction_arbitrage (B : ℝ) :\n  ¬ResidualComplexity.AllPortfolioSharpeBound ![0, 1] ResidualComplexity.BoundaryChecks.singularCov B",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.intercept",
+    "kind": "def",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 18,
+    "last": 19,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "17780e1a2c12c8a553e64278a6ce4804c5d94c934c707ae57ee8b56b0282b561",
+    "type_hash": "877319463",
+    "printed": "ResidualComplexity.intercept.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure P] : ↥(MeasureTheory.Lp ℝ 2 P)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centeredL2",
+    "kind": "def",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 22,
+    "last": 23,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "038024a106bf4036e63ad9aa7f51d4ec37d538751b0b89ef88471172d75371b5",
+    "type_hash": "3455661434",
+    "printed": "ResidualComplexity.centeredL2.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) : ↥(MeasureTheory.Lp ℝ 2 P)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centeredL2_ae",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 25,
+    "last": 32,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "506a2bfbb044e182d33c49a0edf6c186b9f2c458d8bf6a58c3eb8f4ca4ccffc7",
+    "type_hash": "3127437180",
+    "printed": "ResidualComplexity.centeredL2_ae.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :\n  ↑↑(ResidualComplexity.centeredL2 hX) =ᵐ[P] fun ω => X ω - ∫ (z : Ω), X z ∂P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centered_inner",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 34,
+    "last": 39,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "fd460154193fef70c133a84011fb70e3c26d008a85aadcc3cb4af611c9c76e10",
+    "type_hash": "1317884160",
+    "printed": "ResidualComplexity.centered_inner.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X Y : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P)\n  (hY : MeasureTheory.MemLp Y 2 P) :\n  inner ℝ (ResidualComplexity.centeredL2 hX) (ResidualComplexity.centeredL2 hY) = ProbabilityTheory.covariance X Y P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centered_norm_sq",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 41,
+    "last": 43,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "eac6fe3f17cd0252a4577418f0a14b25ad39c5181380d20e3765bc558050a765",
+    "type_hash": "2654239537",
+    "printed": "ResidualComplexity.centered_norm_sq.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :\n  ‖ResidualComplexity.centeredL2 hX‖ ^ 2 = ProbabilityTheory.variance X P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.intercept_inner",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 45,
+    "last": 50,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "974023b66358255cf1afc842cd95985c890e0bd8d8c7566cff7142ea5e682b29",
+    "type_hash": "3316115688",
+    "printed": "ResidualComplexity.intercept_inner.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] (x : ↥(MeasureTheory.Lp ℝ 2 P)) :\n  inner ℝ (ResidualComplexity.intercept P) x = ∫ (ω : Ω), ↑↑x ω ∂P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.regressionFit",
+    "kind": "def",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 53,
+    "last": 58,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "a474ce8f09dbee5dd8600a877d7e7988d20c8728cd47d31eca55bf531c889791",
+    "type_hash": "4146706595",
+    "printed": "ResidualComplexity.regressionFit.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P) : ↥(MeasureTheory.Lp ℝ 2 P)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centered_gram",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 61,
+    "last": 63,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "33b77c3e5b78268c89e319715e4bfbec32313e2cb212818cb9df96e99e1fdc95",
+    "type_hash": "2694733260",
+    "printed": "ResidualComplexity.centered_gram.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {S : ι → Ω → ℝ}\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (i j : ι) :\n  Matrix.gram ℝ (fun k => ResidualComplexity.centeredL2 ⋯) i j = ProbabilityTheory.covariance (S i) (S j) P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.centered_regression",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 67,
+    "last": 87,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "1a5287568c71298274bb0118ac116a93f954813ac33e969b17b55e3e434580e0",
+    "type_hash": "2443811050",
+    "printed": "ResidualComplexity.centered_regression.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P) :\n  let A := insert (ResidualComplexity.intercept P) (Set.range fun i => MeasureTheory.MemLp.toLp (S i) ⋯);\n  (Submodule.span ℝ A).starProjection (ResidualComplexity.centeredL2 hY) = ResidualComplexity.centeredL2 ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.population_redundancy",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 91,
+    "last": 113,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "78b466ee827a091d34aa55a0255b766859bbe55a10abcc70d0ddd21ceaf08437",
+    "type_hash": "3009891891",
+    "printed": "ResidualComplexity.population_redundancy.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  [DecidableEq ι] [Nonempty ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)\n  (hy : 0 < ProbabilityTheory.variance Y P) :\n  have L := ResidualComplexity.largestEigenvalue ⋯;\n  have R2 := ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P;\n  ∑ i, ProbabilityTheory.covariance (S i) Y P ^ 2 / ProbabilityTheory.variance Y P ≤ L * R2 ∧ L * R2 ≤ L",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.standardized_share",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 117,
+    "last": 123,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "6855088f1f01b4e2d5256fd61757e768d41cf82428019c9fd30ed03c74d01483",
+    "type_hash": "3690093074",
+    "printed": "ResidualComplexity.standardized_share.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X Y : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) (hY : MeasureTheory.MemLp Y 2 P)\n  (hx : ProbabilityTheory.variance X P = 1) :\n  ‖(ℝ ∙ ResidualComplexity.centeredL2 hX).starProjection (ResidualComplexity.centeredL2 hY)‖ ^ 2 /\n      ProbabilityTheory.variance Y P =\n    ProbabilityTheory.covariance X Y P ^ 2 / ProbabilityTheory.variance Y P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.signal_count",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 127,
+    "last": 148,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "9b02ffab5f61375e65cc4953756966ee178e3b0fc0ec5f01e5f2ebdae41b1d4e",
+    "type_hash": "1583463253",
+    "printed": "ResidualComplexity.signal_count.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  [DecidableEq ι] [Nonempty ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)\n  (hy : 0 < ProbabilityTheory.variance Y P) (hunit : ∀ (i : ι), ProbabilityTheory.variance (S i) P = 1) (θ L : ℝ)\n  (hθ : 0 < θ) (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L)\n  (hp : 0 < ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P)\n  (s : Finset ι)\n  (hs :\n    ∀ i ∈ s,\n      θ * (ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P) ≤\n        ‖(ℝ ∙ ResidualComplexity.centeredL2 ⋯).starProjection (ResidualComplexity.centeredL2 hY)‖ ^ 2 /\n          ProbabilityTheory.variance Y P) :\n  ↑s.card ≤ L / θ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.pricing_kernel_bound",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 152,
+    "last": 172,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "0e2ceb9a3355f5145d63b085a85a7958abdc59175cb149de8fd68e0af8dda26a",
+    "type_hash": "4074559749",
+    "printed": "ResidualComplexity.pricing_kernel_bound.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hX : MeasureTheory.MemLp X 2 P) (hx : ∫ (ω : Ω), X ω ∂P ≠ 0)\n  (hprice : ∀ (i : ι), ∫ (ω : Ω), X ω * S i ω ∂P = 0) :\n  ResidualComplexity.AllPortfolioSharpeBound (fun i => ∫ (ω : Ω), S i ω ∂P)\n    (Matrix.gram ℝ fun i => ResidualComplexity.centeredL2 ⋯) (ProbabilityTheory.variance X P / (∫ (ω : Ω), X ω ∂P) ^ 2)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.portfolio_moments",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 176,
+    "last": 187,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "eaa21c4ba15dd3ecdffe8df7ca65f25adc6905a9ea9e6518f9295c8ca119deb1",
+    "type_hash": "518674059",
+    "printed": "ResidualComplexity.portfolio_moments.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {S : ι → Ω → ℝ} [Fintype ι]\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (w : ι → ℝ) :\n  (∫ (ω : Ω), ∑ i, w i * S i ω ∂P = w ⬝ᵥ fun i => ∫ (ω : Ω), S i ω ∂P) ∧\n    ProbabilityTheory.variance (fun ω => ∑ i, w i * S i ω) P =\n      w ⬝ᵥ (Matrix.gram ℝ fun i => ResidualComplexity.centeredL2 ⋯).mulVec w",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.centered_orthogonal_intercept",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 189,
+    "last": 193,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "e88b36a88a2708f4947cf20273400d78f3c5654bc3f8687b80ce940979e5dcba",
+    "type_hash": "3797486226",
+    "printed": "ResidualComplexity.centered_orthogonal_intercept.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :\n  inner ℝ (ResidualComplexity.intercept P) (ResidualComplexity.centeredL2 hX) = 0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.orthogonal_shares",
+    "kind": "theorem",
+    "module": "Centered",
+    "file": "ResidualComplexity/Centered.lean",
+    "line": 197,
+    "last": 236,
+    "source_sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+    "code_sha256": "3c4947f820a6b07add612c8f503c841ad911e88acdc1625d489bd7da16a229d6",
+    "type_hash": "1625064136",
+    "printed": "ResidualComplexity.orthogonal_shares.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]\n  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]\n  [DecidableEq ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)\n  (hcov : ∀ (i j : ι), ProbabilityTheory.covariance (S i) (S j) P = if i = j then 1 else 0) :\n  ∑ i, ProbabilityTheory.covariance (S i) Y P ^ 2 / ProbabilityTheory.variance Y P =\n    ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.modelShares",
+    "kind": "def",
+    "module": "Corollary",
+    "file": "ResidualComplexity/Corollary.lean",
+    "line": 18,
+    "last": 20,
+    "source_sha256": "837f9f60116ae1126352762611ba9ec1000774a62514b78fb32859fe1447fa32",
+    "code_sha256": "87a9d9c7604de2b9bb88aac47847ef584503335e7286f4ed3d49c95f0d7de1c4",
+    "type_hash": "3753657362",
+    "printed": "ResidualComplexity.modelShares.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]\n  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ) (H : Matrix ι ι ℝ) (k : ℕ) : Set ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.isotropic_maximum",
+    "kind": "theorem",
+    "module": "Corollary",
+    "file": "ResidualComplexity/Corollary.lean",
+    "line": 23,
+    "last": 43,
+    "source_sha256": "837f9f60116ae1126352762611ba9ec1000774a62514b78fb32859fe1447fa32",
+    "code_sha256": "416eae0363a6fcd89fd58486165164a3489a9b6546ada1d8c1e23b4f068ce9e7",
+    "type_hash": "739932445",
+    "printed": "ResidualComplexity.isotropic_maximum.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hroot : H * H.transpose = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)\n  (prior : ResidualComplexity.secondMoment μ β = c • 1) (k : ℕ) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :\n  have hT := ⋯;\n  IsGreatest (ResidualComplexity.modelShares μ β H k) ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / Ψ.trace)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.isotropic_bounds",
+    "kind": "theorem",
+    "module": "Corollary",
+    "file": "ResidualComplexity/Corollary.lean",
+    "line": 46,
+    "last": 87,
+    "source_sha256": "837f9f60116ae1126352762611ba9ec1000774a62514b78fb32859fe1447fa32",
+    "code_sha256": "35f1cfd8548302c393a0e1d8e2662b923104204894a69c7b6b1b3c6112323488",
+    "type_hash": "2045313587",
+    "printed": "ResidualComplexity.isotropic_bounds.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hroot : H * H.transpose = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)\n  (prior : ResidualComplexity.secondMoment μ β = c • 1) (k : ℕ) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (L : ℝ)\n  (hL : ∀ (i : ι), ⋯.eigenvalues i ≤ L) :\n  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧ sSup (ResidualComplexity.modelShares μ β H k) ≤ ↑k * L / Ψ.trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.isotropic_limit",
+    "kind": "theorem",
+    "module": "Corollary",
+    "file": "ResidualComplexity/Corollary.lean",
+    "line": 91,
+    "last": 106,
+    "source_sha256": "837f9f60116ae1126352762611ba9ec1000774a62514b78fb32859fe1447fa32",
+    "code_sha256": "7e667f4b9de84e6ee3acc6c4497325514a2e97e37696d41519e14f2e8aeeb0ce",
+    "type_hash": "943356890",
+    "printed": "ResidualComplexity.isotropic_limit.{u_2} {X : Type u_2} [MeasurableSpace X] (P K : ℕ → ℕ)\n  (μ : ℕ → MeasureTheory.Measure X) (β : (n : ℕ) → X → Fin (P n) → ℝ) (H Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)\n  (b : ℕ → ℝ) (L m : ℝ) (hL : 0 ≤ L) (hm : 0 < m) (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))\n  (h :\n    ∀ᶠ (n : ℕ) in Filter.atTop,\n      0 < P n ∧\n        K n ≤ P n ∧\n          0 < b n ∧\n            MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β n ω) (β n ω)) (μ n) ∧\n              ResidualComplexity.secondMoment (μ n) (β n) = (b n / ↑(P n)) • 1 ∧\n                IsUnit (H n) ∧\n                  H n * (H n).transpose = Ψ n ∧\n                    ↑(P n) * m ≤ (Ψ n).trace ∧ ∃ (hp : (Ψ n).PosSemidef), ∀ (i : Fin (P n)), ⋯.eigenvalues i ≤ L) :\n  Filter.Tendsto (fun n => sSup (ResidualComplexity.modelShares (μ n) (β n) (H n) (K n))) Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.inverse_weighted_trace",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 12,
+    "last": 35,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "55078acb498f53b2bbfac282abc836362f20f551cffaab1d41173422709d27ee",
+    "type_hash": "869467940",
+    "printed": "ResidualComplexity.inverse_weighted_trace.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ]\n  (A : Matrix ι ι ℝ) (B Y : Matrix ι κ ℝ) (m : ℝ) (hm : 0 < m) (floor : ∀ (x : ι → ℝ), m * x ⬝ᵥ x ≤ x ⬝ᵥ A.mulVec x)\n  (solve : A * Y = B) : 0 ≤ (B.transpose * Y).trace ∧ (B.transpose * Y).trace * m ≤ (B.transpose * B).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 8
+  },
+  {
+    "name": "ResidualComplexity.observed_block_limit",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 39,
+    "last": 49,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "9fe112f1fd502c50d2334f3d4da63448b1f06c639e15798eb76a5086f94d0d9d",
+    "type_hash": "634246392",
+    "printed": "ResidualComplexity.observed_block_limit (direct cross indirect total : ℕ → ℝ) (q ψ m : ℝ) (hm : 0 < m) (hp : 0 < ψ)\n  (hd : Filter.Tendsto direct Filter.atTop (nhds (q * ψ))) (ht : Filter.Tendsto total Filter.atTop (nhds ψ))\n  (hx : Filter.Tendsto cross Filter.atTop (nhds 0))\n  (hi : ∀ᶠ (n : ℕ) in Filter.atTop, 0 ≤ indirect n ∧ indirect n * m ≤ cross n) :\n  Filter.Tendsto (fun n => (direct n + indirect n) / total n) Filter.atTop (nhds q)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 8
+  },
+  {
+    "name": "ResidualComplexity.positive_pair",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 52,
+    "last": 62,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "7906f92853d9e406dd3620d14fb7e754e83e84ad70776809eee2068601fac7e8",
+    "type_hash": "578103293",
+    "printed": "ResidualComplexity.positive_pair (t ρ x y : ℝ) (ht : 0 < t) (hr : ρ ^ 2 < 1) (h : x ≠ 0 ∨ y ≠ 0) :\n  0 < t ^ 2 * x ^ 2 + 2 * ρ * t * x * y + y ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 8
+  },
+  {
+    "name": "ResidualComplexity.small_cross_large_projection",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 67,
+    "last": 79,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "607d0e9c8ebfea33a9f6513ac096f6c6fe2a59bb4b2f2d85efa27956e837f331",
+    "type_hash": "867723511",
+    "printed": "ResidualComplexity.small_cross_large_projection (t : ℕ → ℝ) (ρ : ℝ) (ht : Filter.Tendsto t Filter.atTop (nhds 0))\n  (hn : ∀ (n : ℕ), 0 < t n) :\n  Filter.Tendsto (fun n => (ρ * t n) ^ 2 / 4) Filter.atTop (nhds 0) ∧\n    Filter.Tendsto (fun n => (1 + t n ^ 2 + (ρ * t n) ^ 2 / t n ^ 2) / (2 * (1 + t n ^ 2))) Filter.atTop\n      (nhds ((1 + ρ ^ 2) / 2))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 8
+  },
+  {
+    "name": "ResidualComplexity.common_factor_limit",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 83,
+    "last": 93,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "47877b83717d9dba89ec21b761ce1fb60360d809f617674f560ef5b4caa1fc59",
+    "type_hash": "1130032010",
+    "printed": "ResidualComplexity.common_factor_limit (q r : ℕ → ℝ) (q₀ a d : ℝ) (ha : 0 < a) (hd : 0 ≤ d)\n  (hq : Filter.Tendsto q Filter.atTop (nhds q₀)) (hr : Filter.Tendsto r Filter.atTop (nhds 0)) :\n  Filter.Tendsto (fun n => q n + (1 - q n) * (a ^ 2 / (d * r n + a)) / (a + d)) Filter.atTop\n    (nhds (q₀ + (1 - q₀) * a / (a + d)))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 8
+  },
+  {
+    "name": "ResidualComplexity.normalized_to_sharpe",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 97,
+    "last": 101,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "4075bb0857dba3e5278faa5f6ed2b81cdf19dbefd533bd6057743fb70264d725",
+    "type_hash": "3967464169",
+    "printed": "ResidualComplexity.normalized_to_sharpe (m v : ℝ) (hv : 0 < v) (hr : m ^ 2 < v) :\n  m ^ 2 / (v - m ^ 2) = m ^ 2 / v / (1 - m ^ 2 / v)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.slope_loss_difference",
+    "kind": "theorem",
+    "module": "Extensions",
+    "file": "ResidualComplexity/Extensions.lean",
+    "line": 105,
+    "last": 113,
+    "source_sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+    "code_sha256": "c943578b7adc53029a568798d07959a145de830f048aeb32d36f17956cfbc9ef",
+    "type_hash": "783440662",
+    "printed": "ResidualComplexity.slope_loss_difference (b e w : ℝ) (hp : 0 < b + e) :\n  b * (1 - w) ^ 2 + e * w ^ 2 - b * e / (b + e) = (b + e) * (w - b / (b + e)) ^ 2 ∧\n    b * e / (b + e) ≤ b * (1 - w) ^ 2 + e * w ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.inner_sq_le",
+    "kind": "theorem",
+    "module": "FiniteBounds",
+    "file": "ResidualComplexity/FiniteBounds.lean",
+    "line": 14,
+    "last": 18,
+    "source_sha256": "1597c3be205cdc4fde6de0a28231aa795bd690664352ece00e81fb044aceaa51",
+    "code_sha256": "289a700fe75fd1cd7b16883375b1b220f4165cbf77c7b4cf96a661ac8d83f463",
+    "type_hash": "2974277265",
+    "printed": "ResidualComplexity.inner_sq_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (x y : H) :\n  inner ℝ x y ^ 2 ≤ ‖x‖ ^ 2 * ‖y‖ ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.covariance_redundancy",
+    "kind": "theorem",
+    "module": "FiniteBounds",
+    "file": "ResidualComplexity/FiniteBounds.lean",
+    "line": 24,
+    "last": 53,
+    "source_sha256": "1597c3be205cdc4fde6de0a28231aa795bd690664352ece00e81fb044aceaa51",
+    "code_sha256": "2510eb94b580a8b950a6219a695fcc22c9e86d1e967ba0f61d8484d5188bf2d9",
+    "type_hash": "3714590583",
+    "printed": "ResidualComplexity.covariance_redundancy.{u_1, u_2} {ι : Type u_1} {H : Type u_2} [Fintype ι] [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] (u : ι → H) (y p : H) (L : ℝ) (hL : 0 ≤ L)\n  (hprojection : ∀ (i : ι), inner ℝ (u i) y = inner ℝ (u i) p)\n  (hsynthesis : ∀ (w : ι → ℝ), ‖∑ i, w i • u i‖ ^ 2 ≤ L * ∑ i, w i ^ 2) : ∑ i, inner ℝ (u i) y ^ 2 ≤ L * ‖p‖ ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_bounds",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 18,
+    "last": 67,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "8889cd7db361d53ea9c3e6795946724c9e3bf3c1397124486e6e403a1ea6ed81",
+    "type_hash": "2719250151",
+    "printed": "ResidualComplexity.heterogeneous_bounds.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :\n  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧\n    sSup (ResidualComplexity.modelShares μ β H k) ≤\n      ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯) /\n        (H * ResidualComplexity.secondMoment μ β * H.transpose).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_necessary",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 71,
+    "last": 81,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "9353077955c6e0a061f1600021feeaf4c71bfef26f2929bde6e07ef7a07ad295",
+    "type_hash": "2794891145",
+    "printed": "ResidualComplexity.heterogeneous_necessary.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {ε m : ℝ} (he : 0 < ε) (hm : 0 < m)\n  (htr : m ≤ (H * ResidualComplexity.secondMoment μ β * H.transpose).trace)\n  (hshare : ε ≤ sSup (ResidualComplexity.modelShares μ β H k)) :\n  ε * m ≤ ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_caps",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 85,
+    "last": 99,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "b7198c1726c5bee60d6dc6a8e43be6ac9c0517401c420c70f460efa9dcedc85a",
+    "type_hash": "3815302135",
+    "printed": "ResidualComplexity.heterogeneous_caps.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {d L : ℝ}\n  (hd : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι))\n  (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L) :\n  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧\n    sSup (ResidualComplexity.modelShares μ β H k) ≤\n      ↑k / ↑(Fintype.card ι) * (d * L) / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_trace_rate",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 103,
+    "last": 114,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "b31297e32a620a0b33f8303151576a659a0a87bce60a8da93f5f169861d771a2",
+    "type_hash": "3109904542",
+    "printed": "ResidualComplexity.heterogeneous_trace_rate.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {d L ε : ℝ}\n  (hd : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι))\n  (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L) (he : 0 < ε)\n  (hshare : ε ≤ sSup (ResidualComplexity.modelShares μ β H k)) :\n  (H * ResidualComplexity.secondMoment μ β * H.transpose).trace ≤ ↑k / ↑(Fintype.card ι) * (d * L / ε)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_limit",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 118,
+    "last": 141,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "05f86990569b1d53f6ffcc846268c73b737ac7842cf24f3b72e4d06c26e32433",
+    "type_hash": "212927757",
+    "printed": "ResidualComplexity.heterogeneous_limit.{u_2} {X : Type u_2} [MeasurableSpace X] (P K : ℕ → ℕ) [∀ (n : ℕ), NeZero (P n)]\n  (μ : ℕ → MeasureTheory.Measure X) (β : (n : ℕ) → X → Fin (P n) → ℝ) (H : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)\n  (d L m : ℝ) (hm : 0 < m) (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))\n  (h :\n    ∀ᶠ (n : ℕ) in Filter.atTop,\n      K n ≤ P n ∧\n        (∀ (i : Fin (P n)), MeasureTheory.MemLp (fun ω => β n ω i) 2 (μ n)) ∧\n          IsUnit (H n) ∧\n            m ≤ (H n * ResidualComplexity.secondMoment (μ n) (β n) * (H n).transpose).trace ∧\n              (∃ (hB : (ResidualComplexity.secondMoment (μ n) (β n)).PosSemidef),\n                  ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(P n)) ∧\n                ∃ (hΨ : (H n * (H n).transpose).PosSemidef), ResidualComplexity.largestEigenvalue ⋯ ≤ L) :\n  Filter.Tendsto (fun n => sSup (ResidualComplexity.modelShares (μ n) (β n) (H n) (K n))) Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.coefficient_cap_of_shape",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 145,
+    "last": 160,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "729875a7ffd867c8c8ef8d0f1ce46ef3f5062306ebf4df1b70d21c6da01ac03f",
+    "type_hash": "2871154563",
+    "printed": "ResidualComplexity.coefficient_cap_of_shape.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  (B D : Matrix ι ι ℝ) (hB : B.PosSemidef) (hD : D.IsHermitian) (hshape : B = (↑(Fintype.card ι))⁻¹ • D) (d : ℝ)\n  (hd : ∀ (i : ι), hD.eigenvalues i ≤ d) : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_model_bound",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 163,
+    "last": 178,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "2e10600fee85c4bca2f30a007d633c56f4885b4dff5f11e7f4edaac767fc2822",
+    "type_hash": "194736723",
+    "printed": "ResidualComplexity.heterogeneous_model_bound.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [Nonempty ι] [MeasurableSpace X] {Y : Type u_3} [MeasurableSpace Y] (ν : MeasureTheory.Measure Y)\n  [MeasureTheory.IsProbabilityMeasure ν] (S : Y → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun y => S y i) 2 ν)\n  (h0 : ∀ (i : ι), ∫ (y : Y), S y i ∂ν = 0) (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ)\n  (hroot : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H)\n  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :\n  ResidualComplexity.varianceShare ν S μ β H V ≤\n    ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯) /\n      (H * ResidualComplexity.secondMoment μ β * H.transpose).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_eigenvalue",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 182,
+    "last": 196,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "7a5d6d8b15f27bb6d1ebf5e8f0b30e4693600481488b672f088a40193814d331",
+    "type_hash": "1274213534",
+    "printed": "ResidualComplexity.heterogeneous_eigenvalue.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  (H B : Matrix ι ι ℝ) (hB : B.PosSemidef) (hΨ : (H * H.transpose).PosSemidef) (hΩ : (H * B * H.transpose).PosSemidef) :\n  ResidualComplexity.largestEigenvalue ⋯ ≤\n    ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.heterogeneous_content_bound",
+    "kind": "theorem",
+    "module": "Heterogeneous",
+    "file": "ResidualComplexity/Heterogeneous.lean",
+    "line": 200,
+    "last": 227,
+    "source_sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+    "code_sha256": "f8e2a0bd23f4f9eada0a36ae58b73486bd96b8a3dba2b7e9df98083b72a92c68",
+    "type_hash": "1171361657",
+    "printed": "ResidualComplexity.heterogeneous_content_bound.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)\n  (hΩ : (H * ResidualComplexity.secondMoment μ β * H.transpose).PosSemidef)\n  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :\n  sSup (ResidualComplexity.modelShares μ β H k) ≤\n    ↑k * ResidualComplexity.largestEigenvalue ⋯ / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.best_limit_iff",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 13,
+    "last": 16,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "cea02e5e0809f633bea352943b90425d0844665404cb64825e0d8ad92f0a1050",
+    "type_hash": "3252539446",
+    "printed": "ResidualComplexity.best_limit_iff (S : ℕ → Set ℝ) (top : ℕ → ℝ)\n  (h : ∀ᶠ (n : ℕ) in Filter.atTop, IsGreatest (S n) (top n)) :\n  Filter.Tendsto (fun n => sSup (S n)) Filter.atTop (nhds 0) ↔ Filter.Tendsto top Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.vanishing_share",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 19,
+    "last": 32,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "cbb99a1ead5c3859b9b99c4ca5bbbc1d256038f49385941d505fadcd070e1955",
+    "type_hash": "1958755914",
+    "printed": "ResidualComplexity.vanishing_share (P K : ℕ → ℕ) (share mass : ℕ → ℝ) (cap floor : ℝ) (hc : 0 ≤ cap) (hf : 0 < floor)\n  (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))\n  (h : ∀ᶠ (n : ℕ) in Filter.atTop, 0 < P n ∧ ↑(P n) * floor ≤ mass n ∧ 0 ≤ share n ∧ share n ≤ ↑(K n) * cap / mass n) :\n  Filter.Tendsto share Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.predictive_rayleigh",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 35,
+    "last": 49,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "221ec0693e6db9479961f52327851d8a5d0915b1a0527c97adb60f6c0ca79b64",
+    "type_hash": "1900249287",
+    "printed": "ResidualComplexity.predictive_rayleigh.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  (G B : Matrix ι ι ℝ) (hB : B.PosSemidef) (hΨ : (G * G.transpose).PosSemidef) (w : ι → ℝ) :\n  w ⬝ᵥ (G * B * G.transpose).mulVec w ≤\n    ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯ * ∑ i, w i ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.isotropic_transport",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 55,
+    "last": 60,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "43861dc44645a0e69a90ec34abc7804741b9d4c5336a4e080c2cd2a319fd58b1",
+    "type_hash": "3388297772",
+    "printed": "ResidualComplexity.isotropic_transport.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (G : Matrix ι ι ℝ) (c : ℝ)\n  (prior : ResidualComplexity.secondMoment μ β = c • 1) :\n  (ResidualComplexity.secondMoment μ fun ω => G.mulVec (β ω)) = c • (G * G.transpose)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.fixed_rank_limit",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 63,
+    "last": 68,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "1b60b44bb034c9e2c8f763d6a0bf174bea80be62252945463bc5aa6488324177",
+    "type_hash": "292668607",
+    "printed": "ResidualComplexity.fixed_rank_limit (k : ℕ) (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ) (total : ℝ)\n  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i)))\n  (ht : Filter.Tendsto trace Filter.atTop (nhds total)) (hp : 0 < total) :\n  Filter.Tendsto (fun n => (∑ i ∈ Finset.range k, a n i) / trace n) Filter.atTop\n    (nhds ((∑ i ∈ Finset.range k, κ i) / total))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.infinite_bulk_limit",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 71,
+    "last": 75,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "faf731ece252ce160ddaadcd6f3e8a618b0812a1496d7f5900166531607b617f",
+    "type_hash": "1242465912",
+    "printed": "ResidualComplexity.infinite_bulk_limit (k : ℕ) (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ)\n  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i)))\n  (ht : Filter.Tendsto trace Filter.atTop Filter.atTop) :\n  Filter.Tendsto (fun n => (∑ i ∈ Finset.range k, a n i) / trace n) Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.finite_rank_capture",
+    "kind": "theorem",
+    "module": "Limits",
+    "file": "ResidualComplexity/Limits.lean",
+    "line": 79,
+    "last": 87,
+    "source_sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+    "code_sha256": "71b55c2ef926fb916e69ca282ef61cfd2c2e590ddec45fe8e8b08c114200c776",
+    "type_hash": "538846340",
+    "printed": "ResidualComplexity.finite_rank_capture (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ)\n  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i))) (hs : Summable κ)\n  (ht : Filter.Tendsto trace Filter.atTop (nhds (∑' (i : ℕ), κ i))) (hp : 0 < ∑' (i : ℕ), κ i) (ε : ℝ) (he : 0 < ε) :\n  ∃ k, ∀ᶠ (n : ℕ) in Filter.atTop, 1 - ε < (∑ i ∈ Finset.range k, a n i) / trace n",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.secondMoment",
+    "kind": "def",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 20,
+    "last": 21,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "eb25dca23c826403d7a033752eeff6440833f1d998a0b7dfc319a8fe36d6ac57",
+    "type_hash": "3524655572",
+    "printed": "ResidualComplexity.secondMoment.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]\n  (μ : MeasureTheory.Measure X) (x : X → ι → ℝ) : Matrix ι ι ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.expected_quadratic_form",
+    "kind": "theorem",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 26,
+    "last": 38,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "c2436f494cc4899a6242cd7811d727c27751a2a80f8f240dc0b927b4acea008d",
+    "type_hash": "1369872598",
+    "printed": "ResidualComplexity.expected_quadratic_form.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (Q : Matrix ι ι ℝ) :\n  ∫ (ω : X), x ω ⬝ᵥ Q.mulVec (x ω) ∂μ = (Q * ResidualComplexity.secondMoment μ x).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.expected_total_energy",
+    "kind": "theorem",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 41,
+    "last": 44,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "f4e2dd98c79edbce71071f28e69a97d15c7ce33409934b6cc52fdf3b112fa9aa",
+    "type_hash": "1747392244",
+    "printed": "ResidualComplexity.expected_total_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) :\n  ∫ (ω : X), ∑ i, x ω i ^ 2 ∂μ = (ResidualComplexity.secondMoment μ x).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.projection_energy_identity",
+    "kind": "theorem",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 49,
+    "last": 54,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "cf289d88881bdda543b14147ae2d2b8c51205fc6f92648f983c44042f71e97ee",
+    "type_hash": "2943110587",
+    "printed": "ResidualComplexity.projection_energy_identity.{u_1} {ι : Type u_1} [Fintype ι] (P : Matrix ι ι ℝ)\n  (htrans : P.transpose = P) (hidem : P * P = P) (x : ι → ℝ) : ∑ i, P.mulVec x i ^ 2 = x ⬝ᵥ P.mulVec x",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.expected_projected_energy",
+    "kind": "theorem",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 58,
+    "last": 63,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "ccef38f87e94d618aeaf7a26458b162b9d3f1a4ddf61d59c13ffd4ed6614a0b6",
+    "type_hash": "4260102535",
+    "printed": "ResidualComplexity.expected_projected_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (P : Matrix ι ι ℝ)\n  (htrans : P.transpose = P) (hidem : P * P = P) :\n  ∫ (ω : X), ∑ i, P.mulVec (x ω) i ^ 2 ∂μ = (P * ResidualComplexity.secondMoment μ x).trace",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.secondMoment_linear_image",
+    "kind": "theorem",
+    "module": "Population",
+    "file": "ResidualComplexity/Population.lean",
+    "line": 68,
+    "last": 81,
+    "source_sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+    "code_sha256": "c7661029d0f4f9acfcf36436656bf1d2c5d109e4d6aa9da9dbfc989568ddb051",
+    "type_hash": "768881182",
+    "printed": "ResidualComplexity.secondMoment_linear_image.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (G : Matrix ι ι ℝ) :\n  (ResidualComplexity.secondMoment μ fun ω => G.mulVec (x ω)) = G * ResidualComplexity.secondMoment μ x * G.transpose",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.AllPortfolioSharpeBound",
+    "kind": "def",
+    "module": "Portfolio",
+    "file": "ResidualComplexity/Portfolio.lean",
+    "line": 16,
+    "last": 17,
+    "source_sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+    "code_sha256": "eab0e3274b34672168a371559953ba456fe22def27f3f27a424cd471c5e4efda",
+    "type_hash": "322414574",
+    "printed": "ResidualComplexity.AllPortfolioSharpeBound.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (B : ℝ) :\n  Prop",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.premium_norm_bound",
+    "kind": "theorem",
+    "module": "Portfolio",
+    "file": "ResidualComplexity/Portfolio.lean",
+    "line": 21,
+    "last": 38,
+    "source_sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+    "code_sha256": "1a8e62be78ee57c90cfb3ab837a48ec9e5c1217d055118b7e1d4f50777a3dcd8",
+    "type_hash": "1195816863",
+    "printed": "ResidualComplexity.premium_norm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)\n  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B : ℝ) (hB : 0 ≤ B) (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) :\n  ∑ i, μ i ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * B",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.zero_variance_zero_mean",
+    "kind": "theorem",
+    "module": "Portfolio",
+    "file": "ResidualComplexity/Portfolio.lean",
+    "line": 43,
+    "last": 48,
+    "source_sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+    "code_sha256": "0c07e90136d59b97dcff5ece5f7972e5dac5ff82209ad086c5b1be4e97acfa2b",
+    "type_hash": "306751994",
+    "printed": "ResidualComplexity.zero_variance_zero_mean.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (B : ℝ)\n  (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) (w : ι → ℝ) (hz : w ⬝ᵥ C.mulVec w = 0) : w ⬝ᵥ μ = 0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.premium_count_bound",
+    "kind": "theorem",
+    "module": "Portfolio",
+    "file": "ResidualComplexity/Portfolio.lean",
+    "line": 52,
+    "last": 65,
+    "source_sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+    "code_sha256": "9fbcfafd66043347d8369141d5f645cc681a6270a78d5e989c7465eb38ed6fe9",
+    "type_hash": "2091114319",
+    "printed": "ResidualComplexity.premium_count_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)\n  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B ε : ℝ) (hB : 0 ≤ B) (hε : 0 ≤ ε)\n  (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) (s : Finset ι) (hs : ∀ i ∈ s, ε ≤ |μ i|) :\n  ↑s.card * ε ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * B",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.square_summable_of_uniform_bound",
+    "kind": "theorem",
+    "module": "Portfolio",
+    "file": "ResidualComplexity/Portfolio.lean",
+    "line": 69,
+    "last": 72,
+    "source_sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+    "code_sha256": "6935e691ef066a2442aa32a90d14be685604599f00165306fd363a80673ab2be",
+    "type_hash": "1839266632",
+    "printed": "ResidualComplexity.square_summable_of_uniform_bound (μ : ℕ → ℝ) (C : ℝ)\n  (h : ∀ (n : ℕ), ∑ i ∈ Finset.range n, μ i ^ 2 ≤ C) : Summable fun i => μ i ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.covariance_factor_on_eigenvector",
+    "kind": "theorem",
+    "module": "Principal",
+    "file": "ResidualComplexity/Principal.lean",
+    "line": 19,
+    "last": 39,
+    "source_sha256": "fb465714fce926969279d5d7ad6c42f6bdf0814828bf7ba2b162b3ab324f71dd",
+    "code_sha256": "c458aaab4a674c62a19b533aa28a993725500007c0a629fe117f70831ff65f2a",
+    "type_hash": "1151169727",
+    "printed": "ResidualComplexity.covariance_factor_on_eigenvector.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]\n  (Ψ H : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hH : H.PosDef) (hs : H * H = Ψ) (x : EuclideanSpace ℝ ι) (hx : ‖x‖ = 1)\n  (a : ℝ) (he : (Matrix.toEuclideanLin Ψ) x = a • x) : (Matrix.toEuclideanLin H) x = √a • x",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.principal_space_preserved",
+    "kind": "theorem",
+    "module": "Principal",
+    "file": "ResidualComplexity/Principal.lean",
+    "line": 42,
+    "last": 58,
+    "source_sha256": "fb465714fce926969279d5d7ad6c42f6bdf0814828bf7ba2b162b3ab324f71dd",
+    "code_sha256": "e50497b7e5c781855766f7e91a39ec63cd2abbf598ccaa78dd6d338c6de42fec",
+    "type_hash": "416737655",
+    "printed": "ResidualComplexity.principal_space_preserved.{u_1, u_3} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}\n  {α : Type u_3} [Fintype α] [DecidableEq (EuclideanSpace ℝ ι)] (Ψ H : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hH : H.PosDef)\n  (hs : H * H = Ψ) (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ)\n  (heig : ∀ (i : α), (Matrix.toEuclideanLin Ψ) (b i) = a i • b i) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (J : Finset α)\n  (hspace : (Matrix.toEuclideanLin V).range = Submodule.span ℝ ↑(Finset.image (⇑b) J)) :\n  (Matrix.toEuclideanLin (H * V)).range = Submodule.span ℝ ↑(Finset.image (⇑b) J)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.principal_attains",
+    "kind": "theorem",
+    "module": "Principal",
+    "file": "ResidualComplexity/Principal.lean",
+    "line": 65,
+    "last": 86,
+    "source_sha256": "fb465714fce926969279d5d7ad6c42f6bdf0814828bf7ba2b162b3ab324f71dd",
+    "code_sha256": "6c007f1b640d45dbbbcb478690b6a4933e9d5e778dbc258bbd9e81c0844e8bfe",
+    "type_hash": "3082436409",
+    "printed": "ResidualComplexity.principal_attains.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]\n  [MeasurableSpace X] {k : ℕ} [DecidableEq (EuclideanSpace ℝ ι)] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)\n  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : H.PosDef)\n  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hs : H * H = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)\n  (prior : ResidualComplexity.secondMoment μ β = c • 1) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι))\n  (V : Matrix ι (Fin k) ℝ) (hV : Function.Injective ⇑(Matrix.toEuclideanLin V))\n  (b : OrthonormalBasis (Fin (Module.finrank ℝ (EuclideanSpace ℝ ι))) ℝ (EuclideanSpace ℝ ι))\n  (heig :\n    ∀ (i : Fin (Module.finrank ℝ (EuclideanSpace ℝ ι))), (Matrix.toEuclideanLin Ψ) (b i) = ⋯.eigenvalues ⋯ i • b i)\n  (hspace : (Matrix.toEuclideanLin V).range = Submodule.span ℝ ↑(Finset.image ⇑b {i | ↑i < k})) :\n  ResidualComplexity.simpleShare μ β H V = sSup (ResidualComplexity.modelShares μ β H k)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 5
+  },
+  {
+    "name": "ResidualComplexity.frameProjection",
+    "kind": "def",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 15,
+    "last": 16,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "ece8b3c3ab3dd4404a6e79d13f734a1a4040a3f5b9ed4faf6733899e1fa83f64",
+    "type_hash": "1592431426",
+    "printed": "ResidualComplexity.frameProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype κ] (v : κ → H) : H →ₗ[ℝ] H",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.frameProjection_apply",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 19,
+    "last": 21,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "80067aecfdfc36f50ecd8e3f98c059986a9e4b98aeb6a3f49a2f5283934275f5",
+    "type_hash": "259353540",
+    "printed": "ResidualComplexity.frameProjection_apply.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype κ] (v : κ → H) (x : H) :\n  (ResidualComplexity.frameProjection v) x = ∑ j, inner ℝ (v j) x • v j",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.trace_frameProjection",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 23,
+    "last": 36,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "4caf61cbb91a25cd406d6c2e987dbfaf7ef11fdd2c7a15ed37deac3a1262c55c",
+    "type_hash": "2107796114",
+    "printed": "ResidualComplexity.trace_frameProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype κ] (T : H →ₗ[ℝ] H) (v : κ → H) :\n  (LinearMap.trace ℝ H) (T ∘ₗ ResidualComplexity.frameProjection v) = ∑ j, inner ℝ (v j) (T (v j))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.frameProjection_eq_starProjection",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 39,
+    "last": 44,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "532f5dd2c7947ece88b7b0654211c3e4c7304ae39ec11c137d0fb50921e4d1ac",
+    "type_hash": "2794624505",
+    "printed": "ResidualComplexity.frameProjection_eq_starProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype κ] (K : Submodule ℝ H) [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) :\n  (ResidualComplexity.frameProjection fun j => ↑(v j)) = ↑K.starProjection",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ky_fan_projection",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 48,
+    "last": 58,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "b3bce6d095306eb07a515d23422dc099ed9612b61d13e777feb5fdb611754f85",
+    "type_hash": "102491330",
+    "printed": "ResidualComplexity.ky_fan_projection.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] [DecidableEq ι] (T : H →ₗ[ℝ] H)\n  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)\n  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ)\n  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) : (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i ∈ s, a i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.projection_share_bound",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 62,
+    "last": 73,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "10bec36b0ef5cc994717508b59fcbba45967e0b724aa151e94a4143485b2367f",
+    "type_hash": "3312147445",
+    "printed": "ResidualComplexity.projection_share_bound.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3}\n  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] [DecidableEq ι]\n  (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)\n  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ)\n  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) (htrace : 0 < (LinearMap.trace ℝ H) T) :\n  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) / (LinearMap.trace ℝ H) T ≤ (∑ i ∈ s, a i) / (LinearMap.trace ℝ H) T",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.eigenframe_attains",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 77,
+    "last": 88,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "16da33f3c2c7aebbffd055cd5e1d13b57e40ab4099df296b58a0cf49e888150d",
+    "type_hash": "1336587449",
+    "printed": "ResidualComplexity.eigenframe_attains.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [DecidableEq ι] (T : H →ₗ[ℝ] H)\n  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (s : Finset ι) :\n  (Orthonormal ℝ fun j => b ↑j) ∧\n    (LinearMap.trace ℝ H) (T ∘ₗ ResidualComplexity.frameProjection fun j => b ↑j) = ∑ i ∈ s, a i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.projection_dimension_bound",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 91,
+    "last": 107,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "3ee032539cd1c000c4003c8424cf1c155231bc0fd498e4dfb18d857021a4a297",
+    "type_hash": "3277700206",
+    "printed": "ResidualComplexity.projection_dimension_bound.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3}\n  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] (T : H →ₗ[ℝ] H)\n  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)\n  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (L : ℝ) (hcap : ∀ (i : ι), a i ≤ L)\n  (htrace : 0 < (LinearMap.trace ℝ H) T) :\n  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) / (LinearMap.trace ℝ H) T ≤\n    ↑(Fintype.card κ) * L / (LinearMap.trace ℝ H) T",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.share_scale_invariant",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 112,
+    "last": 116,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "528cb05ad33889d5b51d41d4be63e2287dc3a26536c55dab585020c8bab2176f",
+    "type_hash": "3749565778",
+    "printed": "ResidualComplexity.share_scale_invariant.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]\n  (T P : H →ₗ[ℝ] H) (c : ℝ) (hc : c ≠ 0) :\n  (LinearMap.trace ℝ H) ((c • T) ∘ₗ P) / (LinearMap.trace ℝ H) (c • T) =\n    (LinearMap.trace ℝ H) (T ∘ₗ P) / (LinearMap.trace ℝ H) T",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ky_fan_symmetric_operator",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 120,
+    "last": 131,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "ac71bb677ebf1cf96acfa65aaea2974c1a6a1087393a1daa597bcc77685c625e",
+    "type_hash": "25491182",
+    "printed": "ResidualComplexity.ky_fan_symmetric_operator.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype κ] (T : H →ₗ[ℝ] H) (hT : T.IsSymmetric) (K : Submodule ℝ H)\n  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset (Fin (Module.finrank ℝ H))) (t : ℝ)\n  (hcard : s.card = Fintype.card κ) (htop : ∀ i ∈ s, t ≤ hT.eigenvalues ⋯ i) (hrest : ∀ i ∉ s, hT.eigenvalues ⋯ i ≤ t) :\n  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i ∈ s, hT.eigenvalues ⋯ i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ky_fan_top_k",
+    "kind": "theorem",
+    "module": "Projection",
+    "file": "ResidualComplexity/Projection.lean",
+    "line": 136,
+    "last": 168,
+    "source_sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+    "code_sha256": "d914ded7f5d01bc05dc759a6ecd63a9a1bdef9b98ca4699d09281e29077e590c",
+    "type_hash": "1432032889",
+    "printed": "ResidualComplexity.ky_fan_top_k.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]\n  [FiniteDimensional ℝ H] {k : ℕ} (T : H →ₗ[ℝ] H) (hT : T.IsSymmetric) (hpos : ∀ (x : H), 0 ≤ inner ℝ x (T x))\n  (K : Submodule ℝ H) [K.HasOrthogonalProjection] (v : OrthonormalBasis (Fin k) ℝ ↥K) (hk : k ≤ Module.finrank ℝ H) :\n  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i with ↑i < k, hT.eigenvalues ⋯ i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ridge_signal_noise_decomposition",
+    "kind": "theorem",
+    "module": "Residual",
+    "file": "ResidualComplexity/Residual.lean",
+    "line": 13,
+    "last": 18,
+    "source_sha256": "0e9e5d01d5e841442308bfb8edea61bf2af3d83d68c1b857478a50c0390873a1",
+    "code_sha256": "9bddc5f914990e19fb795c07e1b720f73399c26c7f93fe8fe8d821c63b0cd417",
+    "type_hash": "4043100323",
+    "printed": "ResidualComplexity.ridge_signal_noise_decomposition.{u_1, u_2} {ι : Type u_1} {τ : Type u_2} [Fintype ι] [Fintype τ]\n  (A C : Matrix ι ι ℝ) (B : Matrix ι τ ℝ) (β : ι → ℝ) (η : τ → ℝ) :\n  (A.mulVec β + B.mulVec η) ⬝ᵥ C.mulVec β = β ⬝ᵥ A.transpose.mulVec (C.mulVec β) + η ⬝ᵥ B.transpose.mulVec (C.mulVec β)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.hybrid_payoff_linearity",
+    "kind": "theorem",
+    "module": "Residual",
+    "file": "ResidualComplexity/Residual.lean",
+    "line": 22,
+    "last": 30,
+    "source_sha256": "0e9e5d01d5e841442308bfb8edea61bf2af3d83d68c1b857478a50c0390873a1",
+    "code_sha256": "40fddafe7754876b6a10b60b07662911f3a33e0815459abaab36ea4748280d0a",
+    "type_hash": "1504979849",
+    "printed": "ResidualComplexity.hybrid_payoff_linearity.{u_1} {Ω : Type u_1} (E : (Ω → ℝ) →ₗ[ℝ] ℝ) (simple residual payoff : Ω → ℝ) :\n  (E fun ω => (simple ω + residual ω) * payoff ω) = (E fun ω => simple ω * payoff ω) + E fun ω => residual ω * payoff ω",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.squaredSharpeSet",
+    "kind": "def",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 18,
+    "last": 19,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "425c8a03bbe84f9a4f59abd2b0a43b70d7848f8a3de17d1c051405e6c5ef3831",
+    "type_hash": "1354000208",
+    "printed": "ResidualComplexity.squaredSharpeSet.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) : Set ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.squaredSharpeSup",
+    "kind": "def",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 22,
+    "last": 23,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "c056009198aeaea8b0d5c9b5e5880ff7f033ff34c33a2c88cd900483da151744",
+    "type_hash": "322414574",
+    "printed": "ResidualComplexity.squaredSharpeSup.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (b : ℝ) : Prop",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.sharpe_bound_iff",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 25,
+    "last": 40,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "6a6548c630b1ceaefb1418a440159abfcb4448ec9c29f2675df46440f0916678",
+    "type_hash": "1370271870",
+    "printed": "ResidualComplexity.sharpe_bound_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (hC : C.PosSemidef)\n  (b : ℝ) (hb : 0 ≤ b) :\n  ResidualComplexity.AllPortfolioSharpeBound μ C b ↔\n    (∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) ∧ b ∈ upperBounds (ResidualComplexity.squaredSharpeSet μ C)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.tangency_attains",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 44,
+    "last": 64,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "566ec093fe2ae4957fdb8e2f869ae1ae6b19e7883c315ebad10733002ef6e5fe",
+    "type_hash": "2088483320",
+    "printed": "ResidualComplexity.tangency_attains.{u_1} {ι : Type u_1} [Fintype ι] (μ t : ι → ℝ) (C : Matrix ι ι ℝ)\n  (hC : C.PosSemidef) (ht : C.mulVec t = μ) :\n  ResidualComplexity.squaredSharpeSup μ C (t ⬝ᵥ μ) ∧ t ⬝ᵥ μ ∈ ResidualComplexity.squaredSharpeSet μ C",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.tangency_of_no_null_premium",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 68,
+    "last": 80,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "4fea707b84f4d06fc1abcf0532817ce55a7ca13b335c1c3b995c77ab4a363a1e",
+    "type_hash": "2551344469",
+    "printed": "ResidualComplexity.tangency_of_no_null_premium.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (μ : ι → ℝ)\n  (C : Matrix ι ι ℝ) (hC : C.IsHermitian) (h : ∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) : ∃ t, C.mulVec t = μ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.premium_bound_of_sup",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 83,
+    "last": 88,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "bdc6adca3aaba3d73d6efd8f92787f5e2b0ac452e0b1b7dc25a739e024892732",
+    "type_hash": "305116622",
+    "printed": "ResidualComplexity.premium_bound_of_sup.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)\n  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (b : ℝ) (hs : ResidualComplexity.squaredSharpeSup μ C b) :\n  ∑ i, μ i ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.sharpe_cases",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 92,
+    "last": 102,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "e5b9ca45fd2f79a962a4135bed62a85c546859d0b44d5dd4d4a7a4b2fbf99c61",
+    "type_hash": "3317028882",
+    "printed": "ResidualComplexity.sharpe_cases.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ)\n  (hC : C.PosSemidef) :\n  ((∃ w, w ⬝ᵥ C.mulVec w = 0 ∧ w ⬝ᵥ μ ≠ 0) ∧ ∀ (b : ℝ), ¬ResidualComplexity.AllPortfolioSharpeBound μ C b) ∨\n    ∃ t,\n      C.mulVec t = μ ∧\n        ResidualComplexity.squaredSharpeSup μ C (t ⬝ᵥ μ) ∧ t ⬝ᵥ μ ∈ ResidualComplexity.squaredSharpeSet μ C",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.infinite_premia",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 106,
+    "last": 142,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "a75f7a8a7edbf37347943bf51a1ef1bd4f87d6b257fc0170cdb54fc04c7104a1",
+    "type_hash": "651769935",
+    "printed": "ResidualComplexity.infinite_premia (μ : ℕ → ℝ) (C : (n : ℕ) → Matrix (Fin (n + 1)) (Fin (n + 1)) ℝ)\n  (hC : ∀ (n : ℕ), (C n).PosSemidef) (L B : ℝ) (hL : 0 ≤ L) (hB : 0 ≤ B)\n  (hl : ∀ (n : ℕ), ResidualComplexity.largestEigenvalue ⋯ ≤ L)\n  (hs : ∀ (n : ℕ), ResidualComplexity.AllPortfolioSharpeBound (fun i => μ ↑i) (C n) B) :\n  (Summable fun i => μ i ^ 2) ∧\n    ∑' (i : ℕ), μ i ^ 2 ≤ L * B ∧ ∀ (ε : ℝ), 0 < ε → {i | ε ≤ |μ i|}.Finite ∧ ↑{i | ε ≤ |μ i|}.ncard ≤ L * B / ε ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.premium_spike",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 146,
+    "last": 161,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "f1b62bb3d962d62246a37ce7893b038d5aa0cc048658daa431d6e71b99f07457",
+    "type_hash": "1049676130",
+    "printed": "ResidualComplexity.premium_spike.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)\n  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B δ ε : ℝ) (hB : 0 ≤ B) (hδ : 0 < δ) (hε : 0 < ε)\n  (hs : ResidualComplexity.AllPortfolioSharpeBound μ C B) (s : Finset ι) (hsμ : ∀ i ∈ s, ε ≤ |μ i|)\n  (hδs : δ * ↑(Fintype.card ι) ≤ ↑s.card) :\n  0 < B ∧ δ * ε ^ 2 * ↑(Fintype.card ι) / B ≤ ResidualComplexity.largestEigenvalue ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.unbounded_sharpe_sequence",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 165,
+    "last": 200,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "7ea7fb3900a42cc78522f56c03bcf8a4fa8717c97dfe8b42bf057202b17aed8a",
+    "type_hash": "832204737",
+    "printed": "ResidualComplexity.unbounded_sharpe_sequence (μ : (N : ℕ) → Fin (N + 1) → ℝ)\n  (C : (N : ℕ) → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ) (hC : ∀ (N : ℕ), (C N).PosSemidef)\n  (hun : ∀ (b : ℝ), 0 < b → ∃ N, ¬ResidualComplexity.AllPortfolioSharpeBound (μ N) (C N) b) :\n  ∃ N w,\n    Filter.Tendsto (fun n => w n ⬝ᵥ μ (N n)) Filter.atTop Filter.atTop ∧\n      Filter.Tendsto (fun n => w n ⬝ᵥ (C (N n)).mulVec (w n)) Filter.atTop (nhds 0)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.ordinary_sharpe_iff",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 204,
+    "last": 229,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "49f18f5751437281cefc9da9cdf44539922ca66426dcd17ccedb5c8ee0737971",
+    "type_hash": "478185323",
+    "printed": "ResidualComplexity.ordinary_sharpe_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ)\n  (hC : C.PosSemidef) (r : ℝ) (hr : 0 ≤ r) :\n  ResidualComplexity.AllPortfolioSharpeBound μ C (r ^ 2) ↔\n    (∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) ∧\n      ∀ (w : ι → ℝ), 0 < w ⬝ᵥ C.mulVec w → w ⬝ᵥ μ / √(w ⬝ᵥ C.mulVec w) ≤ r",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.scaled_sharpe_iff",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 233,
+    "last": 252,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "5ad5b98ba2d7557f7b823b4fb3849d7e05333b3477e5601b4f983d8c2bef287e",
+    "type_hash": "1245213237",
+    "printed": "ResidualComplexity.scaled_sharpe_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ d : ι → ℝ) (C : Matrix ι ι ℝ)\n  (hd : ∀ (i : ι), d i ≠ 0) (B : ℝ) :\n  ResidualComplexity.AllPortfolioSharpeBound (fun i => d i * μ i) (Matrix.of fun i j => d i * C i j * d j) B ↔\n    ResidualComplexity.AllPortfolioSharpeBound μ C B",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.rayleigh_attained",
+    "kind": "theorem",
+    "module": "Returns",
+    "file": "ResidualComplexity/Returns.lean",
+    "line": 256,
+    "last": 271,
+    "source_sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+    "code_sha256": "707886128184193c9d77635c90227c9832e51248a0d38de6a3a8f7cf0868fa3a",
+    "type_hash": "533816457",
+    "printed": "ResidualComplexity.rayleigh_attained.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (C : Matrix ι ι ℝ)\n  (hC : C.IsHermitian) : ∃ w, ∑ i, w i ^ 2 = 1 ∧ w ⬝ᵥ C.mulVec w = ResidualComplexity.largestEigenvalue hC",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 3
+  },
+  {
+    "name": "ResidualComplexity.ridgeGram",
+    "kind": "def",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 16,
+    "last": 18,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "83b10e6e27eac4f752ef93da485b415c03a6e56321027b88e934392ef9d62e80",
+    "type_hash": "238656120",
+    "printed": "ResidualComplexity.ridgeGram {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) : Matrix (Fin P) (Fin P) ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridgeFit",
+    "kind": "def",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 21,
+    "last": 24,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "ac097d1caa9244c2fa80e22d5843c9eee1f87e6bc403270e1526c676afbb2208",
+    "type_hash": "1457509952",
+    "printed": "ResidualComplexity.ridgeFit {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (y : Fin T → ℝ) : Fin P → ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridgeSignal",
+    "kind": "def",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 27,
+    "last": 29,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "8b618fdbe4c55f238a7b127f9539fc0853bded58292e68c94a1ddb988dc005bc",
+    "type_hash": "3920196953",
+    "printed": "ResidualComplexity.ridgeSignal {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)\n  (β : Fin P → ℝ) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridgeCross",
+    "kind": "def",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 32,
+    "last": 34,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "2eafe16e2909beb108e16937e36129ee467d97541a0c98bd6260a565c2ee6485",
+    "type_hash": "1512900823",
+    "printed": "ResidualComplexity.ridgeCross {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)\n  (β : Fin P → ℝ) (η : Fin T → ℝ) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_posDef",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 37,
+    "last": 41,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "c01ada437998da29f1c6882717f04fae143750fa68a38ea9c79d11d9782cde1a",
+    "type_hash": "2967770145",
+    "printed": "ResidualComplexity.ridge_posDef {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) :\n  (z • 1 + ResidualComplexity.ridgeGram X).PosDef",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_score_split",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 44,
+    "last": 61,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "b596e4c478481947eb1a073532050285277737b1029fa32c71643f6cc2fd9d8c",
+    "type_hash": "866867230",
+    "printed": "ResidualComplexity.ridge_score_split {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)\n  (hΨ : Ψ.transpose = Ψ) (β : Fin P → ℝ) (η : Fin T → ℝ) :\n  ResidualComplexity.ridgeFit X z (X.mulVec β + η) ⬝ᵥ Ψ.mulVec β =\n    ResidualComplexity.ridgeSignal X z Ψ β + ResidualComplexity.ridgeCross X z Ψ β η",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_energy_bound",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 65,
+    "last": 82,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "bbea6e4c36bdd20f2b9f3587e16b1a13043c6252b89d4df516e8620ead07197f",
+    "type_hash": "1542738386",
+    "printed": "ResidualComplexity.ridge_energy_bound {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) (η : Fin T → ℝ) :\n  4 * z * ResidualComplexity.ridgeFit X z η ⬝ᵥ ResidualComplexity.ridgeFit X z η ≤ (↑T)⁻¹ * η ⬝ᵥ η",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.mixed_linear_moment",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 85,
+    "last": 108,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "95acc3fdaf78a429c3f047c742e646635ecbabcdfb14671f0d21846b1e8fe1aa",
+    "type_hash": "3171499096",
+    "printed": "ResidualComplexity.mixed_linear_moment.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  {ι : Type u_2} {κ : Type u_3} [Fintype ι] [Fintype κ] (u : Ω → ι → ℝ) (v : Ω → κ → ℝ) (B : Matrix ι κ ℝ)\n  (hf : ∀ (i : ι) (j : κ), MeasureTheory.Integrable (fun ω => u ω i * v ω j) μ)\n  (hB : ∀ (i : ι) (j : κ), ∫ (ω : Ω), u ω i * v ω j ∂μ = B i j) (x : ι → ℝ) (y : κ → ℝ) :\n  ∫ (ω : Ω), u ω ⬝ᵥ x * v ω ⬝ᵥ y ∂μ = x ⬝ᵥ B.mulVec y",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_cross_second_moment",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 112,
+    "last": 142,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "eb30c4bf50943896bbe6db0e51568e3b5ba7b569315d5bbfb4d2b536082e00b8",
+    "type_hash": "312998001",
+    "printed": "ResidualComplexity.ridge_cross_second_moment.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]\n  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] {T P : ℕ} (X : Ω → Matrix (Fin T) (Fin P) ℝ) (η : Ω → Fin T → ℝ)\n  (β : Θ → Fin P → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) {z b L : ℝ} (hz : 0 < z) (hb : 0 ≤ b)\n  (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v)\n  (hf : ∀ (i j : Fin P), MeasureTheory.Integrable (fun t => β t i * β t j) ν)\n  (hβ : ∀ (i j : Fin P), ∫ (t : Θ), β t i * β t j ∂ν = ((b / ↑P) • 1) i j)\n  (hη : MeasureTheory.Integrable (fun ω => (↑T)⁻¹ * η ω ⬝ᵥ η ω) μ)\n  (hi : MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X p.1) z Ψ (β p.2) (η p.1) ^ 2) (μ.prod ν)) :\n  ∫ (p : Ω × Θ), ResidualComplexity.ridgeCross (X p.1) z Ψ (β p.2) (η p.1) ^ 2 ∂μ.prod ν ≤\n    b / ↑P * L ^ 2 / (4 * z) * ∫ (ω : Ω), (↑T)⁻¹ * η ω ⬝ᵥ η ω ∂μ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.score_tendsto_zero",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 145,
+    "last": 167,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "54b6bfad52d37d814db51898c221ee1622b75388e72f1111c7caed07b163304e",
+    "type_hash": "2317341124",
+    "printed": "ResidualComplexity.score_tendsto_zero.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (Y : ℕ → Ω → ℝ) (d : ℕ → ℝ)\n  (hi : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => Y n ω ^ 2) μ) (hbound : ∀ (n : ℕ), ∫ (ω : Ω), Y n ω ^ 2 ∂μ ≤ d n)\n  (hd : Filter.Tendsto d Filter.atTop (nhds 0)) : MeasureTheory.TendstoInMeasure μ Y Filter.atTop fun x => 0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.score_add_limit",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 170,
+    "last": 188,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "a538a96515ae38a1e5a520388a660e894b08510b05276eb424bc9f8231baed52",
+    "type_hash": "3100906361",
+    "printed": "ResidualComplexity.score_add_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] {U V : ℕ → Ω → ℝ} {a b : ℝ}\n  (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a)\n  (hV : MeasureTheory.TendstoInMeasure μ V Filter.atTop fun x => b) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => U n ω + V n ω) Filter.atTop fun x => a + b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_cross_vanishes",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 192,
+    "last": 226,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "762c16a6d48d77a129a12068a83db52a2b684a86a1a1a005db609d44a9b5008c",
+    "type_hash": "4031153221",
+    "printed": "ResidualComplexity.ridge_cross_vanishes.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω] [MeasurableSpace Θ]\n  (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)\n  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)\n  (b : ℕ → ℝ) {z L B C : ℝ} (hz : 0 < z) (hP : Filter.Tendsto P Filter.atTop Filter.atTop)\n  (hb : ∀ (n : ℕ), 0 ≤ b n ∧ b n ≤ B)\n  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)\n  (hf : ∀ (n : ℕ) (i j : Fin (P n)), MeasureTheory.Integrable (fun t => β n t i * β n t j) ν)\n  (hβ : ∀ (n : ℕ) (i j : Fin (P n)), ∫ (t : Θ), β n t i * β n t j ∂ν = ((b n / ↑(P n)) • 1) i j)\n  (hη : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω) μ)\n  (hC : ∀ (n : ℕ), ∫ (ω : Ω), (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω ∂μ ≤ C)\n  (hi :\n    ∀ (n : ℕ),\n      MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1) ^ 2)\n        (μ.prod ν)) :\n  MeasureTheory.TendstoInMeasure (μ.prod ν)\n    (fun n p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1)) Filter.atTop fun x => 0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridgeTrace",
+    "kind": "def",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 229,
+    "last": 231,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "9f32159c7a1d91996678bb28382c0471c0b1e2d352cf05b6c326ce4941e4bb1e",
+    "type_hash": "2981026872",
+    "printed": "ResidualComplexity.ridgeTrace {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.score_scale_limit",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 234,
+    "last": 243,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "6c743011a8d41385005a97168e6c423fb00a3066d678da79b59a4364fda4eae2",
+    "type_hash": "1552718287",
+    "printed": "ResidualComplexity.score_scale_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] {U : ℕ → Ω → ℝ} {a : ℝ} (b : ℝ)\n  (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => b * U n ω) Filter.atTop fun x => b * a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_score_limit",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 247,
+    "last": 265,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "3b5e94e50429f82c78dd8d3ec0c96d2bd61098a8b5c7d34b26fe8e07fcc2c567",
+    "type_hash": "178124331",
+    "printed": "ResidualComplexity.ridge_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)\n  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Ω → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)\n  (hΨ : ∀ (n : ℕ), (Ψ n).transpose = Ψ n) (z b ν : ℝ)\n  (htrace :\n    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeTrace (X n ω) z (Ψ n)) Filter.atTop fun x => ν)\n  (hquad :\n    MeasureTheory.TendstoInMeasure μ\n      (fun n ω =>\n        ResidualComplexity.ridgeSignal (X n ω) z (Ψ n) (β n ω) - b * ResidualComplexity.ridgeTrace (X n ω) z (Ψ n))\n      Filter.atTop fun x => 0)\n  (hcross :\n    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeCross (X n ω) z (Ψ n) (β n ω) (η n ω))\n      Filter.atTop fun x => 0) :\n  MeasureTheory.TendstoInMeasure μ\n    (fun n ω => ResidualComplexity.ridgeFit (X n ω) z ((X n ω).mulVec (β n ω) + η n ω) ⬝ᵥ (Ψ n).mulVec (β n ω))\n    Filter.atTop fun x => b * ν",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.test_affine_score",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 270,
+    "last": 295,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "9e96d5b6d1f6b744a2ba825043a3c12bd1539008cd4328768ad70cba844f1f7b",
+    "type_hash": "2152568874",
+    "printed": "ResidualComplexity.test_affine_score.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] {P : ℕ} (u : Ω → Fin P → ℝ) (η : Ω → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)\n  (a m : ℝ) (w β : Fin P → ℝ) (hf : ∀ (i j : Fin P), MeasureTheory.Integrable (fun ω => u ω i * u ω j) μ)\n  (hΨ : ∀ (i j : Fin P), ∫ (ω : Ω), u ω i * u ω j ∂μ = Ψ i j)\n  (hy : MeasureTheory.Integrable (fun ω => u ω ⬝ᵥ β + η ω) μ) (hm : ∫ (ω : Ω), u ω ⬝ᵥ β + η ω ∂μ = m)\n  (hr : MeasureTheory.Integrable (fun ω => u ω ⬝ᵥ w * η ω) μ) (horth : ∫ (ω : Ω), u ω ⬝ᵥ w * η ω ∂μ = 0) :\n  ∫ (ω : Ω), (a + u ω ⬝ᵥ w) * (u ω ⬝ᵥ β + η ω) ∂μ = a * m + w ⬝ᵥ Ψ.mulVec β",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.hybrid_score_limit",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 298,
+    "last": 304,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "b15e0450abcedb29da468793d4cf36b5615473507059d89aa2fbb85e0f133e1a",
+    "type_hash": "1714285707",
+    "printed": "ResidualComplexity.hybrid_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (S R : ℕ → Ω → ℝ) (m g b ν : ℝ)\n  (hs : MeasureTheory.TendstoInMeasure μ S Filter.atTop fun x => m ^ 2 + g)\n  (hr : MeasureTheory.TendstoInMeasure μ R Filter.atTop fun x => b * ν) :\n  (MeasureTheory.TendstoInMeasure μ (fun n ω => S n ω + R n ω) Filter.atTop fun x => m ^ 2 + g + b * ν) ∧\n    MeasureTheory.TendstoInMeasure μ (fun n ω => S n ω + R n ω - S n ω) Filter.atTop fun x => b * ν",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.simple_score_limit",
+    "kind": "theorem",
+    "module": "Ridge",
+    "file": "ResidualComplexity/Ridge.lean",
+    "line": 308,
+    "last": 329,
+    "source_sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+    "code_sha256": "cf72edbc559ec8e628f0e2ab01e8f1cf750284a81b4739dfea35374172fe1ea6",
+    "type_hash": "3475276711",
+    "printed": "ResidualComplexity.simple_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] {K : ℕ} (a : ℕ → Ω → ℝ) (g : ℕ → Ω → Fin K → ℝ) (m : ℝ) (γ : Fin K → ℝ)\n  (F : Matrix (Fin K) (Fin K) ℝ) (ha : MeasureTheory.TendstoInMeasure μ a Filter.atTop fun x => m)\n  (hg : ∀ (i : Fin K), MeasureTheory.TendstoInMeasure μ (fun n ω => g n ω i) Filter.atTop fun x => γ i) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => a n ω * m + g n ω ⬝ᵥ F.mulVec γ) Filter.atTop fun x =>\n    m ^ 2 + γ ⬝ᵥ F.mulVec γ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.ridge_direction_bounds",
+    "kind": "theorem",
+    "module": "RidgeBounds",
+    "file": "ResidualComplexity/RidgeBounds.lean",
+    "line": 14,
+    "last": 72,
+    "source_sha256": "6ded495b4cd03850cc17b5e6ebf5b3dae4a8493c87e6eb08f25c1c4a4065244c",
+    "code_sha256": "1616d128950f0825d83215c2a9a902c1da8200c81f00144e31f321293c1a2f2e",
+    "type_hash": "1715287042",
+    "printed": "ResidualComplexity.ridge_direction_bounds {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) (y : Fin P → ℝ)\n  (t : ℝ) :\n  have A := ResidualComplexity.ridgeGram X;\n  have D := (z • 1 + A)⁻¹;\n  have r := y ⬝ᵥ (A * D).mulVec y;\n  have q := y ⬝ᵥ A.mulVec y;\n  2 * t * q - t ^ 2 * (z * q + y ⬝ᵥ (A * A).mulVec y) ≤ r ∧ z * (2 * t * y ⬝ᵥ y - t ^ 2 * (z * y ⬝ᵥ y + q)) ≤ y ⬝ᵥ y - r",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_trace_bounds",
+    "kind": "theorem",
+    "module": "RidgeBounds",
+    "file": "ResidualComplexity/RidgeBounds.lean",
+    "line": 75,
+    "last": 104,
+    "source_sha256": "6ded495b4cd03850cc17b5e6ebf5b3dae4a8493c87e6eb08f25c1c4a4065244c",
+    "code_sha256": "472c69253eb95ec8e6397dc25d74c9d03749485bbbdfaf320b1f3b66072514a2",
+    "type_hash": "637828473",
+    "printed": "ResidualComplexity.ridge_trace_bounds {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z)\n  (U : Matrix (Fin P) (Fin P) ℝ) (t : ℝ) :\n  have A := ResidualComplexity.ridgeGram X;\n  have Ψ := U * U.transpose;\n  have x := (↑P)⁻¹ * (A * Ψ).trace;\n  have y := (↑P)⁻¹ * (A * A * Ψ).trace;\n  have p := (↑P)⁻¹ * Ψ.trace;\n  2 * t * x - t ^ 2 * (z * x + y) ≤ ResidualComplexity.ridgeTrace X z Ψ ∧\n    z * (2 * t * p - t ^ 2 * (z * p + x)) ≤ p - ResidualComplexity.ridgeTrace X z Ψ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.score_floor_of_events",
+    "kind": "theorem",
+    "module": "RidgeBounds",
+    "file": "ResidualComplexity/RidgeBounds.lean",
+    "line": 108,
+    "last": 121,
+    "source_sha256": "6ded495b4cd03850cc17b5e6ebf5b3dae4a8493c87e6eb08f25c1c4a4065244c",
+    "code_sha256": "57f448aaf90b1120dee0ea7448d39e059e32e78aa063ef1bc5e94951594a6a7e",
+    "type_hash": "2693579255",
+    "printed": "ResidualComplexity.score_floor_of_events.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (E : ℕ → Set Ω) {δ m a : ℝ} (hδ : 0 < δ)\n  (hE : ∀ᶠ (n : ℕ) in Filter.atTop, δ ≤ μ.real (E n)) {Y : ℕ → Ω → ℝ}\n  (hY : MeasureTheory.TendstoInMeasure μ Y Filter.atTop fun x => a)\n  (hm : ∀ᶠ (n : ℕ) in Filter.atTop, ∀ ω ∈ E n, m ≤ Y n ω) : m ≤ a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_trace_strict",
+    "kind": "theorem",
+    "module": "RidgeBounds",
+    "file": "ResidualComplexity/RidgeBounds.lean",
+    "line": 126,
+    "last": 176,
+    "source_sha256": "6ded495b4cd03850cc17b5e6ebf5b3dae4a8493c87e6eb08f25c1c4a4065244c",
+    "code_sha256": "0a73e701b728a8b8342a423c4d0f6f7bdcafce4a6afb6cef53eaa7697f4b6932",
+    "type_hash": "631013866",
+    "printed": "ResidualComplexity.ridge_trace_strict.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)\n  (U : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ) (E : ℕ → Set Ω) {δ z b ψ ν a k : ℝ} (hδ : 0 < δ) (hz : 0 < z)\n  (hb : 0 < b) (ha : 0 < a) (hk : 0 < k) (hE : ∀ᶠ (n : ℕ) in Filter.atTop, δ ≤ μ.real (E n))\n  (hψ : Filter.Tendsto (fun n => (↑(P n))⁻¹ * (U n * (U n).transpose).trace) Filter.atTop (nhds ψ))\n  (hν :\n    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeTrace (X n ω) z (U n * (U n).transpose))\n      Filter.atTop fun x => ν)\n  (hm :\n    ∀ᶠ (n : ℕ) in Filter.atTop,\n      ∀ ω ∈ E n,\n        have A := ResidualComplexity.ridgeGram (X n ω);\n        have Ψ := U n * (U n).transpose;\n        have x := (↑(P n))⁻¹ * (A * Ψ).trace;\n        have y := (↑(P n))⁻¹ * (A * A * Ψ).trace;\n        have p := (↑(P n))⁻¹ * Ψ.trace;\n        a ≤ x ∧ a ≤ p ∧ z * x + y ≤ k ∧ z * p + x ≤ k) :\n  0 < b * ν ∧ b * ν < b * ψ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.centeredProduct",
+    "kind": "def",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 13,
+    "last": 15,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "db2ed4a410a8fa93c50c95abee19ba7889901a39da6995c8d0cf4c88fa2c2256",
+    "type_hash": "2549645189",
+    "printed": "ResidualComplexity.centeredProduct {P : ℕ} (s : ℝ) (β : Fin P → ℝ) (i : Fin P × Fin P) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.pairedMoments",
+    "kind": "def",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 20,
+    "last": 23,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "f75f142743aa773b9316d53bf1a8a9db3b0eec231d1506d51094151df6cc16a0",
+    "type_hash": "496137501",
+    "printed": "ResidualComplexity.pairedMoments {P : ℕ} (d e : Fin P × Fin P → ℝ) : Matrix (Fin P × Fin P) (Fin P × Fin P) ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.centered_quadratic_form",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 26,
+    "last": 38,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "f3ab731a204045e10b80e1613868ce25e7917f21166d71706387e79ae7e3e02c",
+    "type_hash": "1178201792",
+    "printed": "ResidualComplexity.centered_quadratic_form {P : ℕ} (s : ℝ) (β : Fin P → ℝ) (M : Matrix (Fin P) (Fin P) ℝ) :\n  β ⬝ᵥ M.mulVec β - s * M.trace = ResidualComplexity.centeredProduct s β ⬝ᵥ fun i => M i.1 i.2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.paired_variance_bound",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 41,
+    "last": 63,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "d6d57239efde8a80a6e37e9d6a7e72333fc18166105c81380a853b5a1cf73bb4",
+    "type_hash": "2651294341",
+    "printed": "ResidualComplexity.paired_variance_bound {P : ℕ} (d e : Fin P × Fin P → ℝ) (r : ℝ) (hd : ∀ (i : Fin P × Fin P), d i ≤ r)\n  (he : ∀ (i : Fin P × Fin P), 0 ≤ e i ∧ e i ≤ r) (m : Fin P × Fin P → ℝ) :\n  m ⬝ᵥ (ResidualComplexity.pairedMoments d e).mulVec m ≤ 2 * r * ∑ i, m i ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_filter_contraction",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 66,
+    "last": 92,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "6f3b558b0d2660b405cdecb96696a2b4167c90f875b84e2a52ae468d4cfb6404",
+    "type_hash": "4110118960",
+    "printed": "ResidualComplexity.ridge_filter_contraction {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z)\n  (y : Fin P → ℝ) :\n  have w := (ResidualComplexity.ridgeGram X * (z • 1 + ResidualComplexity.ridgeGram X)⁻¹).mulVec y;\n  w ⬝ᵥ w ≤ y ⬝ᵥ y",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_matrix_energy",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 95,
+    "last": 109,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "6eb7b9b69b7e5f8d5d181e39ef4ef3c22a78dddae85474eb33a9504af3dffd65",
+    "type_hash": "3676844210",
+    "printed": "ResidualComplexity.ridge_matrix_energy {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z L : ℝ} (hz : 0 < z)\n  (Ψ : Matrix (Fin P) (Fin P) ℝ) (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v) :\n  have M := ResidualComplexity.ridgeGram X * (z • 1 + ResidualComplexity.ridgeGram X)⁻¹ * Ψ;\n  ∑ i, M i.1 i.2 ^ 2 ≤ ↑P * L ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_signal_variance",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 113,
+    "last": 141,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "bc1d7cf03cb51475ad22d514b21a4ac6fbfdccf252b3763731a297a4dab6600a",
+    "type_hash": "1019327093",
+    "printed": "ResidualComplexity.ridge_signal_variance.{u_1} {Θ : Type u_1} [MeasurableSpace Θ] (ν : MeasureTheory.Measure Θ)\n  {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (β : Θ → Fin P → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) {z b L K : ℝ} (hz : 0 < z)\n  (hK : 0 ≤ K) (hP : 0 < P) (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v)\n  (d e : Fin P × Fin P → ℝ) (hd : ∀ (i : Fin P × Fin P), d i ≤ K / ↑P ^ 2)\n  (he : ∀ (i : Fin P × Fin P), 0 ≤ e i ∧ e i ≤ K / ↑P ^ 2)\n  (hf :\n    ∀ (i j : Fin P × Fin P),\n      MeasureTheory.Integrable\n        (fun t =>\n          ResidualComplexity.centeredProduct (b / ↑P) (β t) i * ResidualComplexity.centeredProduct (b / ↑P) (β t) j)\n        ν)\n  (h4 :\n    ∀ (i j : Fin P × Fin P),\n      ∫ (t : Θ),\n          ResidualComplexity.centeredProduct (b / ↑P) (β t) i * ResidualComplexity.centeredProduct (b / ↑P) (β t) j ∂ν =\n        ResidualComplexity.pairedMoments d e i j) :\n  ∫ (t : Θ), (ResidualComplexity.ridgeSignal X z Ψ (β t) - b * ResidualComplexity.ridgeTrace X z Ψ) ^ 2 ∂ν ≤\n    2 * K * L ^ 2 / ↑P",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.score_rescale_limit",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 144,
+    "last": 161,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "f74677d0c14ab48b9c6a5fea552b7c40959a7c34dca7e3947ccc4c714c09323e",
+    "type_hash": "231542596",
+    "printed": "ResidualComplexity.score_rescale_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] {U : ℕ → Ω → ℝ} {a b : ℝ} {c : ℕ → ℝ}\n  (hc : Filter.Tendsto c Filter.atTop (nhds b)) (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => c n * U n ω) Filter.atTop fun x => b * a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_quadratic_concentration",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 165,
+    "last": 192,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "3f59bb569c38a3f63c44478589442da7afef3cf1a0bca192f678c22e7dcb6f4d",
+    "type_hash": "2576566655",
+    "printed": "ResidualComplexity.ridge_quadratic_concentration.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]\n  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)\n  (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ) (b : ℕ → ℝ) {z L K : ℝ}\n  (hz : 0 < z) (hK : 0 ≤ K) (hP : ∀ (n : ℕ), 0 < P n) (hp : Filter.Tendsto P Filter.atTop Filter.atTop)\n  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)\n  (d e : (n : ℕ) → Fin (P n) × Fin (P n) → ℝ) (hd : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), d n i ≤ K / ↑(P n) ^ 2)\n  (he : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), 0 ≤ e n i ∧ e n i ≤ K / ↑(P n) ^ 2)\n  (hf :\n    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),\n      MeasureTheory.Integrable\n        (fun t =>\n          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *\n            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j)\n        ν)\n  (h4 :\n    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),\n      ∫ (t : Θ),\n          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *\n            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j ∂ν =\n        ResidualComplexity.pairedMoments (d n) (e n) i j)\n  (hi :\n    ∀ (n : ℕ),\n      MeasureTheory.Integrable\n        (fun p =>\n          (ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -\n              b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) ^\n            2)\n        (μ.prod ν)) :\n  MeasureTheory.TendstoInMeasure (μ.prod ν)\n    (fun n p =>\n      ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -\n        b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n))\n    Filter.atTop fun x => 0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.ridge_return_of_trace",
+    "kind": "theorem",
+    "module": "RidgeMoment",
+    "file": "ResidualComplexity/RidgeMoment.lean",
+    "line": 197,
+    "last": 237,
+    "source_sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+    "code_sha256": "be928e892cf496cf5be85cdc763d0380d6c8bbbc82806458b2f3404247e03c5e",
+    "type_hash": "490948728",
+    "printed": "ResidualComplexity.ridge_return_of_trace.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]\n  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)\n  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)\n  (b : ℕ → ℝ) {z L B C : ℝ} (hz : 0 < z) (hP : Filter.Tendsto P Filter.atTop Filter.atTop)\n  (hb : ∀ (n : ℕ), 0 ≤ b n ∧ b n ≤ B)\n  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)\n  (hf : ∀ (n : ℕ) (i j : Fin (P n)), MeasureTheory.Integrable (fun t => β n t i * β n t j) ν)\n  (hβ : ∀ (n : ℕ) (i j : Fin (P n)), ∫ (t : Θ), β n t i * β n t j ∂ν = ((b n / ↑(P n)) • 1) i j)\n  (hη : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω) μ)\n  (hC : ∀ (n : ℕ), ∫ (ω : Ω), (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω ∂μ ≤ C)\n  (hi :\n    ∀ (n : ℕ),\n      MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1) ^ 2)\n        (μ.prod ν))\n  (hpos : ∀ (n : ℕ), 0 < P n) (hSym : ∀ (n : ℕ), (Ψ n).transpose = Ψ n) {K : ℝ} (hK : 0 ≤ K)\n  (d e : (n : ℕ) → Fin (P n) × Fin (P n) → ℝ) (hd : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), d n i ≤ K / ↑(P n) ^ 2)\n  (he : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), 0 ≤ e n i ∧ e n i ≤ K / ↑(P n) ^ 2)\n  (hf4 :\n    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),\n      MeasureTheory.Integrable\n        (fun t =>\n          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *\n            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j)\n        ν)\n  (h4 :\n    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),\n      ∫ (t : Θ),\n          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *\n            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j ∂ν =\n        ResidualComplexity.pairedMoments (d n) (e n) i j)\n  (hi4 :\n    ∀ (n : ℕ),\n      MeasureTheory.Integrable\n        (fun p =>\n          (ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -\n              b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) ^\n            2)\n        (μ.prod ν))\n  {bStar νStar : ℝ} (hbStar : Filter.Tendsto b Filter.atTop (nhds bStar))\n  (htrace :\n    MeasureTheory.TendstoInMeasure (μ.prod ν) (fun n p => ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) Filter.atTop\n      fun x => νStar) :\n  MeasureTheory.TendstoInMeasure (μ.prod ν)\n    (fun n p =>\n      ResidualComplexity.ridgeFit (X n p.1) z ((X n p.1).mulVec (β n p.2) + η n p.1) ⬝ᵥ (Ψ n).mulVec (β n p.2))\n    Filter.atTop fun x => bStar * νStar",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 7
+  },
+  {
+    "name": "ResidualComplexity.weighted_selection_bound",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 17,
+    "last": 34,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "c32f48a6b8905dab9f2532d8cdd48de7d993db3706bc79e53bcafb66afe2acd7",
+    "type_hash": "657878187",
+    "printed": "ResidualComplexity.weighted_selection_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (a d : ι → ℝ)\n  (s : Finset ι) (t : ℝ) (hd0 : ∀ (i : ι), 0 ≤ d i) (hd1 : ∀ (i : ι), d i ≤ 1) (hmass : ∑ i, d i = ↑s.card)\n  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) : ∑ i, a i * d i ≤ ∑ i ∈ s, a i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.quadratic_form_eigenbasis",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 41,
+    "last": 50,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "2ec46710f6a0c1a4c89ceef4e592b8159e1a2159557e8fcb0d5473ef2b48b7f3",
+    "type_hash": "403475385",
+    "printed": "ResidualComplexity.quadratic_form_eigenbasis.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype ι] (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ)\n  (heig : ∀ (i : ι), T (b i) = a i • b i) (x : H) : inner ℝ x (T x) = ∑ i, a i * inner ℝ (b i) x ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.quadratic_form_le_eigen_cap",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 53,
+    "last": 59,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "bdee444c10eadd9f3f02a27d8c1ce855455b39458c92137c1e7dde8d654ea9aa",
+    "type_hash": "3733774833",
+    "printed": "ResidualComplexity.quadratic_form_le_eigen_cap.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype ι] (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ)\n  (heig : ∀ (i : ι), T (b i) = a i • b i) (L : ℝ) (hcap : ∀ (i : ι), a i ≤ L) (x : H) : inner ℝ x (T x) ≤ L * ‖x‖ ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.frame_overlap_properties",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 63,
+    "last": 74,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "8493f2e5c608bb9b997634db5d65020676a0aa0cc67a337dd4200ba72e145bbb",
+    "type_hash": "2225470840",
+    "printed": "ResidualComplexity.frame_overlap_properties.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype ι] {κ : Type u_3} [Fintype κ] (b : OrthonormalBasis ι ℝ H) (v : κ → H)\n  (hv : Orthonormal ℝ v) :\n  (∀ (i : ι), 0 ≤ ∑ j, inner ℝ (b i) (v j) ^ 2) ∧\n    (∀ (i : ι), ∑ j, inner ℝ (b i) (v j) ^ 2 ≤ 1) ∧ ∑ i, ∑ j, inner ℝ (b i) (v j) ^ 2 = ↑(Fintype.card κ)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.ky_fan_frame",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 78,
+    "last": 92,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "e4a94e7f2583b9ffc5fab5e504069991bbaae8efc37670320f503630dcd094d9",
+    "type_hash": "3192274105",
+    "printed": "ResidualComplexity.ky_fan_frame.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]\n  [InnerProductSpace ℝ H] [Fintype ι] {κ : Type u_3} [Fintype κ] [DecidableEq ι] (T : H →ₗ[ℝ] H)\n  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (v : κ → H) (hv : Orthonormal ℝ v)\n  (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ) (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) :\n  ∑ j, inner ℝ (v j) (T (v j)) ≤ ∑ i ∈ s, a i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.matrix_rayleigh_bound",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 102,
+    "last": 115,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "ae488209e41399416c0918403e45b79c1a08907452fd3bcee0212d72bca6b241",
+    "type_hash": "1237204142",
+    "printed": "ResidualComplexity.matrix_rayleigh_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι ℝ)\n  (hA : A.IsHermitian) (L : ℝ) (hcap : ∀ (i : ι), hA.eigenvalues i ≤ L) (w : ι → ℝ) : w ⬝ᵥ A.mulVec w ≤ L * ∑ i, w i ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.largestEigenvalue",
+    "kind": "def",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 118,
+    "last": 120,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "28e4c5d6fe353aedb1805d565ff480ad0b450a9dc1911d93953eb092fe54a049",
+    "type_hash": "1312394126",
+    "printed": "ResidualComplexity.largestEigenvalue.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] {A : Matrix ι ι ℝ}\n  (hA : A.IsHermitian) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.eigenvalue_le_largest",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 122,
+    "last": 125,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "19cda7c29806bdc5095f498b3bec485c5d12dfd53710ff06d404bc005d3fd16c",
+    "type_hash": "1614106584",
+    "printed": "ResidualComplexity.eigenvalue_le_largest.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  {A : Matrix ι ι ℝ} (hA : A.IsHermitian) (i : ι) : hA.eigenvalues i ≤ ResidualComplexity.largestEigenvalue hA",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.largestEigenvalue_nonneg",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 127,
+    "last": 130,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "690c1e539d2e23798ea62700da3eb1a2ff8ebda7f82f87f6e334928f863e1230",
+    "type_hash": "843732425",
+    "printed": "ResidualComplexity.largestEigenvalue_nonneg.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]\n  {A : Matrix ι ι ℝ} (hA : A.PosSemidef) : 0 ≤ ResidualComplexity.largestEigenvalue ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.covariance_redundancy_eigenvalue",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 134,
+    "last": 147,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "8f95175c14580588b6eeb44b3eef5a9a9c577b1d1948055fa2957d343fe89d6c",
+    "type_hash": "1487450933",
+    "printed": "ResidualComplexity.covariance_redundancy_eigenvalue.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {H : Type u_2}\n  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [Nonempty ι] (u : ι → H) (y p : H)\n  (hprojection : ∀ (i : ι), inner ℝ (u i) y = inner ℝ (u i) p) :\n  ∑ i, inner ℝ (u i) y ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * ‖p‖ ^ 2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.redundancy_projection_ratio",
+    "kind": "theorem",
+    "module": "Spectral",
+    "file": "ResidualComplexity/Spectral.lean",
+    "line": 151,
+    "last": 172,
+    "source_sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+    "code_sha256": "c78c8c9b274760869f11798bed4c02b22eb45210d8d386b9221365610865119c",
+    "type_hash": "1389947104",
+    "printed": "ResidualComplexity.redundancy_projection_ratio.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {H : Type u_2}\n  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [Nonempty ι] (u : ι → H) (K : Submodule ℝ H)\n  [K.HasOrthogonalProjection] (hu : ∀ (i : ι), u i ∈ K) (y : H) (hy : y ≠ 0) :\n  (∑ i, inner ℝ (u i) y ^ 2) / ‖y‖ ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * (‖K.starProjection y‖ ^ 2 / ‖y‖ ^ 2) ∧\n    ResidualComplexity.largestEigenvalue ⋯ * (‖K.starProjection y‖ ^ 2 / ‖y‖ ^ 2) ≤\n      ResidualComplexity.largestEigenvalue ⋯",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 2
+  },
+  {
+    "name": "ResidualComplexity.score_mapping",
+    "kind": "theorem",
+    "module": "Timing",
+    "file": "ResidualComplexity/Timing.lean",
+    "line": 14,
+    "last": 27,
+    "source_sha256": "3fef83954edcfc741c6b93cab2a4343fda73555a954cb623e270cdf1cef99758",
+    "code_sha256": "1552d63dc028f2939f8ceddcf13ee2ea2a211740222c99ededab431002ee6875",
+    "type_hash": "3289000645",
+    "printed": "ResidualComplexity.score_mapping.{u_1, u_2, u_3} {Ω : Type u_1} {A : Type u_2} {B : Type u_3} [MeasurableSpace Ω]\n  [PseudoMetricSpace A] [PseudoMetricSpace B] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]\n  (X : ℕ → Ω → A) (a : A) (f : A → B) (hf : ContinuousAt f a)\n  (h : MeasureTheory.TendstoInMeasure μ X Filter.atTop fun x => a) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => f (X n ω)) Filter.atTop fun x => f a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.ols_consistency",
+    "kind": "theorem",
+    "module": "Timing",
+    "file": "ResidualComplexity/Timing.lean",
+    "line": 32,
+    "last": 48,
+    "source_sha256": "3fef83954edcfc741c6b93cab2a4343fda73555a954cb623e270cdf1cef99758",
+    "code_sha256": "46510f5397497bd2e6298337ec16badfdc4c7460e0c226fa41329c6426dc4c30",
+    "type_hash": "1949320677",
+    "printed": "ResidualComplexity.ols_consistency.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] [Fintype ι]\n  [DecidableEq ι] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (G : Matrix ι ι ℝ) (b : ι → ℝ)\n  (A : ℕ → Ω → Matrix ι ι ℝ) (v : ℕ → Ω → ι → ℝ) (hG : IsUnit G.det)\n  (h : MeasureTheory.TendstoInMeasure μ (fun n ω => (A n ω, v n ω)) Filter.atTop fun x => (G, G.mulVec b)) :\n  MeasureTheory.TendstoInMeasure μ (fun n ω => (A n ω)⁻¹.mulVec (v n ω)) Filter.atTop fun x => b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 6
+  },
+  {
+    "name": "ResidualComplexity.timing_optimum",
+    "kind": "theorem",
+    "module": "Timing",
+    "file": "ResidualComplexity/Timing.lean",
+    "line": 53,
+    "last": 67,
+    "source_sha256": "3fef83954edcfc741c6b93cab2a4343fda73555a954cb623e270cdf1cef99758",
+    "code_sha256": "403c318d49e9843e1fbade504bb3e36e50f34aa7e06fb06944fd298b497f7db8",
+    "type_hash": "1461685519",
+    "printed": "ResidualComplexity.timing_optimum.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (h : H)\n  (h0 : 0 < ‖h‖ ^ 2) (h1 : ‖h‖ ^ 2 < 1) :\n  IsGreatest {r | ∃ x, inner ℝ x h ^ 2 < ‖x‖ ^ 2 ∧ r = inner ℝ x h ^ 2 / (‖x‖ ^ 2 - inner ℝ x h ^ 2)}\n    (‖h‖ ^ 2 / (1 - ‖h‖ ^ 2))",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.lag_payoff",
+    "kind": "theorem",
+    "module": "Timing",
+    "file": "ResidualComplexity/Timing.lean",
+    "line": 70,
+    "last": 80,
+    "source_sha256": "3fef83954edcfc741c6b93cab2a4343fda73555a954cb623e270cdf1cef99758",
+    "code_sha256": "521a15321b0e59c520e4222f3b0371b60f46305de94754fb6009250fb895e839",
+    "type_hash": "2896913315",
+    "printed": "ResidualComplexity.lag_payoff.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] [Fintype ι]\n  (μ : MeasureTheory.Measure Ω) (x : ι → Ω → ℝ) (y : Ω → ℝ) (w c : ι → ℝ) (m : ℝ)\n  (hi : ∀ (i : ι), MeasureTheory.Integrable (fun ω => x i ω * y ω) μ)\n  (hc : ∀ (i : ι), ∫ (ω : Ω), x i ω * y ω ∂μ - m ^ 2 = c i) :\n  ∫ (ω : Ω), (∑ i, w i * x i ω) * y ω ∂μ = m ^ 2 * ∑ i, w i + ∑ i, w i * c i",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 9
+  },
+  {
+    "name": "ResidualComplexity.integrable_second_products",
+    "kind": "theorem",
+    "module": "VarianceShare",
+    "file": "ResidualComplexity/VarianceShare.lean",
+    "line": 24,
+    "last": 29,
+    "source_sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+    "code_sha256": "8971fe9b7f3676d4dfce2952c0e6c001a8ee5112b7cceae5bf105a70176f4c66",
+    "type_hash": "481225650",
+    "printed": "ResidualComplexity.integrable_second_products.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]\n  (ν : MeasureTheory.Measure X) (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν) :\n  MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.centered_signal_variance",
+    "kind": "theorem",
+    "module": "VarianceShare",
+    "file": "ResidualComplexity/VarianceShare.lean",
+    "line": 33,
+    "last": 42,
+    "source_sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+    "code_sha256": "2b24042e7de780dc94275fa9f9f051f5bb0e74cb75232544183dd091091e0707",
+    "type_hash": "2368132559",
+    "printed": "ResidualComplexity.centered_signal_variance.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]\n  (ν : MeasureTheory.Measure X) [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ)\n  (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν) (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (w : ι → ℝ) :\n  ProbabilityTheory.variance (fun x => S x ⬝ᵥ w) ν = ∫ (x : X), (S x ⬝ᵥ w) ^ 2 ∂ν",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.varianceShare",
+    "kind": "def",
+    "module": "VarianceShare",
+    "file": "ResidualComplexity/VarianceShare.lean",
+    "line": 46,
+    "last": 50,
+    "source_sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+    "code_sha256": "d17c8ce367b0edfba19d35fe36dbb6b5c34b89d13d52e6daabcccfa0983ed22b",
+    "type_hash": "3712385200",
+    "printed": "ResidualComplexity.varianceShare.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]\n  [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)\n  (μ : MeasureTheory.Measure Y) (β : Y → ι → ℝ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ) : ℝ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.varianceShare_eq_simpleShare",
+    "kind": "theorem",
+    "module": "VarianceShare",
+    "file": "ResidualComplexity/VarianceShare.lean",
+    "line": 53,
+    "last": 61,
+    "source_sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+    "code_sha256": "28ef4cac1f96e05ae2265fdc37e62a89738b4c2ca7b434806ab27e740b5d5420",
+    "type_hash": "1567046200",
+    "printed": "ResidualComplexity.varianceShare_eq_simpleShare.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]\n  [DecidableEq ι] [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X)\n  [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν)\n  (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (μ : MeasureTheory.Measure Y) (β : Y → ι → ℝ) (H : Matrix ι ι ℝ)\n  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)\n  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :\n  ResidualComplexity.varianceShare ν S μ β H V = ResidualComplexity.simpleShare μ β H V",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  },
+  {
+    "name": "ResidualComplexity.varianceShare_maximum",
+    "kind": "theorem",
+    "module": "VarianceShare",
+    "file": "ResidualComplexity/VarianceShare.lean",
+    "line": 65,
+    "last": 99,
+    "source_sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+    "code_sha256": "df472ac75224c28b755bac42a798252f3978081fd63fcfef65126c40823f7c5d",
+    "type_hash": "3337841347",
+    "printed": "ResidualComplexity.varianceShare_maximum.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]\n  [DecidableEq ι] [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X)\n  [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν)\n  (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (μ : MeasureTheory.Measure Y) [MeasureTheory.IsProbabilityMeasure μ]\n  (β : Y → ι → ℝ) (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ)\n  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H)\n  (htr : 0 < (ResidualComplexity.secondMoment μ β * ResidualComplexity.secondMoment ν S).trace)\n  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :\n  let T := Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose);\n  have hT := ⋯;\n  ∫ (ω : Y), ProbabilityTheory.variance (fun x => S x ⬝ᵥ β ω) ν ∂μ =\n      (ResidualComplexity.secondMoment μ β * ResidualComplexity.secondMoment ν S).trace ∧\n    IsGreatest\n      {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ ResidualComplexity.varianceShare ν S μ β H V = r}\n      ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "page": 4
+  }
+]

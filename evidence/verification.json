@@ -1,0 +1,1237 @@
+{
+  "edition": "V9 / 2026-11-30",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "pins": {
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+  },
+  "tests": {
+    "Approximation.lean": 11,
+    "Heterogeneous.lean": 6,
+    "Limits.lean": 10,
+    "Returns.lean": 21,
+    "Ridge.lean": 15,
+    "RidgeBounds.lean": 2
+  },
+  "checkers": {
+    "lean-lsp-mcp": "0.33.0",
+    "mcp": "2.2.0"
+  },
+  "diagnostics": {
+    "ResidualComplexity/Approximation.lean": {
+      "sha256": "2c40b5acc61d83d03471e0547b28b2969c17247abd99020b2ae5d926a25bc00c",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 15,
+          "pattern": "local notation"
+        },
+        {
+          "line": 109,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "ResidualComplexity/ApproximationOLS.lean": {
+      "sha256": "949daaaa424c77e8a12b19585b34b499fd75a7457829a75870250a588fb751cd",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 80,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "ResidualComplexity/BoundaryChecks.lean": {
+      "sha256": "076720f50dcdf4aa9e3ba81df847f0552d165496712da9b7978cf1734b30ae77",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Centered.lean": {
+      "sha256": "aae89132f59d83548c1ff806c8418745aa30e2e9feba11a353d3f54ed8e64e16",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Corollary.lean": {
+      "sha256": "837f9f60116ae1126352762611ba9ec1000774a62514b78fb32859fe1447fa32",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 11,
+          "pattern": "local instance"
+        },
+        {
+          "line": 15,
+          "pattern": "local notation"
+        }
+      ]
+    },
+    "ResidualComplexity/Extensions.lean": {
+      "sha256": "a72e0ec88f31d2079830c2884be3fbb9d4f49b4f3793b12d65cceb6c7d023534",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/FiniteBounds.lean": {
+      "sha256": "1597c3be205cdc4fde6de0a28231aa795bd690664352ece00e81fb044aceaa51",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Heterogeneous.lean": {
+      "sha256": "3bfad5c7151238c8e00bd01490b51366819cb1e3f29d933422dfbb48d226abc3",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 14,
+          "pattern": "local notation"
+        }
+      ]
+    },
+    "ResidualComplexity/Limits.lean": {
+      "sha256": "5f515e33e883c11b05a71bda55e2d782962dc070de0616dd59efa64185b40434",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 51,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "ResidualComplexity/Population.lean": {
+      "sha256": "d9aed9c3aca6019648d6a0eb94a049b920f56d00f6e3dae119340cacd57e2784",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 15,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "ResidualComplexity/Portfolio.lean": {
+      "sha256": "ef78fcefa8889fa20e93b176f9773ee809249ec54ef9ca36ac81a782a6247fba",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Principal.lean": {
+      "sha256": "fb465714fce926969279d5d7ad6c42f6bdf0814828bf7ba2b162b3ab324f71dd",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 15,
+          "pattern": "local notation"
+        },
+        {
+          "line": 60,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "ResidualComplexity/Projection.lean": {
+      "sha256": "d00dca7bc546a5736df8f2a17cdd097d2cb2588a571fb6dfbf02ce956a27669d",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Residual.lean": {
+      "sha256": "0e9e5d01d5e841442308bfb8edea61bf2af3d83d68c1b857478a50c0390873a1",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Returns.lean": {
+      "sha256": "0514efdec7db80889d2f48cc431e04c2c8fff95c4506bfe88ea5f3515db9850c",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Ridge.lean": {
+      "sha256": "8831f3cadf1d6597e1c02cd3372626df590420b1f0b8fce8b221d2907d782810",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/RidgeBounds.lean": {
+      "sha256": "6ded495b4cd03850cc17b5e6ebf5b3dae4a8493c87e6eb08f25c1c4a4065244c",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/RidgeMoment.lean": {
+      "sha256": "a84ca6f16cb6e9804b951ed874d25136d7a633695f049bdb85875d2cdf55916c",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Spectral.lean": {
+      "sha256": "4620bb659fd2a142cd9de56d880e641e63d67492d470312818bbcdf7afd08477",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/Timing.lean": {
+      "sha256": "3fef83954edcfc741c6b93cab2a4343fda73555a954cb623e270cdf1cef99758",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity/VarianceShare.lean": {
+      "sha256": "f3b0c3dd794c584a2d05b3edd0b49ee6a8220da92cec67de18e55fdfb779812b",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": [
+        {
+          "line": 17,
+          "pattern": "local notation"
+        },
+        {
+          "line": 19,
+          "pattern": "local instance"
+        }
+      ]
+    },
+    "Tests/Approximation.lean": {
+      "sha256": "6338f9488b5a1c4b9c7c4df96222db780f12d6f83ae15d3590c0fec01f12428b",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Tests/Heterogeneous.lean": {
+      "sha256": "d8695d58a29b6255307468bc38e3b898dfdb747f360d2d9fbb0d0d415475f1f3",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Tests/Limits.lean": {
+      "sha256": "053534a01fdad7d1953eadadde50374fe25ebdb0fa428091fc98d1e0365f7131",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Tests/Returns.lean": {
+      "sha256": "ae3024610993756ffcc16ce2f5d6fc30fa2fcd975b7dd9e24dc0d86007821264",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Tests/Ridge.lean": {
+      "sha256": "827799d5522098a00d35a081dd0366a6857f6ab702e95649f5b06a3989fc6407",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Tests/RidgeBounds.lean": {
+      "sha256": "cf5a4aced8c2625cc5529e9380f704f65bef28ae4bba7800d53b816879e9214a",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "ResidualComplexity.lean": {
+      "sha256": "18d46a29da374664edbc98c17e85bea65fb24299d552c40c3bf2c23124a48852",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    },
+    "Verify.lean": {
+      "sha256": "05f35663bc7a6dc505f783a8a7ee7442f8331a6efceb133b01262acb835f50f1",
+      "complete": true,
+      "errors": 0,
+      "warnings": 0,
+      "source_scan": []
+    }
+  },
+  "lean_verify": {
+    "ResidualComplexity.realize_predictor_space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.transformed_directions_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.trace_eigenspace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare_maximum_of_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.trace_euclidean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.expected_transformed_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare_eq_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.predictive_content_posSemidef": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare_eigenspace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.predictor_gram_invertible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ols_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ols_captured_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.predictive_spectrum_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.signal_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.populationSlope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.populationSlope_minimizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simpleShare_eq_population": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.covariance_factor_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.BoundaryChecks.singularCov": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.BoundaryChecks.singularCov_psd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.BoundaryChecks.singular_finite_sharpe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.BoundaryChecks.singular_premium_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.BoundaryChecks.null_direction_arbitrage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.intercept": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centeredL2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centeredL2_ae": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_norm_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.intercept_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.regressionFit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_gram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_regression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.population_redundancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.standardized_share": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.signal_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.pricing_kernel_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.portfolio_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_orthogonal_intercept": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.orthogonal_shares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.modelShares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.isotropic_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.isotropic_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.isotropic_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.inverse_weighted_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.observed_block_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.positive_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.small_cross_large_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.common_factor_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.normalized_to_sharpe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.slope_loss_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.inner_sq_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.covariance_redundancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_necessary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_caps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_trace_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.coefficient_cap_of_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_model_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_eigenvalue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.heterogeneous_content_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.best_limit_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.vanishing_share": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.predictive_rayleigh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.isotropic_transport": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.fixed_rank_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.infinite_bulk_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.finite_rank_capture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.secondMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.expected_quadratic_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.expected_total_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.projection_energy_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.expected_projected_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.secondMoment_linear_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.AllPortfolioSharpeBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.premium_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.zero_variance_zero_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.premium_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.square_summable_of_uniform_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.covariance_factor_on_eigenvector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.principal_space_preserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.principal_attains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.frameProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.frameProjection_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.trace_frameProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.frameProjection_eq_starProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ky_fan_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.projection_share_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.eigenframe_attains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.projection_dimension_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.share_scale_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ky_fan_symmetric_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ky_fan_top_k": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_signal_noise_decomposition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.hybrid_payoff_linearity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.squaredSharpeSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.squaredSharpeSup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.sharpe_bound_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.tangency_attains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.tangency_of_no_null_premium": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.premium_bound_of_sup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.sharpe_cases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.infinite_premia": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.premium_spike": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.unbounded_sharpe_sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ordinary_sharpe_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.scaled_sharpe_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.rayleigh_attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeGram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeFit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeSignal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_posDef": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_score_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_energy_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.mixed_linear_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_cross_second_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_tendsto_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_add_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_cross_vanishes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeTrace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_scale_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_score_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.test_affine_score": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.hybrid_score_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.simple_score_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_direction_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_trace_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_floor_of_events": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_trace_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centeredProduct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.pairedMoments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_quadratic_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.paired_variance_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_filter_contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_matrix_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_signal_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_rescale_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_quadratic_concentration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridge_return_of_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.weighted_selection_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.quadratic_form_eigenbasis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.quadratic_form_le_eigen_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.frame_overlap_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ky_fan_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.matrix_rayleigh_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.largestEigenvalue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.eigenvalue_le_largest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.largestEigenvalue_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.covariance_redundancy_eigenvalue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.redundancy_projection_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.score_mapping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ols_consistency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.timing_optimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.lag_payoff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.integrable_second_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centered_signal_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.varianceShare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.varianceShare_eq_simpleShare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.varianceShare_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.approximationContinuousENorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centeredL2.congr_simp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.centeredProduct.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.frameProjection.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.instContinuousENormMatrixReal_residualComplexity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.intercept.congr_simp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.intercept.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.largestEigenvalue.congr_simp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.pairedMoments.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.principalContinuousENorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.regressionFit.congr_simp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeFit.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.ridgeGram.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.secondMoment.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.signalContinuousENorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ResidualComplexity.varianceContinuousENorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "auxiliary": [
+    "ResidualComplexity.approximationContinuousENorm",
+    "ResidualComplexity.centeredL2.congr_simp",
+    "ResidualComplexity.centeredProduct.eq_1",
+    "ResidualComplexity.frameProjection.eq_1",
+    "ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1",
+    "ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity",
+    "ResidualComplexity.instContinuousENormMatrixReal_residualComplexity",
+    "ResidualComplexity.intercept.congr_simp",
+    "ResidualComplexity.intercept.eq_1",
+    "ResidualComplexity.largestEigenvalue.congr_simp",
+    "ResidualComplexity.pairedMoments.eq_1",
+    "ResidualComplexity.principalContinuousENorm",
+    "ResidualComplexity.regressionFit.congr_simp",
+    "ResidualComplexity.ridgeFit.eq_1",
+    "ResidualComplexity.ridgeGram.eq_1",
+    "ResidualComplexity.secondMoment.eq_1",
+    "ResidualComplexity.signalContinuousENorm",
+    "ResidualComplexity.varianceContinuousENorm"
+  ],
+  "controls": [
+    {
+      "success": true,
+      "timed_out": false,
+      "diagnostics": []
+    },
+    {
+      "success": false,
+      "timed_out": false,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "message": "Tactic `decide` proved that the proposition\n  1 = 2\nis false",
+          "line": 1,
+          "column": 31,
+          "category": "diagnostic"
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "lean/Recheck.lean": "654b0c601823f0ecc2ad910cac77ca07f9c75b57a954f3c20a3cf1b5a5e21ca1",
+    "lean/lakefile.toml": "2d89fcb1a9c64401c33542050b62b85b2918ea09be16d50aa83178119ce7a7fb",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lean/lake-manifest.json": "bb4447aabeee9da48eb00db728dce7c6144d7adcf65a43b2341e474f77b00c36",
+    "evidence/kernel.log": "403af2ead44fec44cd44a61b2737c1f4c523cd8777e1b3ef737f47036f950fff"
+  }
+}

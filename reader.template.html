@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Residual Complexity · Lean proof reader</title>
+<style>
+:root{--ink:#162e3a;--sea:#00635c;--accent:#a94a28;--paper:#fafaf6;--rule:#c5d4d0;color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding:18px}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.54 system-ui,sans-serif}
+a{color:var(--sea);text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #c46e31;outline-offset:2px}
+.banner{background:#132e39;color:white;border-bottom:5px solid #88c6b5}.inner,.grid{max-width:1200px;margin:auto;padding:0 36px}.inner{padding-top:36px;padding-bottom:36px}.eyebrow,small,h3{font:bold .77rem/1.45 system-ui;letter-spacing:.09em;text-transform:uppercase;color:var(--sea)}
+.banner .eyebrow{color:#9ddcc8}.banner p{margin:14px 0;max-width:68ch;color:#e2ebe9}.banner a{color:#bcf0df;margin-right:26px;font-size:.93rem}
+h1,h2{font:normal clamp(2.2rem,5.8vw,4.4rem)/1.07 Georgia,serif;letter-spacing:-.025em;margin:12px 0}h2{font-size:clamp(1.8rem,3.7vw,2.65rem)}
+.grid{display:grid;grid-template-columns:246px minmax(0,1fr);gap:52px;margin-top:34px}
+aside{position:sticky;top:22px;align-self:start;max-height:95vh;overflow:auto;padding:4px}
+nav a{display:block;text-decoration:none;font-size:15px;line-height:1.32;border-top:1px solid var(--rule);padding:11px 5px;color:var(--ink);font-weight:550}nav small{display:block;font-size:10px;margin-bottom:2px}nav a:hover{background:#e1efea}
+section{margin-bottom:62px}header{padding-bottom:22px}header p{max-width:66ch;margin:10px 0}section:target header{border-left:4px solid var(--sea);padding-left:16px}.pdf,.inside>a,.meta{font-size:.89rem}
+main{min-width:0}.tools{padding:18px 0 24px;display:flex;flex-wrap:wrap;gap:9px;align-items:center}.tools input,.tools button,.tools select{font:inherit;font-size:15px;background:white;border:1px solid #779690;color:var(--ink);padding:10px;border-radius:5px}.tools input{flex:1;min-width:130px}.tools button{cursor:pointer}#count{display:block;width:100%;font-size:.88rem}
+.scope{background:#e4f0eb;border-left:4px solid var(--sea);padding:15px 18px;font-size:.96rem}
+details{border-top:1px solid var(--rule);background:white}details:last-child{border-bottom:1px solid var(--rule)}summary{cursor:pointer;list-style:none;padding:13px 19px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:1.5rem;color:var(--sea)}details[open] summary:after{content:'−'}summary:hover,details[open] summary{background:#edf5f1}summary b{font:550 1rem/1.45 Consolas,monospace;display:block;overflow-wrap:anywhere}summary small{font-size:10.5px}details:target{border-left:4px solid var(--accent)}
+.inside{padding:15px 20px}h3{margin:22px 0 6px}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;padding:16px;line-height:1.56;font-size:14px;border-radius:4px;font-family:'JuliaMono','DejaVu Sans Mono',Consolas,monospace}.proof{background:#132e39;color:#f4f8f5}.statement{background:#f3f5ef}.meta{overflow-wrap:anywhere}
+footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--rule)}
+@media(max-width:800px){.grid{display:block}.inner,.grid{padding-left:18px;padding-right:18px}aside{position:static;max-height:none;margin-bottom:18px}nav{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}summary{padding:11px}.inside{padding:10px}pre{font-size:13px;padding:12px}}
+@media print{.banner,pre.proof{color:black;background:white}.banner p,.banner .eyebrow{color:black}aside,.tools{display:none}.grid{display:block}}
+</style></head>
+<body id="top"><div class="banner"><div class="inner"><div class="eyebrow">Mathematical supplement &nbsp; / &nbsp; V9 &nbsp; · &nbsp; 30 November 2026</div>
+<h1>Residual Complexity</h1><p>Select a result to read its Lean statement and proof offline. Extract the full folder to open the PDF and the source files.</p>
+<a href="report/verification.pdf">Verification PDF ↗</a><a href="ONBOARDING.md">Run Lean ↗</a><a href="declarations.csv">CSV index ↗</a></div></div>
+<div class="grid"><aside><nav aria-label="Proof topics"><!--MENU--></nav><a href="#top">Back to search ↑</a></aside>
+<main><div class="scope"><b>Formal scope</b><br>141 theorems and 21 definitions. The residual ridge return result assumes a mixed trace limit and moment conditions. Read the hypotheses before applying a result.</div>
+<div class="tools" hidden><input type="search" id="q" placeholder="Search names, formulas or proof text" aria-label="Search proofs">
+<select id="kind" aria-label="Declaration kind"><option value="">All declarations</option><option value="theorem">Theorems</option><option value="definition">Definitions</option></select>
+<button id="clear">Reset</button><output id="count" aria-live="polite"></output></div>
+<!--CONTENT-->
+<footer>V9 proof reader &nbsp; / &nbsp; Lean 4.36.0 &nbsp; / &nbsp; <a href="#top">Back to search</a></footer></main></div>
+<script>
+const el=id=>document.getElementById(id),q=el('q'),kind=el('kind'),items=[...document.querySelectorAll('.result')],groups=[...document.querySelectorAll('section')];
+document.querySelector('.tools').hidden=false;
+function filter(){let n=0;const term=q.value.toLowerCase().trim();
+for(const d of items){d.hidden=!!((kind.value&&d.dataset.kind!==kind.value)||!(d.textContent+' '+d.parentElement.querySelector('header').textContent).toLowerCase().includes(term));if(!d.hidden)n++}
+for(const s of groups)s.hidden=!s.querySelector('details:not([hidden])');
+el('count').textContent=n?n+' of '+items.length+' declarations':'No matches. Try a shorter name or reset the filters.'}
+function reset(){kind.value=q.value='';filter()}
+function visit(){const d=el(decodeURIComponent(location.hash.slice(1)));if(!d)return;if(d.hidden)reset();if(d.tagName==='DETAILS')d.open=true;d.scrollIntoView()}
+q.oninput=kind.onchange=filter;el('clear').onclick=()=>{reset();q.focus()};window.addEventListener('hashchange',visit);
+document.querySelector('nav').onclick=()=>{reset();setTimeout(visit,0)};filter();visit();
+</script></body></html>

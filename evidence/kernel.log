@@ -1,0 +1,1260 @@
+ResidualComplexity.AllPortfolioSharpeBound|data|322414574
+ResidualComplexity.BoundaryChecks.null_direction_arbitrage|proof|2340921535
+ResidualComplexity.BoundaryChecks.singularCov_psd|proof|2911464446
+ResidualComplexity.BoundaryChecks.singularCov|data|2344372637
+ResidualComplexity.BoundaryChecks.singular_finite_sharpe|proof|1553478842
+ResidualComplexity.BoundaryChecks.singular_premium_bound|proof|3922333672
+ResidualComplexity.approximationContinuousENorm|data|137176344
+ResidualComplexity.best_limit_iff|proof|3252539446
+ResidualComplexity.centeredL2.congr_simp|proof|606482607
+ResidualComplexity.centeredL2_ae|proof|3127437180
+ResidualComplexity.centeredL2|data|3455661434
+ResidualComplexity.centeredProduct.eq_1|proof|1963744261
+ResidualComplexity.centeredProduct|data|2549645189
+ResidualComplexity.centered_gram|proof|2694733260
+ResidualComplexity.centered_inner|proof|1317884160
+ResidualComplexity.centered_norm_sq|proof|2654239537
+ResidualComplexity.centered_orthogonal_intercept|proof|3797486226
+ResidualComplexity.centered_quadratic_form|proof|1178201792
+ResidualComplexity.centered_regression|proof|2443811050
+ResidualComplexity.centered_signal_variance|proof|2368132559
+ResidualComplexity.coefficient_cap_of_shape|proof|2871154563
+ResidualComplexity.common_factor_limit|proof|1130032010
+ResidualComplexity.covariance_factor_exists|proof|3955606451
+ResidualComplexity.covariance_factor_on_eigenvector|proof|1151169727
+ResidualComplexity.covariance_redundancy_eigenvalue|proof|1487450933
+ResidualComplexity.covariance_redundancy|proof|3714590583
+ResidualComplexity.eigenframe_attains|proof|1336587449
+ResidualComplexity.eigenvalue_le_largest|proof|1614106584
+ResidualComplexity.expected_projected_energy|proof|4260102535
+ResidualComplexity.expected_quadratic_form|proof|1369872598
+ResidualComplexity.expected_total_energy|proof|1747392244
+ResidualComplexity.expected_transformed_inner|proof|3420694707
+ResidualComplexity.finite_rank_capture|proof|538846340
+ResidualComplexity.fixed_rank_limit|proof|292668607
+ResidualComplexity.frameProjection.eq_1|proof|1373028718
+ResidualComplexity.frameProjection_apply|proof|259353540
+ResidualComplexity.frameProjection_eq_starProjection|proof|2794624505
+ResidualComplexity.frameProjection|data|1592431426
+ResidualComplexity.frame_overlap_properties|proof|2225470840
+ResidualComplexity.heterogeneous_bounds|proof|2719250151
+ResidualComplexity.heterogeneous_caps|proof|3815302135
+ResidualComplexity.heterogeneous_content_bound|proof|1171361657
+ResidualComplexity.heterogeneous_eigenvalue|proof|1274213534
+ResidualComplexity.heterogeneous_limit|proof|212927757
+ResidualComplexity.heterogeneous_model_bound|proof|194736723
+ResidualComplexity.heterogeneous_necessary|proof|2794891145
+ResidualComplexity.heterogeneous_trace_rate|proof|3109904542
+ResidualComplexity.hybrid_payoff_linearity|proof|1504979849
+ResidualComplexity.hybrid_score_limit|proof|1714285707
+ResidualComplexity.infinite_bulk_limit|proof|1242465912
+ResidualComplexity.infinite_premia|proof|651769935
+ResidualComplexity.inner_sq_le|proof|2974277265
+ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1|data|137176344
+ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity|data|137176344
+ResidualComplexity.instContinuousENormMatrixReal_residualComplexity|data|137176344
+ResidualComplexity.integrable_second_products|proof|481225650
+ResidualComplexity.intercept.congr_simp|proof|4135163571
+ResidualComplexity.intercept.eq_1|proof|1335267636
+ResidualComplexity.intercept_inner|proof|3316115688
+ResidualComplexity.intercept|data|877319463
+ResidualComplexity.inverse_weighted_trace|proof|869467940
+ResidualComplexity.isotropic_bounds|proof|2045313587
+ResidualComplexity.isotropic_limit|proof|943356890
+ResidualComplexity.isotropic_maximum|proof|739932445
+ResidualComplexity.isotropic_transport|proof|3388297772
+ResidualComplexity.ky_fan_frame|proof|3192274105
+ResidualComplexity.ky_fan_projection|proof|102491330
+ResidualComplexity.ky_fan_symmetric_operator|proof|25491182
+ResidualComplexity.ky_fan_top_k|proof|1432032889
+ResidualComplexity.lag_payoff|proof|2896913315
+ResidualComplexity.largestEigenvalue.congr_simp|proof|2521383481
+ResidualComplexity.largestEigenvalue_nonneg|proof|843732425
+ResidualComplexity.largestEigenvalue|data|1312394126
+ResidualComplexity.matrix_rayleigh_bound|proof|1237204142
+ResidualComplexity.mixed_linear_moment|proof|3171499096
+ResidualComplexity.modelShares|data|3753657362
+ResidualComplexity.normalized_to_sharpe|proof|3967464169
+ResidualComplexity.observed_block_limit|proof|634246392
+ResidualComplexity.ols_captured_variance|proof|2753396592
+ResidualComplexity.ols_consistency|proof|1949320677
+ResidualComplexity.ols_projection|proof|4054326885
+ResidualComplexity.ordinary_sharpe_iff|proof|478185323
+ResidualComplexity.orthogonal_shares|proof|1625064136
+ResidualComplexity.pairedMoments.eq_1|proof|4043144377
+ResidualComplexity.pairedMoments|data|496137501
+ResidualComplexity.paired_variance_bound|proof|2651294341
+ResidualComplexity.populationSlope_minimizes|proof|25402089
+ResidualComplexity.populationSlope|data|1022173888
+ResidualComplexity.population_redundancy|proof|3009891891
+ResidualComplexity.portfolio_moments|proof|518674059
+ResidualComplexity.positive_pair|proof|578103293
+ResidualComplexity.predictive_content_posSemidef|proof|3213843446
+ResidualComplexity.predictive_rayleigh|proof|1900249287
+ResidualComplexity.predictive_spectrum_invariant|proof|4059073360
+ResidualComplexity.predictor_gram_invertible|proof|2027482582
+ResidualComplexity.premium_bound_of_sup|proof|305116622
+ResidualComplexity.premium_count_bound|proof|2091114319
+ResidualComplexity.premium_norm_bound|proof|1195816863
+ResidualComplexity.premium_spike|proof|1049676130
+ResidualComplexity.pricing_kernel_bound|proof|4074559749
+ResidualComplexity.principalContinuousENorm|data|137176344
+ResidualComplexity.principal_attains|proof|3082436409
+ResidualComplexity.principal_space_preserved|proof|416737655
+ResidualComplexity.projection_dimension_bound|proof|3277700206
+ResidualComplexity.projection_energy_identity|proof|2943110587
+ResidualComplexity.projection_share_bound|proof|3312147445
+ResidualComplexity.quadratic_form_eigenbasis|proof|403475385
+ResidualComplexity.quadratic_form_le_eigen_cap|proof|3733774833
+ResidualComplexity.rayleigh_attained|proof|533816457
+ResidualComplexity.realize_predictor_space|proof|1323719134
+ResidualComplexity.redundancy_projection_ratio|proof|1389947104
+ResidualComplexity.regressionFit.congr_simp|proof|1404234409
+ResidualComplexity.regressionFit|data|4146706595
+ResidualComplexity.ridgeCross|data|1512900823
+ResidualComplexity.ridgeFit.eq_1|proof|3592090891
+ResidualComplexity.ridgeFit|data|1457509952
+ResidualComplexity.ridgeGram.eq_1|proof|1839849205
+ResidualComplexity.ridgeGram|data|238656120
+ResidualComplexity.ridgeSignal|data|3920196953
+ResidualComplexity.ridgeTrace|data|2981026872
+ResidualComplexity.ridge_cross_second_moment|proof|312998001
+ResidualComplexity.ridge_cross_vanishes|proof|4031153221
+ResidualComplexity.ridge_direction_bounds|proof|1715287042
+ResidualComplexity.ridge_energy_bound|proof|1542738386
+ResidualComplexity.ridge_filter_contraction|proof|4110118960
+ResidualComplexity.ridge_matrix_energy|proof|3676844210
+ResidualComplexity.ridge_posDef|proof|2967770145
+ResidualComplexity.ridge_quadratic_concentration|proof|2576566655
+ResidualComplexity.ridge_return_of_trace|proof|490948728
+ResidualComplexity.ridge_score_limit|proof|178124331
+ResidualComplexity.ridge_score_split|proof|866867230
+ResidualComplexity.ridge_signal_noise_decomposition|proof|4043100323
+ResidualComplexity.ridge_signal_variance|proof|1019327093
+ResidualComplexity.ridge_trace_bounds|proof|637828473
+ResidualComplexity.ridge_trace_strict|proof|631013866
+ResidualComplexity.scaled_sharpe_iff|proof|1245213237
+ResidualComplexity.score_add_limit|proof|3100906361
+ResidualComplexity.score_floor_of_events|proof|2693579255
+ResidualComplexity.score_mapping|proof|3289000645
+ResidualComplexity.score_rescale_limit|proof|231542596
+ResidualComplexity.score_scale_limit|proof|1552718287
+ResidualComplexity.score_tendsto_zero|proof|2317341124
+ResidualComplexity.secondMoment.eq_1|proof|2533811948
+ResidualComplexity.secondMoment_linear_image|proof|768881182
+ResidualComplexity.secondMoment|data|3524655572
+ResidualComplexity.share_scale_invariant|proof|3749565778
+ResidualComplexity.sharpe_bound_iff|proof|1370271870
+ResidualComplexity.sharpe_cases|proof|3317028882
+ResidualComplexity.signalContinuousENorm|data|137176344
+ResidualComplexity.signal_count|proof|1583463253
+ResidualComplexity.signal_energy|proof|4018327919
+ResidualComplexity.simpleShare_eigenspace|proof|579478575
+ResidualComplexity.simpleShare_eq_population|proof|1663834193
+ResidualComplexity.simpleShare_eq_trace|proof|2687285039
+ResidualComplexity.simpleShare_maximum_of_trace|proof|2828306790
+ResidualComplexity.simpleShare_maximum|proof|2598331595
+ResidualComplexity.simpleShare|data|197980030
+ResidualComplexity.simple_score_limit|proof|3475276711
+ResidualComplexity.slope_loss_difference|proof|783440662
+ResidualComplexity.small_cross_large_projection|proof|867723511
+ResidualComplexity.square_summable_of_uniform_bound|proof|1839266632
+ResidualComplexity.squaredSharpeSet|data|1354000208
+ResidualComplexity.squaredSharpeSup|data|322414574
+ResidualComplexity.standardized_share|proof|3690093074
+ResidualComplexity.tangency_attains|proof|2088483320
+ResidualComplexity.tangency_of_no_null_premium|proof|2551344469
+ResidualComplexity.test_affine_score|proof|2152568874
+ResidualComplexity.timing_optimum|proof|1461685519
+ResidualComplexity.trace_eigenspace|proof|2623640372
+ResidualComplexity.trace_euclidean|proof|3602989789
+ResidualComplexity.trace_frameProjection|proof|2107796114
+ResidualComplexity.transformed_directions_injective|proof|2451491864
+ResidualComplexity.unbounded_sharpe_sequence|proof|832204737
+ResidualComplexity.vanishing_share|proof|1958755914
+ResidualComplexity.varianceContinuousENorm|data|137176344
+ResidualComplexity.varianceShare_eq_simpleShare|proof|1567046200
+ResidualComplexity.varianceShare_maximum|proof|3337841347
+ResidualComplexity.varianceShare|data|3712385200
+ResidualComplexity.weighted_selection_bound|proof|657878187
+ResidualComplexity.zero_variance_zero_mean|proof|306751994
+ResidualComplexity.realize_predictor_space.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (H : Matrix ι ι ℝ)
+  (hH : IsUnit H) (U : Submodule ℝ (EuclideanSpace ℝ ι)) (hU : Module.finrank ℝ ↥U = k) :
+  ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ (Matrix.toEuclideanLin (H * V)).range = U
+'ResidualComplexity.realize_predictor_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.transformed_directions_injective.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  (H : Matrix ι ι ℝ) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ) (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :
+  Function.Injective ⇑(Matrix.toEuclideanLin (H * V))
+'ResidualComplexity.transformed_directions_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.trace_eigenspace.{u_1, u_3} {ι : Type u_1} [Fintype ι] {α : Type u_3} [Fintype α] [DecidableEq α]
+  [DecidableEq (EuclideanSpace ℝ ι)] (T : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι)
+  (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ) (heig : ∀ (i : α), T (b i) = a i • b i) (J : Finset α)
+  (U : Submodule ℝ (EuclideanSpace ℝ ι)) (hU : U = Submodule.span ℝ ↑(Finset.image (⇑b) J)) :
+  (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (T ∘ₗ ↑U.starProjection) = ∑ i ∈ J, a i
+'ResidualComplexity.trace_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare_maximum_of_trace.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  (H : Matrix ι ι ℝ) (hH : IsUnit H) (T : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι) (hT : T.IsSymmetric)
+  (hpos : ∀ (x : EuclideanSpace ℝ ι), 0 ≤ inner ℝ x (T x)) (htr : 0 < (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (s : Matrix ι (Fin k) ℝ → ℝ)
+  (hs :
+    ∀ (V : Matrix ι (Fin k) ℝ),
+      s V =
+        (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (T ∘ₗ ↑(Matrix.toEuclideanLin (H * V)).range.starProjection) /
+          (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T) :
+  IsGreatest {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ s V = r}
+    ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)
+'ResidualComplexity.simpleShare_maximum_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.trace_euclidean.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι ℝ) :
+  (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) (Matrix.toEuclideanLin A) = A.trace
+'ResidualComplexity.trace_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.expected_transformed_inner.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ)
+  (L : EuclideanSpace ℝ ι →ₗ[ℝ] EuclideanSpace ℝ ι) :
+  ∫ (ω : X), inner ℝ (L (WithLp.toLp 2 (H.mulVec (β ω)))) (WithLp.toLp 2 (H.mulVec (β ω))) ∂μ =
+    (LinearMap.trace ℝ (EuclideanSpace ℝ ι))
+      (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose) ∘ₗ L)
+'ResidualComplexity.expected_transformed_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X] {k : ℕ}
+  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ) : ℝ
+'ResidualComplexity.simpleShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare_eq_trace.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ)
+  (V : Matrix ι (Fin k) ℝ) :
+  ResidualComplexity.simpleShare μ β H V =
+    (LinearMap.trace ℝ (EuclideanSpace ℝ ι))
+        (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose) ∘ₗ
+          ↑(Matrix.toEuclideanLin (H * V)).range.starProjection) /
+      (LinearMap.trace ℝ (EuclideanSpace ℝ ι))
+        (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose))
+'ResidualComplexity.simpleShare_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.predictive_content_posSemidef.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) :
+  (H * ResidualComplexity.secondMoment μ β * H.transpose).PosSemidef
+'ResidualComplexity.predictive_content_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare_maximum.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :
+  let T := Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose);
+  have hT := ⋯;
+  IsGreatest {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ ResidualComplexity.simpleShare μ β H V = r}
+    ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)
+'ResidualComplexity.simpleShare_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare_eigenspace.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} [DecidableEq (EuclideanSpace ℝ ι)] {α : Type u_3} [Fintype α] [DecidableEq α]
+  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ)
+  (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ)
+  (heig : ∀ (i : α), (Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose)) (b i) = a i • b i)
+  (J : Finset α) (hU : (Matrix.toEuclideanLin (H * V)).range = Submodule.span ℝ ↑(Finset.image (⇑b) J))
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) :
+  ResidualComplexity.simpleShare μ β H V =
+      (∑ i ∈ J, a i) / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace ∧
+    0 < ∫ (ω : X), ‖WithLp.toLp 2 (H.mulVec (β ω))‖ ^ 2 ∂μ
+'ResidualComplexity.simpleShare_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.predictor_gram_invertible.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  (A : Matrix ι (Fin k) ℝ) (hA : Function.Injective ⇑(Matrix.toEuclideanLin A)) : IsUnit (A.transpose * A)
+'ResidualComplexity.predictor_gram_invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ols_projection.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (A : Matrix ι (Fin k) ℝ)
+  (hA : Function.Injective ⇑(Matrix.toEuclideanLin A)) (x : ι → ℝ) :
+  (Matrix.toEuclideanLin A).range.starProjection (WithLp.toLp 2 x) =
+    WithLp.toLp 2 (A.mulVec ((A.transpose * A)⁻¹.mulVec (A.transpose.mulVec x)))
+'ResidualComplexity.ols_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ols_captured_variance.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (Ψ H : Matrix ι ι ℝ)
+  (hΨ : H.transpose * H = Ψ) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (b : ι → ℝ) :
+  ‖(Matrix.toEuclideanLin (H * V)).range.starProjection (WithLp.toLp 2 (H.mulVec b))‖ ^ 2 =
+    b ⬝ᵥ (Ψ * V * (V.transpose * Ψ * V)⁻¹ * V.transpose * Ψ).mulVec b
+'ResidualComplexity.ols_captured_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.predictive_spectrum_invariant.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (H G M B : Matrix ι ι ℝ) (hM : IsUnit M) (hG : G.transpose * G = M.transpose * (H.transpose * H) * M)
+  (hOld : (H * B * H.transpose).IsHermitian) (hNew : (G * (M⁻¹ * B * M⁻¹.transpose) * G.transpose).IsHermitian) :
+  hNew.eigenvalues = hOld.eigenvalues
+'ResidualComplexity.predictive_spectrum_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.signal_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)
+  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)
+  (hH : H.transpose * H = ResidualComplexity.secondMoment ν S) (w : ι → ℝ) :
+  ∫ (x : X), (S x ⬝ᵥ w) ^ 2 ∂ν = ‖WithLp.toLp 2 (H.mulVec w)‖ ^ 2
+'ResidualComplexity.signal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.populationSlope.{u_1} {ι : Type u_1} [Fintype ι] {k : ℕ} (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ)
+  (b : ι → ℝ) : Fin k → ℝ
+'ResidualComplexity.populationSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.populationSlope_minimizes.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)
+  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)
+  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (b : ι → ℝ) (c : Fin k → ℝ) :
+  ∫ (x : X), (S x ⬝ᵥ b - S x ⬝ᵥ V.mulVec (ResidualComplexity.populationSlope H V b)) ^ 2 ∂ν ≤
+    ∫ (x : X), (S x ⬝ᵥ b - S x ⬝ᵥ V.mulVec c) ^ 2 ∂ν
+'ResidualComplexity.populationSlope_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simpleShare_eq_population.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)
+  (hS : MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν) (H : Matrix ι ι ℝ)
+  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) {Y : Type u_3} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
+  (β : Y → ι → ℝ) :
+  ResidualComplexity.simpleShare μ β H V =
+    (∫ (ω : Y), ∫ (x : X), (S x ⬝ᵥ V.mulVec (ResidualComplexity.populationSlope H V (β ω))) ^ 2 ∂ν ∂μ) /
+      ∫ (ω : Y), ∫ (x : X), (S x ⬝ᵥ β ω) ^ 2 ∂ν ∂μ
+'ResidualComplexity.simpleShare_eq_population' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.covariance_factor_exists.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (Ψ : Matrix ι ι ℝ)
+  (hΨ : Ψ.PosDef) : ∃ H, H.PosDef ∧ IsUnit H ∧ H.transpose = H ∧ H.transpose * H = Ψ ∧ H * H.transpose = Ψ
+'ResidualComplexity.covariance_factor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.BoundaryChecks.singularCov : Matrix (Fin 2) (Fin 2) ℝ
+'ResidualComplexity.BoundaryChecks.singularCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.BoundaryChecks.singularCov_psd : ResidualComplexity.BoundaryChecks.singularCov.PosSemidef
+'ResidualComplexity.BoundaryChecks.singularCov_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.BoundaryChecks.singular_finite_sharpe :
+  ResidualComplexity.AllPortfolioSharpeBound ![1, 0] ResidualComplexity.BoundaryChecks.singularCov 1
+'ResidualComplexity.BoundaryChecks.singular_finite_sharpe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.BoundaryChecks.singular_premium_bound : 1 ≤ ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.BoundaryChecks.singular_premium_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.BoundaryChecks.null_direction_arbitrage (B : ℝ) :
+  ¬ResidualComplexity.AllPortfolioSharpeBound ![0, 1] ResidualComplexity.BoundaryChecks.singularCov B
+'ResidualComplexity.BoundaryChecks.null_direction_arbitrage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.intercept.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure P] : ↥(MeasureTheory.Lp ℝ 2 P)
+'ResidualComplexity.intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centeredL2.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) : ↥(MeasureTheory.Lp ℝ 2 P)
+'ResidualComplexity.centeredL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centeredL2_ae.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :
+  ↑↑(ResidualComplexity.centeredL2 hX) =ᵐ[P] fun ω => X ω - ∫ (z : Ω), X z ∂P
+'ResidualComplexity.centeredL2_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_inner.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X Y : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P)
+  (hY : MeasureTheory.MemLp Y 2 P) :
+  inner ℝ (ResidualComplexity.centeredL2 hX) (ResidualComplexity.centeredL2 hY) = ProbabilityTheory.covariance X Y P
+'ResidualComplexity.centered_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_norm_sq.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :
+  ‖ResidualComplexity.centeredL2 hX‖ ^ 2 = ProbabilityTheory.variance X P
+'ResidualComplexity.centered_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.intercept_inner.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] (x : ↥(MeasureTheory.Lp ℝ 2 P)) :
+  inner ℝ (ResidualComplexity.intercept P) x = ∫ (ω : Ω), ↑↑x ω ∂P
+'ResidualComplexity.intercept_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.regressionFit.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P) : ↥(MeasureTheory.Lp ℝ 2 P)
+'ResidualComplexity.regressionFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_gram.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {S : ι → Ω → ℝ}
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (i j : ι) :
+  Matrix.gram ℝ (fun k => ResidualComplexity.centeredL2 ⋯) i j = ProbabilityTheory.covariance (S i) (S j) P
+'ResidualComplexity.centered_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_regression.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P) :
+  let A := insert (ResidualComplexity.intercept P) (Set.range fun i => MeasureTheory.MemLp.toLp (S i) ⋯);
+  (Submodule.span ℝ A).starProjection (ResidualComplexity.centeredL2 hY) = ResidualComplexity.centeredL2 ⋯
+'ResidualComplexity.centered_regression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.population_redundancy.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  [DecidableEq ι] [Nonempty ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)
+  (hy : 0 < ProbabilityTheory.variance Y P) :
+  have L := ResidualComplexity.largestEigenvalue ⋯;
+  have R2 := ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P;
+  ∑ i, ProbabilityTheory.covariance (S i) Y P ^ 2 / ProbabilityTheory.variance Y P ≤ L * R2 ∧ L * R2 ≤ L
+'ResidualComplexity.population_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.standardized_share.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X Y : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) (hY : MeasureTheory.MemLp Y 2 P)
+  (hx : ProbabilityTheory.variance X P = 1) :
+  ‖(ℝ ∙ ResidualComplexity.centeredL2 hX).starProjection (ResidualComplexity.centeredL2 hY)‖ ^ 2 /
+      ProbabilityTheory.variance Y P =
+    ProbabilityTheory.covariance X Y P ^ 2 / ProbabilityTheory.variance Y P
+'ResidualComplexity.standardized_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.signal_count.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  [DecidableEq ι] [Nonempty ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)
+  (hy : 0 < ProbabilityTheory.variance Y P) (hunit : ∀ (i : ι), ProbabilityTheory.variance (S i) P = 1) (θ L : ℝ)
+  (hθ : 0 < θ) (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L)
+  (hp : 0 < ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P)
+  (s : Finset ι)
+  (hs :
+    ∀ i ∈ s,
+      θ * (ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P) ≤
+        ‖(ℝ ∙ ResidualComplexity.centeredL2 ⋯).starProjection (ResidualComplexity.centeredL2 hY)‖ ^ 2 /
+          ProbabilityTheory.variance Y P) :
+  ↑s.card ≤ L / θ
+'ResidualComplexity.signal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.pricing_kernel_bound.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hX : MeasureTheory.MemLp X 2 P) (hx : ∫ (ω : Ω), X ω ∂P ≠ 0)
+  (hprice : ∀ (i : ι), ∫ (ω : Ω), X ω * S i ω ∂P = 0) :
+  ResidualComplexity.AllPortfolioSharpeBound (fun i => ∫ (ω : Ω), S i ω ∂P)
+    (Matrix.gram ℝ fun i => ResidualComplexity.centeredL2 ⋯) (ProbabilityTheory.variance X P / (∫ (ω : Ω), X ω ∂P) ^ 2)
+'ResidualComplexity.pricing_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.portfolio_moments.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {S : ι → Ω → ℝ} [Fintype ι]
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (w : ι → ℝ) :
+  (∫ (ω : Ω), ∑ i, w i * S i ω ∂P = w ⬝ᵥ fun i => ∫ (ω : Ω), S i ω ∂P) ∧
+    ProbabilityTheory.variance (fun ω => ∑ i, w i * S i ω) P =
+      w ⬝ᵥ (Matrix.gram ℝ fun i => ResidualComplexity.centeredL2 ⋯).mulVec w
+'ResidualComplexity.portfolio_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_orthogonal_intercept.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X : Ω → ℝ} (hX : MeasureTheory.MemLp X 2 P) :
+  inner ℝ (ResidualComplexity.intercept P) (ResidualComplexity.centeredL2 hX) = 0
+'ResidualComplexity.centered_orthogonal_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.orthogonal_shares.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y : Ω → ℝ} {S : ι → Ω → ℝ} [Fintype ι]
+  [DecidableEq ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P)
+  (hcov : ∀ (i j : ι), ProbabilityTheory.covariance (S i) (S j) P = if i = j then 1 else 0) :
+  ∑ i, ProbabilityTheory.covariance (S i) Y P ^ 2 / ProbabilityTheory.variance Y P =
+    ProbabilityTheory.variance (↑↑(ResidualComplexity.regressionFit hS hY)) P / ProbabilityTheory.variance Y P
+'ResidualComplexity.orthogonal_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.modelShares.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]
+  (μ : MeasureTheory.Measure X) (β : X → ι → ℝ) (H : Matrix ι ι ℝ) (k : ℕ) : Set ℝ
+'ResidualComplexity.modelShares' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.isotropic_maximum.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hroot : H * H.transpose = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)
+  (prior : ResidualComplexity.secondMoment μ β = c • 1) (k : ℕ) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :
+  have hT := ⋯;
+  IsGreatest (ResidualComplexity.modelShares μ β H k) ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / Ψ.trace)
+'ResidualComplexity.isotropic_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.isotropic_bounds.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hroot : H * H.transpose = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)
+  (prior : ResidualComplexity.secondMoment μ β = c • 1) (k : ℕ) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (L : ℝ)
+  (hL : ∀ (i : ι), ⋯.eigenvalues i ≤ L) :
+  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧ sSup (ResidualComplexity.modelShares μ β H k) ≤ ↑k * L / Ψ.trace
+'ResidualComplexity.isotropic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.isotropic_limit.{u_2} {X : Type u_2} [MeasurableSpace X] (P K : ℕ → ℕ)
+  (μ : ℕ → MeasureTheory.Measure X) (β : (n : ℕ) → X → Fin (P n) → ℝ) (H Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)
+  (b : ℕ → ℝ) (L m : ℝ) (hL : 0 ≤ L) (hm : 0 < m) (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))
+  (h :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      0 < P n ∧
+        K n ≤ P n ∧
+          0 < b n ∧
+            MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β n ω) (β n ω)) (μ n) ∧
+              ResidualComplexity.secondMoment (μ n) (β n) = (b n / ↑(P n)) • 1 ∧
+                IsUnit (H n) ∧
+                  H n * (H n).transpose = Ψ n ∧
+                    ↑(P n) * m ≤ (Ψ n).trace ∧ ∃ (hp : (Ψ n).PosSemidef), ∀ (i : Fin (P n)), ⋯.eigenvalues i ≤ L) :
+  Filter.Tendsto (fun n => sSup (ResidualComplexity.modelShares (μ n) (β n) (H n) (K n))) Filter.atTop (nhds 0)
+'ResidualComplexity.isotropic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.inverse_weighted_trace.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ]
+  (A : Matrix ι ι ℝ) (B Y : Matrix ι κ ℝ) (m : ℝ) (hm : 0 < m) (floor : ∀ (x : ι → ℝ), m * x ⬝ᵥ x ≤ x ⬝ᵥ A.mulVec x)
+  (solve : A * Y = B) : 0 ≤ (B.transpose * Y).trace ∧ (B.transpose * Y).trace * m ≤ (B.transpose * B).trace
+'ResidualComplexity.inverse_weighted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.observed_block_limit (direct cross indirect total : ℕ → ℝ) (q ψ m : ℝ) (hm : 0 < m) (hp : 0 < ψ)
+  (hd : Filter.Tendsto direct Filter.atTop (nhds (q * ψ))) (ht : Filter.Tendsto total Filter.atTop (nhds ψ))
+  (hx : Filter.Tendsto cross Filter.atTop (nhds 0))
+  (hi : ∀ᶠ (n : ℕ) in Filter.atTop, 0 ≤ indirect n ∧ indirect n * m ≤ cross n) :
+  Filter.Tendsto (fun n => (direct n + indirect n) / total n) Filter.atTop (nhds q)
+'ResidualComplexity.observed_block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.positive_pair (t ρ x y : ℝ) (ht : 0 < t) (hr : ρ ^ 2 < 1) (h : x ≠ 0 ∨ y ≠ 0) :
+  0 < t ^ 2 * x ^ 2 + 2 * ρ * t * x * y + y ^ 2
+'ResidualComplexity.positive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.small_cross_large_projection (t : ℕ → ℝ) (ρ : ℝ) (ht : Filter.Tendsto t Filter.atTop (nhds 0))
+  (hn : ∀ (n : ℕ), 0 < t n) :
+  Filter.Tendsto (fun n => (ρ * t n) ^ 2 / 4) Filter.atTop (nhds 0) ∧
+    Filter.Tendsto (fun n => (1 + t n ^ 2 + (ρ * t n) ^ 2 / t n ^ 2) / (2 * (1 + t n ^ 2))) Filter.atTop
+      (nhds ((1 + ρ ^ 2) / 2))
+'ResidualComplexity.small_cross_large_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.common_factor_limit (q r : ℕ → ℝ) (q₀ a d : ℝ) (ha : 0 < a) (hd : 0 ≤ d)
+  (hq : Filter.Tendsto q Filter.atTop (nhds q₀)) (hr : Filter.Tendsto r Filter.atTop (nhds 0)) :
+  Filter.Tendsto (fun n => q n + (1 - q n) * (a ^ 2 / (d * r n + a)) / (a + d)) Filter.atTop
+    (nhds (q₀ + (1 - q₀) * a / (a + d)))
+'ResidualComplexity.common_factor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.normalized_to_sharpe (m v : ℝ) (hv : 0 < v) (hr : m ^ 2 < v) :
+  m ^ 2 / (v - m ^ 2) = m ^ 2 / v / (1 - m ^ 2 / v)
+'ResidualComplexity.normalized_to_sharpe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.slope_loss_difference (b e w : ℝ) (hp : 0 < b + e) :
+  b * (1 - w) ^ 2 + e * w ^ 2 - b * e / (b + e) = (b + e) * (w - b / (b + e)) ^ 2 ∧
+    b * e / (b + e) ≤ b * (1 - w) ^ 2 + e * w ^ 2
+'ResidualComplexity.slope_loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.inner_sq_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (x y : H) :
+  inner ℝ x y ^ 2 ≤ ‖x‖ ^ 2 * ‖y‖ ^ 2
+'ResidualComplexity.inner_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.covariance_redundancy.{u_1, u_2} {ι : Type u_1} {H : Type u_2} [Fintype ι] [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] (u : ι → H) (y p : H) (L : ℝ) (hL : 0 ≤ L)
+  (hprojection : ∀ (i : ι), inner ℝ (u i) y = inner ℝ (u i) p)
+  (hsynthesis : ∀ (w : ι → ℝ), ‖∑ i, w i • u i‖ ^ 2 ≤ L * ∑ i, w i ^ 2) : ∑ i, inner ℝ (u i) y ^ 2 ≤ L * ‖p‖ ^ 2
+'ResidualComplexity.covariance_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_bounds.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :
+  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧
+    sSup (ResidualComplexity.modelShares μ β H k) ≤
+      ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯) /
+        (H * ResidualComplexity.secondMoment μ β * H.transpose).trace
+'ResidualComplexity.heterogeneous_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_necessary.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {ε m : ℝ} (he : 0 < ε) (hm : 0 < m)
+  (htr : m ≤ (H * ResidualComplexity.secondMoment μ β * H.transpose).trace)
+  (hshare : ε ≤ sSup (ResidualComplexity.modelShares μ β H k)) :
+  ε * m ≤ ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯)
+'ResidualComplexity.heterogeneous_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_caps.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {d L : ℝ}
+  (hd : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι))
+  (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L) :
+  0 ≤ sSup (ResidualComplexity.modelShares μ β H k) ∧
+    sSup (ResidualComplexity.modelShares μ β H k) ≤
+      ↑k / ↑(Fintype.card ι) * (d * L) / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace
+'ResidualComplexity.heterogeneous_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_trace_rate.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) {d L ε : ℝ}
+  (hd : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι))
+  (hL : ResidualComplexity.largestEigenvalue ⋯ ≤ L) (he : 0 < ε)
+  (hshare : ε ≤ sSup (ResidualComplexity.modelShares μ β H k)) :
+  (H * ResidualComplexity.secondMoment μ β * H.transpose).trace ≤ ↑k / ↑(Fintype.card ι) * (d * L / ε)
+'ResidualComplexity.heterogeneous_trace_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_limit.{u_2} {X : Type u_2} [MeasurableSpace X] (P K : ℕ → ℕ) [∀ (n : ℕ), NeZero (P n)]
+  (μ : ℕ → MeasureTheory.Measure X) (β : (n : ℕ) → X → Fin (P n) → ℝ) (H : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)
+  (d L m : ℝ) (hm : 0 < m) (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))
+  (h :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      K n ≤ P n ∧
+        (∀ (i : Fin (P n)), MeasureTheory.MemLp (fun ω => β n ω i) 2 (μ n)) ∧
+          IsUnit (H n) ∧
+            m ≤ (H n * ResidualComplexity.secondMoment (μ n) (β n) * (H n).transpose).trace ∧
+              (∃ (hB : (ResidualComplexity.secondMoment (μ n) (β n)).PosSemidef),
+                  ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(P n)) ∧
+                ∃ (hΨ : (H n * (H n).transpose).PosSemidef), ResidualComplexity.largestEigenvalue ⋯ ≤ L) :
+  Filter.Tendsto (fun n => sSup (ResidualComplexity.modelShares (μ n) (β n) (H n) (K n))) Filter.atTop (nhds 0)
+'ResidualComplexity.heterogeneous_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.coefficient_cap_of_shape.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  (B D : Matrix ι ι ℝ) (hB : B.PosSemidef) (hD : D.IsHermitian) (hshape : B = (↑(Fintype.card ι))⁻¹ • D) (d : ℝ)
+  (hd : ∀ (i : ι), hD.eigenvalues i ≤ d) : ResidualComplexity.largestEigenvalue ⋯ ≤ d / ↑(Fintype.card ι)
+'ResidualComplexity.coefficient_cap_of_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_model_bound.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Nonempty ι] [MeasurableSpace X] {Y : Type u_3} [MeasurableSpace Y] (ν : MeasureTheory.Measure Y)
+  [MeasureTheory.IsProbabilityMeasure ν] (S : Y → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun y => S y i) 2 ν)
+  (h0 : ∀ (i : ι), ∫ (y : Y), S y i ∂ν = 0) (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ)
+  (hroot : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H)
+  (hB : (ResidualComplexity.secondMoment μ β).PosSemidef) (hΨ : (H * H.transpose).PosSemidef)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :
+  ResidualComplexity.varianceShare ν S μ β H V ≤
+    ↑k * (ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯) /
+      (H * ResidualComplexity.secondMoment μ β * H.transpose).trace
+'ResidualComplexity.heterogeneous_model_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_eigenvalue.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  (H B : Matrix ι ι ℝ) (hB : B.PosSemidef) (hΨ : (H * H.transpose).PosSemidef) (hΩ : (H * B * H.transpose).PosSemidef) :
+  ResidualComplexity.largestEigenvalue ⋯ ≤
+    ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.heterogeneous_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.heterogeneous_content_bound.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Nonempty ι] [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ) (hH : IsUnit H)
+  (hΩ : (H * ResidualComplexity.secondMoment μ β * H.transpose).PosSemidef)
+  (htr : 0 < (H * ResidualComplexity.secondMoment μ β * H.transpose).trace) (k : ℕ)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :
+  sSup (ResidualComplexity.modelShares μ β H k) ≤
+    ↑k * ResidualComplexity.largestEigenvalue ⋯ / (H * ResidualComplexity.secondMoment μ β * H.transpose).trace
+'ResidualComplexity.heterogeneous_content_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.best_limit_iff (S : ℕ → Set ℝ) (top : ℕ → ℝ)
+  (h : ∀ᶠ (n : ℕ) in Filter.atTop, IsGreatest (S n) (top n)) :
+  Filter.Tendsto (fun n => sSup (S n)) Filter.atTop (nhds 0) ↔ Filter.Tendsto top Filter.atTop (nhds 0)
+'ResidualComplexity.best_limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.vanishing_share (P K : ℕ → ℕ) (share mass : ℕ → ℝ) (cap floor : ℝ) (hc : 0 ≤ cap) (hf : 0 < floor)
+  (hr : Filter.Tendsto (fun n => ↑(K n) / ↑(P n)) Filter.atTop (nhds 0))
+  (h : ∀ᶠ (n : ℕ) in Filter.atTop, 0 < P n ∧ ↑(P n) * floor ≤ mass n ∧ 0 ≤ share n ∧ share n ≤ ↑(K n) * cap / mass n) :
+  Filter.Tendsto share Filter.atTop (nhds 0)
+'ResidualComplexity.vanishing_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.predictive_rayleigh.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  (G B : Matrix ι ι ℝ) (hB : B.PosSemidef) (hΨ : (G * G.transpose).PosSemidef) (w : ι → ℝ) :
+  w ⬝ᵥ (G * B * G.transpose).mulVec w ≤
+    ResidualComplexity.largestEigenvalue ⋯ * ResidualComplexity.largestEigenvalue ⋯ * ∑ i, w i ^ 2
+'ResidualComplexity.predictive_rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.isotropic_transport.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (G : Matrix ι ι ℝ) (c : ℝ)
+  (prior : ResidualComplexity.secondMoment μ β = c • 1) :
+  (ResidualComplexity.secondMoment μ fun ω => G.mulVec (β ω)) = c • (G * G.transpose)
+'ResidualComplexity.isotropic_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.fixed_rank_limit (k : ℕ) (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ) (total : ℝ)
+  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i)))
+  (ht : Filter.Tendsto trace Filter.atTop (nhds total)) (hp : 0 < total) :
+  Filter.Tendsto (fun n => (∑ i ∈ Finset.range k, a n i) / trace n) Filter.atTop
+    (nhds ((∑ i ∈ Finset.range k, κ i) / total))
+'ResidualComplexity.fixed_rank_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.infinite_bulk_limit (k : ℕ) (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ)
+  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i)))
+  (ht : Filter.Tendsto trace Filter.atTop Filter.atTop) :
+  Filter.Tendsto (fun n => (∑ i ∈ Finset.range k, a n i) / trace n) Filter.atTop (nhds 0)
+'ResidualComplexity.infinite_bulk_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.finite_rank_capture (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ)
+  (ha : ∀ (i : ℕ), Filter.Tendsto (fun n => a n i) Filter.atTop (nhds (κ i))) (hs : Summable κ)
+  (ht : Filter.Tendsto trace Filter.atTop (nhds (∑' (i : ℕ), κ i))) (hp : 0 < ∑' (i : ℕ), κ i) (ε : ℝ) (he : 0 < ε) :
+  ∃ k, ∀ᶠ (n : ℕ) in Filter.atTop, 1 - ε < (∑ i ∈ Finset.range k, a n i) / trace n
+'ResidualComplexity.finite_rank_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.secondMoment.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]
+  (μ : MeasureTheory.Measure X) (x : X → ι → ℝ) : Matrix ι ι ℝ
+'ResidualComplexity.secondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.expected_quadratic_form.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (Q : Matrix ι ι ℝ) :
+  ∫ (ω : X), x ω ⬝ᵥ Q.mulVec (x ω) ∂μ = (Q * ResidualComplexity.secondMoment μ x).trace
+'ResidualComplexity.expected_quadratic_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.expected_total_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) :
+  ∫ (ω : X), ∑ i, x ω i ^ 2 ∂μ = (ResidualComplexity.secondMoment μ x).trace
+'ResidualComplexity.expected_total_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.projection_energy_identity.{u_1} {ι : Type u_1} [Fintype ι] (P : Matrix ι ι ℝ)
+  (htrans : P.transpose = P) (hidem : P * P = P) (x : ι → ℝ) : ∑ i, P.mulVec x i ^ 2 = x ⬝ᵥ P.mulVec x
+'ResidualComplexity.projection_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.expected_projected_energy.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (P : Matrix ι ι ℝ)
+  (htrans : P.transpose = P) (hidem : P * P = P) :
+  ∫ (ω : X), ∑ i, P.mulVec (x ω) i ^ 2 ∂μ = (P * ResidualComplexity.secondMoment μ x).trace
+'ResidualComplexity.expected_projected_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.secondMoment_linear_image.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] (μ : MeasureTheory.Measure X) (x : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (x ω) (x ω)) μ) (G : Matrix ι ι ℝ) :
+  (ResidualComplexity.secondMoment μ fun ω => G.mulVec (x ω)) = G * ResidualComplexity.secondMoment μ x * G.transpose
+'ResidualComplexity.secondMoment_linear_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.AllPortfolioSharpeBound.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (B : ℝ) :
+  Prop
+'ResidualComplexity.AllPortfolioSharpeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.premium_norm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)
+  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B : ℝ) (hB : 0 ≤ B) (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) :
+  ∑ i, μ i ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * B
+'ResidualComplexity.premium_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.zero_variance_zero_mean.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (B : ℝ)
+  (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) (w : ι → ℝ) (hz : w ⬝ᵥ C.mulVec w = 0) : w ⬝ᵥ μ = 0
+'ResidualComplexity.zero_variance_zero_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.premium_count_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)
+  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B ε : ℝ) (hB : 0 ≤ B) (hε : 0 ≤ ε)
+  (hSR : ResidualComplexity.AllPortfolioSharpeBound μ C B) (s : Finset ι) (hs : ∀ i ∈ s, ε ≤ |μ i|) :
+  ↑s.card * ε ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * B
+'ResidualComplexity.premium_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.square_summable_of_uniform_bound (μ : ℕ → ℝ) (C : ℝ)
+  (h : ∀ (n : ℕ), ∑ i ∈ Finset.range n, μ i ^ 2 ≤ C) : Summable fun i => μ i ^ 2
+'ResidualComplexity.square_summable_of_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.covariance_factor_on_eigenvector.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (Ψ H : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hH : H.PosDef) (hs : H * H = Ψ) (x : EuclideanSpace ℝ ι) (hx : ‖x‖ = 1)
+  (a : ℝ) (he : (Matrix.toEuclideanLin Ψ) x = a • x) : (Matrix.toEuclideanLin H) x = √a • x
+'ResidualComplexity.covariance_factor_on_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.principal_space_preserved.{u_1, u_3} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  {α : Type u_3} [Fintype α] [DecidableEq (EuclideanSpace ℝ ι)] (Ψ H : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hH : H.PosDef)
+  (hs : H * H = Ψ) (b : OrthonormalBasis α ℝ (EuclideanSpace ℝ ι)) (a : α → ℝ)
+  (heig : ∀ (i : α), (Matrix.toEuclideanLin Ψ) (b i) = a i • b i) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) (J : Finset α)
+  (hspace : (Matrix.toEuclideanLin V).range = Submodule.span ℝ ↑(Finset.image (⇑b) J)) :
+  (Matrix.toEuclideanLin (H * V)).range = Submodule.span ℝ ↑(Finset.image (⇑b) J)
+'ResidualComplexity.principal_space_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.principal_attains.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [DecidableEq ι]
+  [MeasurableSpace X] {k : ℕ} [DecidableEq (EuclideanSpace ℝ ι)] (μ : MeasureTheory.Measure X) (β : X → ι → ℝ)
+  (h2 : MeasureTheory.Integrable (fun ω => Matrix.vecMulVec (β ω) (β ω)) μ) (H : Matrix ι ι ℝ) (hH : H.PosDef)
+  (Ψ : Matrix ι ι ℝ) (hΨ : Ψ.PosSemidef) (hs : H * H = Ψ) (htr : 0 < Ψ.trace) (c : ℝ) (hc : 0 < c)
+  (prior : ResidualComplexity.secondMoment μ β = c • 1) (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι))
+  (V : Matrix ι (Fin k) ℝ) (hV : Function.Injective ⇑(Matrix.toEuclideanLin V))
+  (b : OrthonormalBasis (Fin (Module.finrank ℝ (EuclideanSpace ℝ ι))) ℝ (EuclideanSpace ℝ ι))
+  (heig :
+    ∀ (i : Fin (Module.finrank ℝ (EuclideanSpace ℝ ι))), (Matrix.toEuclideanLin Ψ) (b i) = ⋯.eigenvalues ⋯ i • b i)
+  (hspace : (Matrix.toEuclideanLin V).range = Submodule.span ℝ ↑(Finset.image ⇑b {i | ↑i < k})) :
+  ResidualComplexity.simpleShare μ β H V = sSup (ResidualComplexity.modelShares μ β H k)
+'ResidualComplexity.principal_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.frameProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype κ] (v : κ → H) : H →ₗ[ℝ] H
+'ResidualComplexity.frameProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.frameProjection_apply.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype κ] (v : κ → H) (x : H) :
+  (ResidualComplexity.frameProjection v) x = ∑ j, inner ℝ (v j) x • v j
+'ResidualComplexity.frameProjection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.trace_frameProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype κ] (T : H →ₗ[ℝ] H) (v : κ → H) :
+  (LinearMap.trace ℝ H) (T ∘ₗ ResidualComplexity.frameProjection v) = ∑ j, inner ℝ (v j) (T (v j))
+'ResidualComplexity.trace_frameProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.frameProjection_eq_starProjection.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype κ] (K : Submodule ℝ H) [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) :
+  (ResidualComplexity.frameProjection fun j => ↑(v j)) = ↑K.starProjection
+'ResidualComplexity.frameProjection_eq_starProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ky_fan_projection.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] [DecidableEq ι] (T : H →ₗ[ℝ] H)
+  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)
+  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ)
+  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) : (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i ∈ s, a i
+'ResidualComplexity.ky_fan_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.projection_share_bound.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] [DecidableEq ι]
+  (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)
+  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ)
+  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) (htrace : 0 < (LinearMap.trace ℝ H) T) :
+  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) / (LinearMap.trace ℝ H) T ≤ (∑ i ∈ s, a i) / (LinearMap.trace ℝ H) T
+'ResidualComplexity.projection_share_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.eigenframe_attains.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [DecidableEq ι] (T : H →ₗ[ℝ] H)
+  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (s : Finset ι) :
+  (Orthonormal ℝ fun j => b ↑j) ∧
+    (LinearMap.trace ℝ H) (T ∘ₗ ResidualComplexity.frameProjection fun j => b ↑j) = ∑ i ∈ s, a i
+'ResidualComplexity.eigenframe_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.projection_dimension_bound.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} {κ : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype ι] [Fintype κ] (T : H →ₗ[ℝ] H)
+  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (K : Submodule ℝ H)
+  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (L : ℝ) (hcap : ∀ (i : ι), a i ≤ L)
+  (htrace : 0 < (LinearMap.trace ℝ H) T) :
+  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) / (LinearMap.trace ℝ H) T ≤
+    ↑(Fintype.card κ) * L / (LinearMap.trace ℝ H) T
+'ResidualComplexity.projection_dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.share_scale_invariant.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (T P : H →ₗ[ℝ] H) (c : ℝ) (hc : c ≠ 0) :
+  (LinearMap.trace ℝ H) ((c • T) ∘ₗ P) / (LinearMap.trace ℝ H) (c • T) =
+    (LinearMap.trace ℝ H) (T ∘ₗ P) / (LinearMap.trace ℝ H) T
+'ResidualComplexity.share_scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ky_fan_symmetric_operator.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [FiniteDimensional ℝ H] [Fintype κ] (T : H →ₗ[ℝ] H) (hT : T.IsSymmetric) (K : Submodule ℝ H)
+  [K.HasOrthogonalProjection] (v : OrthonormalBasis κ ℝ ↥K) (s : Finset (Fin (Module.finrank ℝ H))) (t : ℝ)
+  (hcard : s.card = Fintype.card κ) (htop : ∀ i ∈ s, t ≤ hT.eigenvalues ⋯ i) (hrest : ∀ i ∉ s, hT.eigenvalues ⋯ i ≤ t) :
+  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i ∈ s, hT.eigenvalues ⋯ i
+'ResidualComplexity.ky_fan_symmetric_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ky_fan_top_k.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [FiniteDimensional ℝ H] {k : ℕ} (T : H →ₗ[ℝ] H) (hT : T.IsSymmetric) (hpos : ∀ (x : H), 0 ≤ inner ℝ x (T x))
+  (K : Submodule ℝ H) [K.HasOrthogonalProjection] (v : OrthonormalBasis (Fin k) ℝ ↥K) (hk : k ≤ Module.finrank ℝ H) :
+  (LinearMap.trace ℝ H) (T ∘ₗ ↑K.starProjection) ≤ ∑ i with ↑i < k, hT.eigenvalues ⋯ i
+'ResidualComplexity.ky_fan_top_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_signal_noise_decomposition.{u_1, u_2} {ι : Type u_1} {τ : Type u_2} [Fintype ι] [Fintype τ]
+  (A C : Matrix ι ι ℝ) (B : Matrix ι τ ℝ) (β : ι → ℝ) (η : τ → ℝ) :
+  (A.mulVec β + B.mulVec η) ⬝ᵥ C.mulVec β = β ⬝ᵥ A.transpose.mulVec (C.mulVec β) + η ⬝ᵥ B.transpose.mulVec (C.mulVec β)
+'ResidualComplexity.ridge_signal_noise_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.hybrid_payoff_linearity.{u_1} {Ω : Type u_1} (E : (Ω → ℝ) →ₗ[ℝ] ℝ) (simple residual payoff : Ω → ℝ) :
+  (E fun ω => (simple ω + residual ω) * payoff ω) = (E fun ω => simple ω * payoff ω) + E fun ω => residual ω * payoff ω
+'ResidualComplexity.hybrid_payoff_linearity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.squaredSharpeSet.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) : Set ℝ
+'ResidualComplexity.squaredSharpeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.squaredSharpeSup.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (b : ℝ) : Prop
+'ResidualComplexity.squaredSharpeSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.sharpe_bound_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ) (hC : C.PosSemidef)
+  (b : ℝ) (hb : 0 ≤ b) :
+  ResidualComplexity.AllPortfolioSharpeBound μ C b ↔
+    (∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) ∧ b ∈ upperBounds (ResidualComplexity.squaredSharpeSet μ C)
+'ResidualComplexity.sharpe_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.tangency_attains.{u_1} {ι : Type u_1} [Fintype ι] (μ t : ι → ℝ) (C : Matrix ι ι ℝ)
+  (hC : C.PosSemidef) (ht : C.mulVec t = μ) :
+  ResidualComplexity.squaredSharpeSup μ C (t ⬝ᵥ μ) ∧ t ⬝ᵥ μ ∈ ResidualComplexity.squaredSharpeSet μ C
+'ResidualComplexity.tangency_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.tangency_of_no_null_premium.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (μ : ι → ℝ)
+  (C : Matrix ι ι ℝ) (hC : C.IsHermitian) (h : ∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) : ∃ t, C.mulVec t = μ
+'ResidualComplexity.tangency_of_no_null_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.premium_bound_of_sup.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)
+  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (b : ℝ) (hs : ResidualComplexity.squaredSharpeSup μ C b) :
+  ∑ i, μ i ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * b
+'ResidualComplexity.premium_bound_of_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.sharpe_cases.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ)
+  (hC : C.PosSemidef) :
+  ((∃ w, w ⬝ᵥ C.mulVec w = 0 ∧ w ⬝ᵥ μ ≠ 0) ∧ ∀ (b : ℝ), ¬ResidualComplexity.AllPortfolioSharpeBound μ C b) ∨
+    ∃ t,
+      C.mulVec t = μ ∧
+        ResidualComplexity.squaredSharpeSup μ C (t ⬝ᵥ μ) ∧ t ⬝ᵥ μ ∈ ResidualComplexity.squaredSharpeSet μ C
+'ResidualComplexity.sharpe_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.infinite_premia (μ : ℕ → ℝ) (C : (n : ℕ) → Matrix (Fin (n + 1)) (Fin (n + 1)) ℝ)
+  (hC : ∀ (n : ℕ), (C n).PosSemidef) (L B : ℝ) (hL : 0 ≤ L) (hB : 0 ≤ B)
+  (hl : ∀ (n : ℕ), ResidualComplexity.largestEigenvalue ⋯ ≤ L)
+  (hs : ∀ (n : ℕ), ResidualComplexity.AllPortfolioSharpeBound (fun i => μ ↑i) (C n) B) :
+  (Summable fun i => μ i ^ 2) ∧
+    ∑' (i : ℕ), μ i ^ 2 ≤ L * B ∧ ∀ (ε : ℝ), 0 < ε → {i | ε ≤ |μ i|}.Finite ∧ ↑{i | ε ≤ |μ i|}.ncard ≤ L * B / ε ^ 2
+'ResidualComplexity.infinite_premia' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.premium_spike.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (μ : ι → ℝ)
+  (C : Matrix ι ι ℝ) (hC : C.PosSemidef) (B δ ε : ℝ) (hB : 0 ≤ B) (hδ : 0 < δ) (hε : 0 < ε)
+  (hs : ResidualComplexity.AllPortfolioSharpeBound μ C B) (s : Finset ι) (hsμ : ∀ i ∈ s, ε ≤ |μ i|)
+  (hδs : δ * ↑(Fintype.card ι) ≤ ↑s.card) :
+  0 < B ∧ δ * ε ^ 2 * ↑(Fintype.card ι) / B ≤ ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.premium_spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.unbounded_sharpe_sequence (μ : (N : ℕ) → Fin (N + 1) → ℝ)
+  (C : (N : ℕ) → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ) (hC : ∀ (N : ℕ), (C N).PosSemidef)
+  (hun : ∀ (b : ℝ), 0 < b → ∃ N, ¬ResidualComplexity.AllPortfolioSharpeBound (μ N) (C N) b) :
+  ∃ N w,
+    Filter.Tendsto (fun n => w n ⬝ᵥ μ (N n)) Filter.atTop Filter.atTop ∧
+      Filter.Tendsto (fun n => w n ⬝ᵥ (C (N n)).mulVec (w n)) Filter.atTop (nhds 0)
+'ResidualComplexity.unbounded_sharpe_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ordinary_sharpe_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ : ι → ℝ) (C : Matrix ι ι ℝ)
+  (hC : C.PosSemidef) (r : ℝ) (hr : 0 ≤ r) :
+  ResidualComplexity.AllPortfolioSharpeBound μ C (r ^ 2) ↔
+    (∀ (w : ι → ℝ), w ⬝ᵥ C.mulVec w = 0 → w ⬝ᵥ μ = 0) ∧
+      ∀ (w : ι → ℝ), 0 < w ⬝ᵥ C.mulVec w → w ⬝ᵥ μ / √(w ⬝ᵥ C.mulVec w) ≤ r
+'ResidualComplexity.ordinary_sharpe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.scaled_sharpe_iff.{u_1} {ι : Type u_1} [Fintype ι] (μ d : ι → ℝ) (C : Matrix ι ι ℝ)
+  (hd : ∀ (i : ι), d i ≠ 0) (B : ℝ) :
+  ResidualComplexity.AllPortfolioSharpeBound (fun i => d i * μ i) (Matrix.of fun i j => d i * C i j * d j) B ↔
+    ResidualComplexity.AllPortfolioSharpeBound μ C B
+'ResidualComplexity.scaled_sharpe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.rayleigh_attained.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (C : Matrix ι ι ℝ)
+  (hC : C.IsHermitian) : ∃ w, ∑ i, w i ^ 2 = 1 ∧ w ⬝ᵥ C.mulVec w = ResidualComplexity.largestEigenvalue hC
+'ResidualComplexity.rayleigh_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeGram {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) : Matrix (Fin P) (Fin P) ℝ
+'ResidualComplexity.ridgeGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeFit {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (y : Fin T → ℝ) : Fin P → ℝ
+'ResidualComplexity.ridgeFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeSignal {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)
+  (β : Fin P → ℝ) : ℝ
+'ResidualComplexity.ridgeSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeCross {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)
+  (β : Fin P → ℝ) (η : Fin T → ℝ) : ℝ
+'ResidualComplexity.ridgeCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_posDef {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) :
+  (z • 1 + ResidualComplexity.ridgeGram X).PosDef
+'ResidualComplexity.ridge_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_score_split {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)
+  (hΨ : Ψ.transpose = Ψ) (β : Fin P → ℝ) (η : Fin T → ℝ) :
+  ResidualComplexity.ridgeFit X z (X.mulVec β + η) ⬝ᵥ Ψ.mulVec β =
+    ResidualComplexity.ridgeSignal X z Ψ β + ResidualComplexity.ridgeCross X z Ψ β η
+'ResidualComplexity.ridge_score_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_energy_bound {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) (η : Fin T → ℝ) :
+  4 * z * ResidualComplexity.ridgeFit X z η ⬝ᵥ ResidualComplexity.ridgeFit X z η ≤ (↑T)⁻¹ * η ⬝ᵥ η
+'ResidualComplexity.ridge_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.mixed_linear_moment.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  {ι : Type u_2} {κ : Type u_3} [Fintype ι] [Fintype κ] (u : Ω → ι → ℝ) (v : Ω → κ → ℝ) (B : Matrix ι κ ℝ)
+  (hf : ∀ (i : ι) (j : κ), MeasureTheory.Integrable (fun ω => u ω i * v ω j) μ)
+  (hB : ∀ (i : ι) (j : κ), ∫ (ω : Ω), u ω i * v ω j ∂μ = B i j) (x : ι → ℝ) (y : κ → ℝ) :
+  ∫ (ω : Ω), u ω ⬝ᵥ x * v ω ⬝ᵥ y ∂μ = x ⬝ᵥ B.mulVec y
+'ResidualComplexity.mixed_linear_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_cross_second_moment.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]
+  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] {T P : ℕ} (X : Ω → Matrix (Fin T) (Fin P) ℝ) (η : Ω → Fin T → ℝ)
+  (β : Θ → Fin P → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) {z b L : ℝ} (hz : 0 < z) (hb : 0 ≤ b)
+  (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v)
+  (hf : ∀ (i j : Fin P), MeasureTheory.Integrable (fun t => β t i * β t j) ν)
+  (hβ : ∀ (i j : Fin P), ∫ (t : Θ), β t i * β t j ∂ν = ((b / ↑P) • 1) i j)
+  (hη : MeasureTheory.Integrable (fun ω => (↑T)⁻¹ * η ω ⬝ᵥ η ω) μ)
+  (hi : MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X p.1) z Ψ (β p.2) (η p.1) ^ 2) (μ.prod ν)) :
+  ∫ (p : Ω × Θ), ResidualComplexity.ridgeCross (X p.1) z Ψ (β p.2) (η p.1) ^ 2 ∂μ.prod ν ≤
+    b / ↑P * L ^ 2 / (4 * z) * ∫ (ω : Ω), (↑T)⁻¹ * η ω ⬝ᵥ η ω ∂μ
+'ResidualComplexity.ridge_cross_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_tendsto_zero.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (Y : ℕ → Ω → ℝ) (d : ℕ → ℝ)
+  (hi : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => Y n ω ^ 2) μ) (hbound : ∀ (n : ℕ), ∫ (ω : Ω), Y n ω ^ 2 ∂μ ≤ d n)
+  (hd : Filter.Tendsto d Filter.atTop (nhds 0)) : MeasureTheory.TendstoInMeasure μ Y Filter.atTop fun x => 0
+'ResidualComplexity.score_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_add_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] {U V : ℕ → Ω → ℝ} {a b : ℝ}
+  (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a)
+  (hV : MeasureTheory.TendstoInMeasure μ V Filter.atTop fun x => b) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => U n ω + V n ω) Filter.atTop fun x => a + b
+'ResidualComplexity.score_add_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_cross_vanishes.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω] [MeasurableSpace Θ]
+  (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)
+  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)
+  (b : ℕ → ℝ) {z L B C : ℝ} (hz : 0 < z) (hP : Filter.Tendsto P Filter.atTop Filter.atTop)
+  (hb : ∀ (n : ℕ), 0 ≤ b n ∧ b n ≤ B)
+  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)
+  (hf : ∀ (n : ℕ) (i j : Fin (P n)), MeasureTheory.Integrable (fun t => β n t i * β n t j) ν)
+  (hβ : ∀ (n : ℕ) (i j : Fin (P n)), ∫ (t : Θ), β n t i * β n t j ∂ν = ((b n / ↑(P n)) • 1) i j)
+  (hη : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω) μ)
+  (hC : ∀ (n : ℕ), ∫ (ω : Ω), (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω ∂μ ≤ C)
+  (hi :
+    ∀ (n : ℕ),
+      MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1) ^ 2)
+        (μ.prod ν)) :
+  MeasureTheory.TendstoInMeasure (μ.prod ν)
+    (fun n p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1)) Filter.atTop fun x => 0
+'ResidualComplexity.ridge_cross_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeTrace {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) : ℝ
+'ResidualComplexity.ridgeTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_scale_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] {U : ℕ → Ω → ℝ} {a : ℝ} (b : ℝ)
+  (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => b * U n ω) Filter.atTop fun x => b * a
+'ResidualComplexity.score_scale_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)
+  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Ω → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)
+  (hΨ : ∀ (n : ℕ), (Ψ n).transpose = Ψ n) (z b ν : ℝ)
+  (htrace :
+    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeTrace (X n ω) z (Ψ n)) Filter.atTop fun x => ν)
+  (hquad :
+    MeasureTheory.TendstoInMeasure μ
+      (fun n ω =>
+        ResidualComplexity.ridgeSignal (X n ω) z (Ψ n) (β n ω) - b * ResidualComplexity.ridgeTrace (X n ω) z (Ψ n))
+      Filter.atTop fun x => 0)
+  (hcross :
+    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeCross (X n ω) z (Ψ n) (β n ω) (η n ω))
+      Filter.atTop fun x => 0) :
+  MeasureTheory.TendstoInMeasure μ
+    (fun n ω => ResidualComplexity.ridgeFit (X n ω) z ((X n ω).mulVec (β n ω) + η n ω) ⬝ᵥ (Ψ n).mulVec (β n ω))
+    Filter.atTop fun x => b * ν
+'ResidualComplexity.ridge_score_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.test_affine_score.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] {P : ℕ} (u : Ω → Fin P → ℝ) (η : Ω → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ)
+  (a m : ℝ) (w β : Fin P → ℝ) (hf : ∀ (i j : Fin P), MeasureTheory.Integrable (fun ω => u ω i * u ω j) μ)
+  (hΨ : ∀ (i j : Fin P), ∫ (ω : Ω), u ω i * u ω j ∂μ = Ψ i j)
+  (hy : MeasureTheory.Integrable (fun ω => u ω ⬝ᵥ β + η ω) μ) (hm : ∫ (ω : Ω), u ω ⬝ᵥ β + η ω ∂μ = m)
+  (hr : MeasureTheory.Integrable (fun ω => u ω ⬝ᵥ w * η ω) μ) (horth : ∫ (ω : Ω), u ω ⬝ᵥ w * η ω ∂μ = 0) :
+  ∫ (ω : Ω), (a + u ω ⬝ᵥ w) * (u ω ⬝ᵥ β + η ω) ∂μ = a * m + w ⬝ᵥ Ψ.mulVec β
+'ResidualComplexity.test_affine_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.hybrid_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (S R : ℕ → Ω → ℝ) (m g b ν : ℝ)
+  (hs : MeasureTheory.TendstoInMeasure μ S Filter.atTop fun x => m ^ 2 + g)
+  (hr : MeasureTheory.TendstoInMeasure μ R Filter.atTop fun x => b * ν) :
+  (MeasureTheory.TendstoInMeasure μ (fun n ω => S n ω + R n ω) Filter.atTop fun x => m ^ 2 + g + b * ν) ∧
+    MeasureTheory.TendstoInMeasure μ (fun n ω => S n ω + R n ω - S n ω) Filter.atTop fun x => b * ν
+'ResidualComplexity.hybrid_score_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.simple_score_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] {K : ℕ} (a : ℕ → Ω → ℝ) (g : ℕ → Ω → Fin K → ℝ) (m : ℝ) (γ : Fin K → ℝ)
+  (F : Matrix (Fin K) (Fin K) ℝ) (ha : MeasureTheory.TendstoInMeasure μ a Filter.atTop fun x => m)
+  (hg : ∀ (i : Fin K), MeasureTheory.TendstoInMeasure μ (fun n ω => g n ω i) Filter.atTop fun x => γ i) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => a n ω * m + g n ω ⬝ᵥ F.mulVec γ) Filter.atTop fun x =>
+    m ^ 2 + γ ⬝ᵥ F.mulVec γ
+'ResidualComplexity.simple_score_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_direction_bounds {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z) (y : Fin P → ℝ)
+  (t : ℝ) :
+  have A := ResidualComplexity.ridgeGram X;
+  have D := (z • 1 + A)⁻¹;
+  have r := y ⬝ᵥ (A * D).mulVec y;
+  have q := y ⬝ᵥ A.mulVec y;
+  2 * t * q - t ^ 2 * (z * q + y ⬝ᵥ (A * A).mulVec y) ≤ r ∧ z * (2 * t * y ⬝ᵥ y - t ^ 2 * (z * y ⬝ᵥ y + q)) ≤ y ⬝ᵥ y - r
+'ResidualComplexity.ridge_direction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_trace_bounds {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z)
+  (U : Matrix (Fin P) (Fin P) ℝ) (t : ℝ) :
+  have A := ResidualComplexity.ridgeGram X;
+  have Ψ := U * U.transpose;
+  have x := (↑P)⁻¹ * (A * Ψ).trace;
+  have y := (↑P)⁻¹ * (A * A * Ψ).trace;
+  have p := (↑P)⁻¹ * Ψ.trace;
+  2 * t * x - t ^ 2 * (z * x + y) ≤ ResidualComplexity.ridgeTrace X z Ψ ∧
+    z * (2 * t * p - t ^ 2 * (z * p + x)) ≤ p - ResidualComplexity.ridgeTrace X z Ψ
+'ResidualComplexity.ridge_trace_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_floor_of_events.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (E : ℕ → Set Ω) {δ m a : ℝ} (hδ : 0 < δ)
+  (hE : ∀ᶠ (n : ℕ) in Filter.atTop, δ ≤ μ.real (E n)) {Y : ℕ → Ω → ℝ}
+  (hY : MeasureTheory.TendstoInMeasure μ Y Filter.atTop fun x => a)
+  (hm : ∀ᶠ (n : ℕ) in Filter.atTop, ∀ ω ∈ E n, m ≤ Y n ω) : m ≤ a
+'ResidualComplexity.score_floor_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_trace_strict.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)
+  (U : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ) (E : ℕ → Set Ω) {δ z b ψ ν a k : ℝ} (hδ : 0 < δ) (hz : 0 < z)
+  (hb : 0 < b) (ha : 0 < a) (hk : 0 < k) (hE : ∀ᶠ (n : ℕ) in Filter.atTop, δ ≤ μ.real (E n))
+  (hψ : Filter.Tendsto (fun n => (↑(P n))⁻¹ * (U n * (U n).transpose).trace) Filter.atTop (nhds ψ))
+  (hν :
+    MeasureTheory.TendstoInMeasure μ (fun n ω => ResidualComplexity.ridgeTrace (X n ω) z (U n * (U n).transpose))
+      Filter.atTop fun x => ν)
+  (hm :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ ω ∈ E n,
+        have A := ResidualComplexity.ridgeGram (X n ω);
+        have Ψ := U n * (U n).transpose;
+        have x := (↑(P n))⁻¹ * (A * Ψ).trace;
+        have y := (↑(P n))⁻¹ * (A * A * Ψ).trace;
+        have p := (↑(P n))⁻¹ * Ψ.trace;
+        a ≤ x ∧ a ≤ p ∧ z * x + y ≤ k ∧ z * p + x ≤ k) :
+  0 < b * ν ∧ b * ν < b * ψ
+'ResidualComplexity.ridge_trace_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centeredProduct {P : ℕ} (s : ℝ) (β : Fin P → ℝ) (i : Fin P × Fin P) : ℝ
+'ResidualComplexity.centeredProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.pairedMoments {P : ℕ} (d e : Fin P × Fin P → ℝ) : Matrix (Fin P × Fin P) (Fin P × Fin P) ℝ
+'ResidualComplexity.pairedMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_quadratic_form {P : ℕ} (s : ℝ) (β : Fin P → ℝ) (M : Matrix (Fin P) (Fin P) ℝ) :
+  β ⬝ᵥ M.mulVec β - s * M.trace = ResidualComplexity.centeredProduct s β ⬝ᵥ fun i => M i.1 i.2
+'ResidualComplexity.centered_quadratic_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.paired_variance_bound {P : ℕ} (d e : Fin P × Fin P → ℝ) (r : ℝ) (hd : ∀ (i : Fin P × Fin P), d i ≤ r)
+  (he : ∀ (i : Fin P × Fin P), 0 ≤ e i ∧ e i ≤ r) (m : Fin P × Fin P → ℝ) :
+  m ⬝ᵥ (ResidualComplexity.pairedMoments d e).mulVec m ≤ 2 * r * ∑ i, m i ^ 2
+'ResidualComplexity.paired_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_filter_contraction {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z : ℝ} (hz : 0 < z)
+  (y : Fin P → ℝ) :
+  have w := (ResidualComplexity.ridgeGram X * (z • 1 + ResidualComplexity.ridgeGram X)⁻¹).mulVec y;
+  w ⬝ᵥ w ≤ y ⬝ᵥ y
+'ResidualComplexity.ridge_filter_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_matrix_energy {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) {z L : ℝ} (hz : 0 < z)
+  (Ψ : Matrix (Fin P) (Fin P) ℝ) (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v) :
+  have M := ResidualComplexity.ridgeGram X * (z • 1 + ResidualComplexity.ridgeGram X)⁻¹ * Ψ;
+  ∑ i, M i.1 i.2 ^ 2 ≤ ↑P * L ^ 2
+'ResidualComplexity.ridge_matrix_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_signal_variance.{u_1} {Θ : Type u_1} [MeasurableSpace Θ] (ν : MeasureTheory.Measure Θ)
+  {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (β : Θ → Fin P → ℝ) (Ψ : Matrix (Fin P) (Fin P) ℝ) {z b L K : ℝ} (hz : 0 < z)
+  (hK : 0 ≤ K) (hP : 0 < P) (hΨ : ∀ (v : Fin P → ℝ), Ψ.mulVec v ⬝ᵥ Ψ.mulVec v ≤ L ^ 2 * v ⬝ᵥ v)
+  (d e : Fin P × Fin P → ℝ) (hd : ∀ (i : Fin P × Fin P), d i ≤ K / ↑P ^ 2)
+  (he : ∀ (i : Fin P × Fin P), 0 ≤ e i ∧ e i ≤ K / ↑P ^ 2)
+  (hf :
+    ∀ (i j : Fin P × Fin P),
+      MeasureTheory.Integrable
+        (fun t =>
+          ResidualComplexity.centeredProduct (b / ↑P) (β t) i * ResidualComplexity.centeredProduct (b / ↑P) (β t) j)
+        ν)
+  (h4 :
+    ∀ (i j : Fin P × Fin P),
+      ∫ (t : Θ),
+          ResidualComplexity.centeredProduct (b / ↑P) (β t) i * ResidualComplexity.centeredProduct (b / ↑P) (β t) j ∂ν =
+        ResidualComplexity.pairedMoments d e i j) :
+  ∫ (t : Θ), (ResidualComplexity.ridgeSignal X z Ψ (β t) - b * ResidualComplexity.ridgeTrace X z Ψ) ^ 2 ∂ν ≤
+    2 * K * L ^ 2 / ↑P
+'ResidualComplexity.ridge_signal_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_rescale_limit.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] {U : ℕ → Ω → ℝ} {a b : ℝ} {c : ℕ → ℝ}
+  (hc : Filter.Tendsto c Filter.atTop (nhds b)) (hU : MeasureTheory.TendstoInMeasure μ U Filter.atTop fun x => a) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => c n * U n ω) Filter.atTop fun x => b * a
+'ResidualComplexity.score_rescale_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_quadratic_concentration.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]
+  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)
+  (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ) (b : ℕ → ℝ) {z L K : ℝ}
+  (hz : 0 < z) (hK : 0 ≤ K) (hP : ∀ (n : ℕ), 0 < P n) (hp : Filter.Tendsto P Filter.atTop Filter.atTop)
+  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)
+  (d e : (n : ℕ) → Fin (P n) × Fin (P n) → ℝ) (hd : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), d n i ≤ K / ↑(P n) ^ 2)
+  (he : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), 0 ≤ e n i ∧ e n i ≤ K / ↑(P n) ^ 2)
+  (hf :
+    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),
+      MeasureTheory.Integrable
+        (fun t =>
+          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *
+            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j)
+        ν)
+  (h4 :
+    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),
+      ∫ (t : Θ),
+          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *
+            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j ∂ν =
+        ResidualComplexity.pairedMoments (d n) (e n) i j)
+  (hi :
+    ∀ (n : ℕ),
+      MeasureTheory.Integrable
+        (fun p =>
+          (ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -
+              b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) ^
+            2)
+        (μ.prod ν)) :
+  MeasureTheory.TendstoInMeasure (μ.prod ν)
+    (fun n p =>
+      ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -
+        b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n))
+    Filter.atTop fun x => 0
+'ResidualComplexity.ridge_quadratic_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridge_return_of_trace.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]
+  [MeasurableSpace Θ] (μ : MeasureTheory.Measure Ω) (ν : MeasureTheory.Measure Θ) [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (T P : ℕ → ℕ) (X : (n : ℕ) → Ω → Matrix (Fin (T n)) (Fin (P n)) ℝ)
+  (η : (n : ℕ) → Ω → Fin (T n) → ℝ) (β : (n : ℕ) → Θ → Fin (P n) → ℝ) (Ψ : (n : ℕ) → Matrix (Fin (P n)) (Fin (P n)) ℝ)
+  (b : ℕ → ℝ) {z L B C : ℝ} (hz : 0 < z) (hP : Filter.Tendsto P Filter.atTop Filter.atTop)
+  (hb : ∀ (n : ℕ), 0 ≤ b n ∧ b n ≤ B)
+  (hΨ : ∀ (n : ℕ) (v : Fin (P n) → ℝ), (Ψ n).mulVec v ⬝ᵥ (Ψ n).mulVec v ≤ L ^ 2 * v ⬝ᵥ v)
+  (hf : ∀ (n : ℕ) (i j : Fin (P n)), MeasureTheory.Integrable (fun t => β n t i * β n t j) ν)
+  (hβ : ∀ (n : ℕ) (i j : Fin (P n)), ∫ (t : Θ), β n t i * β n t j ∂ν = ((b n / ↑(P n)) • 1) i j)
+  (hη : ∀ (n : ℕ), MeasureTheory.Integrable (fun ω => (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω) μ)
+  (hC : ∀ (n : ℕ), ∫ (ω : Ω), (↑(T n))⁻¹ * η n ω ⬝ᵥ η n ω ∂μ ≤ C)
+  (hi :
+    ∀ (n : ℕ),
+      MeasureTheory.Integrable (fun p => ResidualComplexity.ridgeCross (X n p.1) z (Ψ n) (β n p.2) (η n p.1) ^ 2)
+        (μ.prod ν))
+  (hpos : ∀ (n : ℕ), 0 < P n) (hSym : ∀ (n : ℕ), (Ψ n).transpose = Ψ n) {K : ℝ} (hK : 0 ≤ K)
+  (d e : (n : ℕ) → Fin (P n) × Fin (P n) → ℝ) (hd : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), d n i ≤ K / ↑(P n) ^ 2)
+  (he : ∀ (n : ℕ) (i : Fin (P n) × Fin (P n)), 0 ≤ e n i ∧ e n i ≤ K / ↑(P n) ^ 2)
+  (hf4 :
+    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),
+      MeasureTheory.Integrable
+        (fun t =>
+          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *
+            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j)
+        ν)
+  (h4 :
+    ∀ (n : ℕ) (i j : Fin (P n) × Fin (P n)),
+      ∫ (t : Θ),
+          ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) i *
+            ResidualComplexity.centeredProduct (b n / ↑(P n)) (β n t) j ∂ν =
+        ResidualComplexity.pairedMoments (d n) (e n) i j)
+  (hi4 :
+    ∀ (n : ℕ),
+      MeasureTheory.Integrable
+        (fun p =>
+          (ResidualComplexity.ridgeSignal (X n p.1) z (Ψ n) (β n p.2) -
+              b n * ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) ^
+            2)
+        (μ.prod ν))
+  {bStar νStar : ℝ} (hbStar : Filter.Tendsto b Filter.atTop (nhds bStar))
+  (htrace :
+    MeasureTheory.TendstoInMeasure (μ.prod ν) (fun n p => ResidualComplexity.ridgeTrace (X n p.1) z (Ψ n)) Filter.atTop
+      fun x => νStar) :
+  MeasureTheory.TendstoInMeasure (μ.prod ν)
+    (fun n p =>
+      ResidualComplexity.ridgeFit (X n p.1) z ((X n p.1).mulVec (β n p.2) + η n p.1) ⬝ᵥ (Ψ n).mulVec (β n p.2))
+    Filter.atTop fun x => bStar * νStar
+'ResidualComplexity.ridge_return_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.weighted_selection_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (a d : ι → ℝ)
+  (s : Finset ι) (t : ℝ) (hd0 : ∀ (i : ι), 0 ≤ d i) (hd1 : ∀ (i : ι), d i ≤ 1) (hmass : ∑ i, d i = ↑s.card)
+  (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) : ∑ i, a i * d i ≤ ∑ i ∈ s, a i
+'ResidualComplexity.weighted_selection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.quadratic_form_eigenbasis.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype ι] (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ)
+  (heig : ∀ (i : ι), T (b i) = a i • b i) (x : H) : inner ℝ x (T x) = ∑ i, a i * inner ℝ (b i) x ^ 2
+'ResidualComplexity.quadratic_form_eigenbasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.quadratic_form_le_eigen_cap.{u_1, u_2} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype ι] (T : H →ₗ[ℝ] H) (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ)
+  (heig : ∀ (i : ι), T (b i) = a i • b i) (L : ℝ) (hcap : ∀ (i : ι), a i ≤ L) (x : H) : inner ℝ x (T x) ≤ L * ‖x‖ ^ 2
+'ResidualComplexity.quadratic_form_le_eigen_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.frame_overlap_properties.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype ι] {κ : Type u_3} [Fintype κ] (b : OrthonormalBasis ι ℝ H) (v : κ → H)
+  (hv : Orthonormal ℝ v) :
+  (∀ (i : ι), 0 ≤ ∑ j, inner ℝ (b i) (v j) ^ 2) ∧
+    (∀ (i : ι), ∑ j, inner ℝ (b i) (v j) ^ 2 ≤ 1) ∧ ∑ i, ∑ j, inner ℝ (b i) (v j) ^ 2 = ↑(Fintype.card κ)
+'ResidualComplexity.frame_overlap_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ky_fan_frame.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype ι] {κ : Type u_3} [Fintype κ] [DecidableEq ι] (T : H →ₗ[ℝ] H)
+  (b : OrthonormalBasis ι ℝ H) (a : ι → ℝ) (heig : ∀ (i : ι), T (b i) = a i • b i) (v : κ → H) (hv : Orthonormal ℝ v)
+  (s : Finset ι) (t : ℝ) (hcard : s.card = Fintype.card κ) (htop : ∀ i ∈ s, t ≤ a i) (hrest : ∀ i ∉ s, a i ≤ t) :
+  ∑ j, inner ℝ (v j) (T (v j)) ≤ ∑ i ∈ s, a i
+'ResidualComplexity.ky_fan_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.matrix_rayleigh_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι ℝ)
+  (hA : A.IsHermitian) (L : ℝ) (hcap : ∀ (i : ι), hA.eigenvalues i ≤ L) (w : ι → ℝ) : w ⬝ᵥ A.mulVec w ≤ L * ∑ i, w i ^ 2
+'ResidualComplexity.matrix_rayleigh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.largestEigenvalue.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] {A : Matrix ι ι ℝ}
+  (hA : A.IsHermitian) : ℝ
+'ResidualComplexity.largestEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.eigenvalue_le_largest.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {A : Matrix ι ι ℝ} (hA : A.IsHermitian) (i : ι) : hA.eigenvalues i ≤ ResidualComplexity.largestEigenvalue hA
+'ResidualComplexity.eigenvalue_le_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.largestEigenvalue_nonneg.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {A : Matrix ι ι ℝ} (hA : A.PosSemidef) : 0 ≤ ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.largestEigenvalue_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.covariance_redundancy_eigenvalue.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [Nonempty ι] (u : ι → H) (y p : H)
+  (hprojection : ∀ (i : ι), inner ℝ (u i) y = inner ℝ (u i) p) :
+  ∑ i, inner ℝ (u i) y ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * ‖p‖ ^ 2
+'ResidualComplexity.covariance_redundancy_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.redundancy_projection_ratio.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [Nonempty ι] (u : ι → H) (K : Submodule ℝ H)
+  [K.HasOrthogonalProjection] (hu : ∀ (i : ι), u i ∈ K) (y : H) (hy : y ≠ 0) :
+  (∑ i, inner ℝ (u i) y ^ 2) / ‖y‖ ^ 2 ≤ ResidualComplexity.largestEigenvalue ⋯ * (‖K.starProjection y‖ ^ 2 / ‖y‖ ^ 2) ∧
+    ResidualComplexity.largestEigenvalue ⋯ * (‖K.starProjection y‖ ^ 2 / ‖y‖ ^ 2) ≤
+      ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.redundancy_projection_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.score_mapping.{u_1, u_2, u_3} {Ω : Type u_1} {A : Type u_2} {B : Type u_3} [MeasurableSpace Ω]
+  [PseudoMetricSpace A] [PseudoMetricSpace B] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]
+  (X : ℕ → Ω → A) (a : A) (f : A → B) (hf : ContinuousAt f a)
+  (h : MeasureTheory.TendstoInMeasure μ X Filter.atTop fun x => a) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => f (X n ω)) Filter.atTop fun x => f a
+'ResidualComplexity.score_mapping' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ols_consistency.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] [Fintype ι]
+  [DecidableEq ι] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (G : Matrix ι ι ℝ) (b : ι → ℝ)
+  (A : ℕ → Ω → Matrix ι ι ℝ) (v : ℕ → Ω → ι → ℝ) (hG : IsUnit G.det)
+  (h : MeasureTheory.TendstoInMeasure μ (fun n ω => (A n ω, v n ω)) Filter.atTop fun x => (G, G.mulVec b)) :
+  MeasureTheory.TendstoInMeasure μ (fun n ω => (A n ω)⁻¹.mulVec (v n ω)) Filter.atTop fun x => b
+'ResidualComplexity.ols_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.timing_optimum.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (h : H)
+  (h0 : 0 < ‖h‖ ^ 2) (h1 : ‖h‖ ^ 2 < 1) :
+  IsGreatest {r | ∃ x, inner ℝ x h ^ 2 < ‖x‖ ^ 2 ∧ r = inner ℝ x h ^ 2 / (‖x‖ ^ 2 - inner ℝ x h ^ 2)}
+    (‖h‖ ^ 2 / (1 - ‖h‖ ^ 2))
+'ResidualComplexity.timing_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.lag_payoff.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] [Fintype ι]
+  (μ : MeasureTheory.Measure Ω) (x : ι → Ω → ℝ) (y : Ω → ℝ) (w c : ι → ℝ) (m : ℝ)
+  (hi : ∀ (i : ι), MeasureTheory.Integrable (fun ω => x i ω * y ω) μ)
+  (hc : ∀ (i : ι), ∫ (ω : Ω), x i ω * y ω ∂μ - m ^ 2 = c i) :
+  ∫ (ω : Ω), (∑ i, w i * x i ω) * y ω ∂μ = m ^ 2 * ∑ i, w i + ∑ i, w i * c i
+'ResidualComplexity.lag_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.integrable_second_products.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]
+  (ν : MeasureTheory.Measure X) (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν) :
+  MeasureTheory.Integrable (fun x => Matrix.vecMulVec (S x) (S x)) ν
+'ResidualComplexity.integrable_second_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centered_signal_variance.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]
+  (ν : MeasureTheory.Measure X) [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ)
+  (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν) (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (w : ι → ℝ) :
+  ProbabilityTheory.variance (fun x => S x ⬝ᵥ w) ν = ∫ (x : X), (S x ⬝ᵥ w) ^ 2 ∂ν
+'ResidualComplexity.centered_signal_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.varianceShare.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]
+  [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X) (S : X → ι → ℝ)
+  (μ : MeasureTheory.Measure Y) (β : Y → ι → ℝ) (H : Matrix ι ι ℝ) (V : Matrix ι (Fin k) ℝ) : ℝ
+'ResidualComplexity.varianceShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.varianceShare_eq_simpleShare.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]
+  [DecidableEq ι] [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X)
+  [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν)
+  (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (μ : MeasureTheory.Measure Y) (β : Y → ι → ℝ) (H : Matrix ι ι ℝ)
+  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H) (V : Matrix ι (Fin k) ℝ)
+  (hV : Function.Injective ⇑(Matrix.toEuclideanLin V)) :
+  ResidualComplexity.varianceShare ν S μ β H V = ResidualComplexity.simpleShare μ β H V
+'ResidualComplexity.varianceShare_eq_simpleShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.varianceShare_maximum.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]
+  [DecidableEq ι] [MeasurableSpace X] [MeasurableSpace Y] {k : ℕ} (ν : MeasureTheory.Measure X)
+  [MeasureTheory.IsProbabilityMeasure ν] (S : X → ι → ℝ) (hS : ∀ (i : ι), MeasureTheory.MemLp (fun x => S x i) 2 ν)
+  (h0 : ∀ (i : ι), ∫ (x : X), S x i ∂ν = 0) (μ : MeasureTheory.Measure Y) [MeasureTheory.IsProbabilityMeasure μ]
+  (β : Y → ι → ℝ) (hβ : ∀ (i : ι), MeasureTheory.MemLp (fun ω => β ω i) 2 μ) (H : Matrix ι ι ℝ)
+  (hΨ : H.transpose * H = ResidualComplexity.secondMoment ν S) (hH : IsUnit H)
+  (htr : 0 < (ResidualComplexity.secondMoment μ β * ResidualComplexity.secondMoment ν S).trace)
+  (hk : k ≤ Module.finrank ℝ (EuclideanSpace ℝ ι)) :
+  let T := Matrix.toEuclideanLin (H * ResidualComplexity.secondMoment μ β * H.transpose);
+  have hT := ⋯;
+  ∫ (ω : Y), ProbabilityTheory.variance (fun x => S x ⬝ᵥ β ω) ν ∂μ =
+      (ResidualComplexity.secondMoment μ β * ResidualComplexity.secondMoment ν S).trace ∧
+    IsGreatest
+      {r | ∃ V, Function.Injective ⇑(Matrix.toEuclideanLin V) ∧ ResidualComplexity.varianceShare ν S μ β H V = r}
+      ((∑ i with ↑i < k, hT.eigenvalues ⋯ i) / (LinearMap.trace ℝ (EuclideanSpace ℝ ι)) T)
+'ResidualComplexity.varianceShare_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.approximationContinuousENorm.{u_1} {ι : Type u_1} [Fintype ι] : ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.approximationContinuousENorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centeredL2.congr_simp.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {X X✝ : Ω → ℝ} (e_X : X = X✝) (hX : MeasureTheory.MemLp X 2 P) :
+  ResidualComplexity.centeredL2 hX = ResidualComplexity.centeredL2 ⋯
+'ResidualComplexity.centeredL2.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.centeredProduct.eq_1 {P : ℕ} (s : ℝ) (β : Fin P → ℝ) (i : Fin P × Fin P) :
+  ResidualComplexity.centeredProduct s β i = β i.1 * β i.2 - if i.1 = i.2 then s else 0
+'ResidualComplexity.centeredProduct.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.frameProjection.eq_1.{u_1, u_3} {H : Type u_1} {κ : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype κ] (v : κ → H) :
+  ResidualComplexity.frameProjection v = ∑ j, ↑(((InnerProductSpace.rankOne ℝ) (v j)) (v j))
+'ResidualComplexity.frameProjection.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1.{u_1} {ι : Type u_1} [Fintype ι] :
+  ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity.{u_1} {ι : Type u_1} [Fintype ι] :
+  ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualComplexity.instContinuousENormMatrixReal_residualComplexity.{u_1} {ι : Type u_1} [Fintype ι] :
+  ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.instContinuousENormMatrixReal_residualComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualComplexity.intercept.congr_simp.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure P] : ResidualComplexity.intercept P = ResidualComplexity.intercept P
+'ResidualComplexity.intercept.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.intercept.eq_1.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure P] : ResidualComplexity.intercept P = MeasureTheory.MemLp.toLp (fun x => 1) ⋯
+'ResidualComplexity.intercept.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.largestEigenvalue.congr_simp.{u_1} {ι : Type u_1} [Fintype ι] {inst✝ : DecidableEq ι} [DecidableEq ι]
+  [Nonempty ι] {A A✝ : Matrix ι ι ℝ} (e_A : A = A✝) (hA : A.IsHermitian) :
+  ResidualComplexity.largestEigenvalue hA = ResidualComplexity.largestEigenvalue ⋯
+'ResidualComplexity.largestEigenvalue.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.pairedMoments.eq_1 {P : ℕ} (d e : Fin P × Fin P → ℝ) :
+  ResidualComplexity.pairedMoments d e = Matrix.of fun i j => (if j = i then d i else 0) + if j = i.swap then e i else 0
+'ResidualComplexity.pairedMoments.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.principalContinuousENorm.{u_1} {ι : Type u_1} [Fintype ι] : ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.principalContinuousENorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.regressionFit.congr_simp.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
+  {P : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure P] {Y Y✝ : Ω → ℝ} (e_Y : Y = Y✝) {S S✝ : ι → Ω → ℝ}
+  (e_S : S = S✝) [Fintype ι] (hS : ∀ (i : ι), MeasureTheory.MemLp (S i) 2 P) (hY : MeasureTheory.MemLp Y 2 P) :
+  ResidualComplexity.regressionFit hS hY = ResidualComplexity.regressionFit ⋯ ⋯
+'ResidualComplexity.regressionFit.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeFit.eq_1 {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) (z : ℝ) (y : Fin T → ℝ) :
+  ResidualComplexity.ridgeFit X z y = (z • 1 + ResidualComplexity.ridgeGram X)⁻¹.mulVec ((↑T)⁻¹ • X.transpose.mulVec y)
+'ResidualComplexity.ridgeFit.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.ridgeGram.eq_1 {T P : ℕ} (X : Matrix (Fin T) (Fin P) ℝ) :
+  ResidualComplexity.ridgeGram X = (↑T)⁻¹ • (X.transpose * X)
+'ResidualComplexity.ridgeGram.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.secondMoment.eq_1.{u_1, u_2} {ι : Type u_1} {X : Type u_2} [Fintype ι] [MeasurableSpace X]
+  (μ : MeasureTheory.Measure X) (x : X → ι → ℝ) :
+  ResidualComplexity.secondMoment μ x = ∫ (ω : X), Matrix.vecMulVec (x ω) (x ω) ∂μ
+'ResidualComplexity.secondMoment.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.signalContinuousENorm.{u_1} {ι : Type u_1} [Fintype ι] : ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.signalContinuousENorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualComplexity.varianceContinuousENorm.{u_1} {ι : Type u_1} [Fintype ι] : ContinuousENorm (Matrix ι ι ℝ)
+'ResidualComplexity.varianceContinuousENorm' depends on axioms: [propext, Classical.choice, Quot.sound]

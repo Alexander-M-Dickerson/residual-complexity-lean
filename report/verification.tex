@@ -1,0 +1,285 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor}
+\usepackage[margin=1in,top=.92in,bottom=1in,footskip=34pt]{geometry}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C3A}
+\definecolor{bay}{HTML}{00625C}
+\definecolor{light}{HTML}{E8F4F0}
+\definecolor{mid}{HTML}{435C6B}
+\usepackage[colorlinks,linkcolor=bay,urlcolor=bay,pdftitle={Residual Complexity | Mathematical supplement},
+pdfauthor={},pdfsubject={Lean proofs for V9, 30 November 2026},bookmarksopen]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\input{glyphtounicode}\pdfgentounicode=1
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\name}[1]{{\small\ttfamily\detokenize{#1}}}
+\newcommand{\sub}[1]{\par\medskip{\large\sffamily\bfseries\color{bay}#1}\par\nobreak}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}\colorbox{light}{\parbox{\dimexpr\linewidth-20pt}{\raggedright #1}}\endgroup\par}
+\newcommand{\folio}[3]{\clearpage\phantomsection\label{#1}\pdfbookmark[1]{#3}{#1}
+{\sffamily\small\bfseries\color{bay}#2}\par
+{\LARGE\bfseries #3}\par\smallskip}
+\newcommand{\route}[2]{\par\vfill{\color{bay}\rule{\linewidth}{.6pt}}\par
+{\small\sffamily\color{mid}#1}\par{\small\raggedright #2\par}}
+\makeatletter
+\def\ps@paper{\def\@oddhead{\sffamily\small\color{mid}RESIDUAL COMPLEXITY\hfil V9\quad/\quad MATHEMATICAL SUPPLEMENT}
+\def\@oddfoot{\sffamily\small\color{mid}\hyperref[start]{Contents}\qquad\hyperref[run]{Run the proofs}\hfil\thepage}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{paper}
+\newcommand{\entry}[2]{\hyperref[#1]{#2}\nobreak\hfill\pageref{#1}\par}
+\begin{document}\color{ink}
+\phantomsection\label{start}\pdfbookmark[0]{Residual Complexity}{start}
+{\color{bay}\rule{\linewidth}{2pt}}\par\vspace{14pt}
+{\fontsize{31}{35}\selectfont\bfseries Residual Complexity}\par
+{\Large\sffamily Population prediction and timing returns}\par
+{\sffamily\color{mid}Lean 4 supplement to the manuscript and Internet Appendix of 30 November 2026}
+\bigskip
+
+Suppose we choose a few linear combinations of signals before we know the coefficients of the full model. The largest fraction of expected predictive variance we can explain equals the sum of the leading eigenvalues of the predictive covariance matrix divided by its trace. We prove attainment, allow for ties and study the limit as the number of signals increases.
+
+For traded assets, a uniform bound on Sharpe ratios relates squared risk premia to the largest eigenvalue of the return covariance matrix, even when the matrix is singular.
+
+\note{\textbf{Scope of the timing result.} We prove convergence in probability of the expected residual timing return under a normalized trace limit and moment conditions. Strict bounds require additional nondegeneracy. Comparing Sharpe ratios requires a separate risk calculation.}
+
+\sub{Guide to the proofs}
+\entry{overlap}{Lemma 1\quad Individual and joint regressions}
+\entry{premia}{Proposition 1\quad Risk premia and singular covariance}
+\entry{best}{Proposition 2\quad Optimal fixed predictors}
+\entry{prior}{Corollary 1 and Remark IA.1\quad Restrictions on small models}
+\entry{ridge}{Proposition 3\quad Expected test returns and estimation}
+\entry{limit}{Proposition 3\quad Concentration and strict bounds}
+\entry{block}{Remark IA.2\quad Observed and omitted signals}
+\entry{bulk}{Remark IA.3 and timing examples\quad Spectral limits and optimal timing}
+\entry{run}{Checking the proofs and reading the evidence}
+
+\route{Reader edition \quad / \quad 13 December 2026}{The offline reader includes the Lean statements and proof sources. Page references to V9 count the cover as PDF page 1. Printed pages 1--20 are PDF pages 2--21. The appendix cover is PDF page 22 and IA-1 starts on PDF page 23.}
+
+\folio{overlap}{LEMMA 1 \quad / \quad V9 pp. 5, 20--21}{Individual and joint regressions}
+Let $Y$ have positive, finite variance. Each signal $S_i$ has a finite second moment.
+Let $\widehat Y$ be the population fit on the signals and an intercept. Write $\Psi$ for the signal covariance matrix, $L$ for its largest eigenvalue and $R^2=\Var(\widehat Y)/\Var(Y)$. For any positive number of signals,
+\[
+ \sum_{i=1}^P\frac{\Cov(S_i,Y)^2}{\Var(Y)}
+       \le L R^2 \le L .
+\]
+If each signal has unit variance, each summand is the population $R^2$ from a regression on that signal and an intercept.
+
+\sub{Regression with an intercept}
+Lean represents a square-integrable random variable by its class in real $L^2$. We center the vector by subtracting its mean. The inner product of two such vectors is their covariance. The Gram matrix of the centered signals is therefore $\Psi$.
+
+We first project onto the span of the original signals and the constant one. The residual is orthogonal to one, so the fit has the same mean as $Y$. The centered fit is the projection of the centered target onto the span of the centered signals. Its squared norm is the numerator of $R^2$.
+
+\sub{Collinear signals}
+Put $c_i=\Cov(S_i,Y)$. The centered target and its fit have the same inner products with the centered signals. By Cauchy--Schwarz applied to the fit and the portfolio with weights $c$,
+\[
+ \|c\|^4 \le (c^\top\Psi c)\Var(\widehat Y)
+              \le L\|c\|^2\Var(\widehat Y).
+\]
+If $c=0$ the first bound is immediate. Otherwise cancel $\|c\|^2$. Orthogonal projection cannot increase the norm. These steps require no covariance inverse.
+
+\note{\textbf{Counting informative signals.} If $R^2>0$ and $\theta>0$, at most $L/\theta$ standardized signals can each explain a fraction $\theta$ or more of the joint explained variance. With zero joint fit a relative threshold has no content.}
+\route{Lean \quad / \quad Centered, Spectral}{\name{population_redundancy}, \name{standardized_share}, \name{signal_count} and \name{orthogonal_shares}. For orthonormal signals the individual coefficients of determination sum to the joint coefficient.}
+
+\folio{premia}{PROPOSITION 1 \quad / \quad V9 pp. 5--7, 21}{Risk premia and singular covariance}
+Let $\mu$ and $C$ be the mean vector and covariance matrix of excess returns. All real portfolio weights are available. A finite Sharpe cap $r\ge0$ is equivalent to
+\[
+     (w^\top\mu)^2\le r^2 w^\top Cw\qquad\text{for every }w.
+\]
+For positive variance, divide by the variance and consider both signs of the portfolio weights. At zero variance the condition requires a zero premium.
+
+\sub{Zero-variance portfolios}
+If $C=\operatorname{diag}(1,0)$ and $\mu=(1,0)^\top$, the greatest squared Sharpe ratio is one. With $\mu=(0,1)^\top$ the second asset earns a premium at zero variance. No finite cap exists. In particular, a zero covariance matrix with nonzero means belongs in the unbounded case. Multiplying zero by infinity would obscure this distinction.
+
+When every null portfolio has zero premium, Lean constructs a solution of $Ct=\mu$. The tangency argument identifies the squared supremum using that solution. Taking $w=\mu$ in the portfolio inequality, we obtain
+\[
+ \|\mu\|^2 \le \lambda_{\max}(C)r^2 .
+\]
+The proof treats $\mu=0$ separately.
+
+\sub{Uniform bounds across markets}
+Suppose each market contains the first $N$ means of a single sequence, with spectral cap $L$ and Sharpe cap $r$ uniform in $N$. Then
+\[
+ \sum_{i\ge1}\mu_i^2\le Lr^2,\qquad
+ \#\{i:|\mu_i|\ge\varepsilon\}\le Lr^2/\varepsilon^2
+ \quad(\varepsilon>0).
+\]
+If at least a fraction $\delta>0$ of the assets have absolute premia at least as large as the threshold, the Sharpe cap must be positive and the largest eigenvalue is at least $\delta\varepsilon^2 N/r^2$.
+
+\note{Without a uniform cap, portfolios can be scaled to make their means diverge and their variances tend to zero. This construction uses unrestricted scaling of excess returns.}
+\route{Lean \quad / \quad Returns, Centered, BoundaryChecks}{\name{ordinary_sharpe_iff}, \name{sharpe_cases}, \name{premium_bound_of_sup}, \name{infinite_premia}, \name{premium_spike} and \name{unbounded_sharpe_sequence}. A pricing-kernel implication uses a nonzero kernel mean.}
+
+\folio{best}{PROPOSITION 2 \quad / \quad V9 pp. 8--10, 21}{Optimal fixed predictors}
+A simple model uses $V^\top S$ for a fixed full-column-rank $P\times K$ matrix $V$, with $0\le K\le P$. Signals are centered. Evaluate every coefficient draw under the same signal law. We integrate under the product of the signal and coefficient laws. Write
+\[
+ \Psi=\E[SS^\top]>0,\quad B=\E[\beta\beta^\top],\quad
+ H=\Psi^{1/2},\quad \Omega=HBH^\top .
+\]
+Here $B$ includes any coefficient mean. Assume square-integrable coordinates and $\tr(B\Psi)>0$.
+
+\sub{Population least squares}
+For each coefficient draw, least squares projects $H\beta$ onto the range of $A=HV$. The least squares slope is $(A^\top A)^{-1}A^\top H\beta$. Lean proves the minimization and identifies the fitted variance. With $\Pi_A$ the orthogonal projection,
+\[
+ s(V)=\frac{\E_\beta\|\Pi_AH\beta\|^2}{\E_\beta\|H\beta\|^2}
+     =\frac{\tr(\Pi_A\Omega)}{\tr(\Omega)}.
+\]
+Both expectations precede division. With $\Psi=I$ and equal probabilities on $\beta=e_1$ and $2e_2$, the first direction explains $1/5$ of expected predictive variance. The average of the fractions explained for the individual draws is $1/2$.
+
+\sub{Attainment and ties}
+In an ordered eigenbasis of $\Omega$, the diagonal weights of the projector lie in $[0,1]$ and sum to $K$. The weighted sum is largest when the weights on the leading eigenvalues are one and all other weights are zero. Since $H$ is invertible, we can choose predictors that span the corresponding eigenspace after transformation. Hence
+\[
+ \max_V s(V)=\frac{\lambda_1(\Omega)+\cdots+\lambda_K(\Omega)}{\tr(\Omega)} .
+\]
+At a tie choose any compatible orthonormal eigenbasis. Along any admissible sequence, including $K=o(P)$, the optimal fraction of expected predictive variance tends to zero if and only if the leading eigenvalues account for a vanishing fraction of the trace.
+
+\note{An invertible change of signal coordinates accompanied by the inverse change of coefficients preserves the spectrum. A rule that selects $V$ after observing $\beta$ solves a different optimization problem.}
+\route{Lean \quad / \quad VarianceShare, ApproximationOLS, Approximation, Limits}{\name{varianceShare_maximum}, \name{ols_captured_variance}, \name{realize_predictor_space}, \name{predictive_spectrum_invariant} and \name{best_limit_iff}.}
+
+\folio{prior}{COROLLARY 1 AND REMARK IA.1 \quad / \quad V9 pp. 10--11, 21, 27--28}{Restrictions on small models}
+Suppose $B=(b_P/P)I$ with $b_P>0$. This is the second-moment restriction in equation (2). It suffices for the population result. The distribution of coefficients need not be Gaussian.
+
+\sub{Optimality of principal components}
+Now $\Omega=(b_P/P)\Psi$. The scale cancels. A positive symmetric square root multiplies a unit eigenvector of $\Psi$ by the square root of its eigenvalue. Each principal subspace is therefore preserved under the transformation $V\mapsto HV$. Lean proves attainment for directions spanning the original principal subspace.
+\[
+ 0\le \max_V s(V)
+   =\frac{\sum_{j=1}^K\lambda_j(\Psi)}{\tr(\Psi)}
+   \le\frac{K\lambda_1(\Psi)}{\tr(\Psi)} .
+\]
+When $\lambda_1(\Psi)\le L$ and $\tr(\Psi)/P\ge m>0$ eventually, the right side is at most $(K/P)L/m$. It tends to zero whenever $K/P\to0$.
+
+\note{\textbf{Average signal variance.} For a diagonal covariance matrix with first entry one and remaining entries $P^{-2}$, the spectrum is bounded, yet the first component explains a fraction of total variance tending to one. The average variance tends to zero.}
+
+\sub{Unequal prior variances}
+For any unit vector $w$, apply Rayleigh bounds to $H^\top w$ and then $w$. Then $\lambda_1(\Omega)\le\lambda_1(B)\lambda_1(\Psi)$. If $\lambda_1(B)\le d/P$ and $\lambda_1(\Psi)\le L$, then
+\[
+ \max_V s(V)\le \frac{K}{P}\frac{dL}{\tr(\Omega)} .
+\]
+If total predictability is bounded away from zero and rank is sublinear, the maximum fraction of expected predictive variance explained tends to zero. Conversely, under both caps, a fraction of at least $\epsilon>0$ requires $\tr(\Omega)\le (K/P)dL/\epsilon$. If the lower bound holds only along a subsequence, the restriction applies along that subsequence.
+
+\route{Lean \quad / \quad Corollary, Principal, Heterogeneous}{\name{isotropic_maximum}, \name{principal_attains}, \name{isotropic_limit}, \name{heterogeneous_bounds}, \name{heterogeneous_trace_rate} and \name{heterogeneous_limit}.}
+
+\folio{ridge}{PROPOSITION 3 \quad / \quad V9 pp. 13--14, 21}{Expected test returns and estimation}
+For a new observation write
+\[
+ R=m+f^\top\gamma+u^\top\beta+\varepsilon .
+\]
+The state vector $f$ has fixed dimension. Both $f$ and the residual predictors $u$ are centered. Write $F=\E[ff^\top]$ and $\Psi=\E[uu^\top]$.
+
+\sub{Conditioning on true and fitted coefficients}
+We evaluate the position on a fresh test observation, holding both the estimated and true coefficients fixed. With the stated test orthogonality, the scores are
+\begin{align*}
+ \E_{\rm test}[(\hat a+f^\top\hat\gamma)R]&=\hat a m+\hat\gamma^\top F\gamma,\\
+ \E_{\rm test}[(u^\top\hat\beta)R]&=\hat\beta^\top\Psi\beta .
+\end{align*}
+For the first score, include the premium in the response term outside $f^\top\gamma$. For the second, the premium drops out because $u$ is centered.
+
+\note{With random coefficients, conditioning only on the estimates can integrate over the true $\beta$ as well. In that experiment the second expression generally contains a conditional mean of $\beta$. Here we condition on the true coefficients as well.}
+
+\sub{The simple strategy}
+With consistent estimates, the expected test return converges to $m^2+\gamma^\top F\gamma$ in probability. The OLS proof uses convergence of the sample Gram matrix and the sample response moments to $G$ and $Gb$, with $G$ invertible. Here $b$ stacks the intercept and the factor slopes. Consistency follows from continuity of inversion at $G$. A penalty tending to zero may be included in the Gram matrix.
+
+The law of large numbers for those moments remains an input. For the usual derivation, a sufficient specification makes the entire factor process independent of the other primitives, takes centered independent residual rows and shocks, and uses ergodicity of the factors. Orthogonality at a single date suffices for the population equations.
+
+\route{Lean \quad / \quad Timing, Ridge}{\name{test_affine_score}, \name{ols_consistency} and \name{simple_score_limit}. The limit of the sum uses \name{hybrid_score_limit}.}
+
+\folio{limit}{PROPOSITION 3 \quad / \quad V9 pp. 14, 21}{Concentration and strict bounds}
+Write $X$ for the matrix of residual training signals and $\eta$ for the remaining response, including the intercept. Set $A=X^\top X/T$ and $D=(zI+A)^{-1}$ with fixed $z>0$. From the fitted ridge coefficients Lean derives
+\[
+ \hat\beta^\top\Psi\beta
+  =\beta^\top A D\Psi\beta+\beta^\top\Psi D X^\top\eta/T .
+\]
+Matrix order matters. No commutation of $A$ with $\Psi$ is assumed.
+
+\sub{Cross term and centered quadratic form}
+The coefficient draw is independent of the training primitives $(X,\eta)$. The response $X\beta+\eta$ itself contains $\beta$. Put $v=DX^\top\eta/T$. The normal equations and $\|2Xv-\eta\|^2\ge0$ imply
+\[
+ 4z\|v\|^2\le\|\eta\|^2/T,\qquad
+ \E[(\beta^\top\Psi v)^2]\le
+ \frac{b_P\|\Psi\|^2}{4zP}\,\E[\|\eta\|^2/T].
+\]
+If the prior scale, covariance norm and expected nuisance energy per observation are uniformly bounded, the cross term vanishes in probability. For the quadratic term the proof expands the centered coefficient products. It assumes their matched fourth moments are bounded at order $P^{-2}$ and unmatched terms vanish, with the required integrability. The ridge filter is a contraction. The squared Frobenius norm is at most a constant times $P$, so the centered term also vanishes in probability.
+
+\sub{Mixed trace assumption}
+Let $P,T\to\infty$ with $P/T\to c$, $b_P\to b_*>0$ and assume
+\[
+    P^{-1}\tr(A D\Psi)\ \xrightarrow{p}\ \nu .
+\]
+Then the residual score tends to $b_*\nu$. The expected return on the combined position tends to $m^2+\gamma^\top F\gamma+b_*\nu$. The limiting increase in expected return relative to the simple strategy is $b_*\nu$.
+
+\note{For strict bounds set $p=\tr(\Psi)/P\to\psi$, $x=\tr(A\Psi)/P$ and $y=\tr(A^2\Psi)/P$. If $p,x\ge a>0$ and $zx+y,zp+x\le k$ on events of probability uniformly bounded below, the score and the oracle shortfall have positive limits. This proves $0<b_*\nu<b_*\psi$ conditionally.}
+\route{Lean \quad / \quad Ridge, RidgeMoment, RidgeBounds}{\name{ridge_return_of_trace} and \name{ridge_trace_strict}. The mixed trace convergence and the event hypotheses must be established for the chosen training law.}
+
+\folio{block}{REMARK IA.2 \quad / \quad V9 pp. 28--29}{Observed and omitted signals}
+Partition the signal covariance into an observed block $A$, a cross block $B$ and an omitted block $C$. Under isotropy and with $A$ invertible, the population fraction of expected predictive variance explained is
+\[
+ s=\frac{\tr A+\tr(B^\top A^{-1}B)}{\tr\Psi}.
+\]
+The second term measures the predictable variation in omitted signals that the observed block captures. This is an unpenalized projection.
+
+\sub{A lower bound on observed eigenvalues}
+Suppose the observed fraction tends to $q$, $\tr A/P\to q\psi$ and $\tr\Psi/P\to\psi>0$. If $A\succeq mI$ uniformly for $m>0$, then
+\[
+ 0\le m\,\tr(B^\top A^{-1}B)\le\tr(B^\top B).
+\]
+Lean proves this inequality by summing the normal equations $AY=B$ column by column. If $\tr(B^\top B)=o(P)$ it follows that $s\to q$. A direct bound on the inverse-weighted trace also suffices.
+
+\sub{Observed eigenvalues near zero}
+For $P=4n$ take two equal halves. Alternate variances $t^2,1$ within each half. Pair each low-variance observed coordinate with one unit-variance omitted coordinate, with covariance $\rho t$. All other cross terms vanish. Take $0<\rho<1$ and $t\downarrow0$. The pair's quadratic form is
+\[
+ (t x+\rho y)^2+(1-\rho^2)y^2 .
+\]
+Every pair is positive definite. The sum of squared cross covariances per coordinate tends to zero, but the indirect contribution per pair is $(\rho t)^2/t^2=\rho^2$. Thus
+\[
+  s=\frac{1+t^2+\rho^2}{2(1+t^2)}\longrightarrow\frac{1+\rho^2}{2}.
+\]
+Each growing prefix has limiting spectral law with equal mass at zero and one. Indeed the off-diagonal perturbation has norm at most $\rho t$. This last spectral-law argument and the block substitution are analytical. Lean checks pair positivity and the scalar limits.
+
+\route{Lean \quad / \quad Extensions}{\name{inverse_weighted_trace}, \name{observed_block_limit}, \name{positive_pair} and \name{small_cross_large_projection}. The equal-loading example is treated separately in \name{common_factor_limit}.}
+
+\folio{bulk}{REMARK IA.3 AND TIMING EXAMPLES \quad / \quad V9 pp. 12, 29--32}{Spectral limits and optimal timing}
+Suppose the ordered covariance eigenvalues, divided by a common scale $c_P$, tend to $\kappa_j$ for each fixed $j$. Divide the trace by the same scale. If its limit $M$ is finite and strictly positive, then for each fixed rank $K$ the maximum fraction of expected predictive variance explained under isotropy satisfies
+\[
+  s_K\longrightarrow \frac{\sum_{j\le K}\kappa_j}{M}.
+\]
+When $M=\sum_{j\ge1}\kappa_j>0$, for every tolerance there is a \emph{fixed} rank for which the fraction explained is within that tolerance of one for all sufficiently large dimensions. If the scaled trace diverges, the fraction explained tends to zero at every fixed rank.
+
+\sub{Growing ranks}
+Convergence at each fixed index need not be uniform over a growing sum. For instance, let the first $\lfloor\sqrt P\rfloor$ eigenvalues equal $P^{3/4}$ and the rest one. At scale $P$, each fixed entry tends to zero and the scaled trace diverges. Yet the leading $\lfloor\sqrt P\rfloor$ directions account for a fraction of total variance tending to one. A diffuse remainder requires a bound on the variance explained by any $o(P)$ directions. This example is an analytical illustration.
+
+\sub{The timing opportunity set}
+Let $m(W)$ and $v(W)>0$ denote conditional mean and second moment of a factor payoff. Set $h=m/\sqrt v$. With exposure $x$ equal to the position times $\sqrt v$, expected payoff equals $\langle x,h\rangle$ and second moment equals $\|x\|^2$. Over all square-integrable exposures with positive payoff variance, if $0<\|h\|^2<1$, the largest squared Sharpe ratio is
+\[
+ \frac{\|h\|^2}{1-\|h\|^2}.
+\]
+Lean proves the variational result with equality at $x=h$. The optimal position is $m/v$. The denominator of the normalized conditional mean $h$ is the conditional root mean square payoff. The conditional Sharpe ratio using standard deviation is $h/\sqrt{1-h^2}$ when defined.
+
+\note{The proofs take the conditional moments and available exposures as given. They do not derive a kernel spectrum, a spanning result for a particular menu, or the numerical calibration of any example.}
+\route{Lean \quad / \quad Limits, Extensions, Timing}{\name{fixed_rank_limit}, \name{finite_rank_capture}, \name{infinite_bulk_limit}, \name{timing_optimum} and \name{normalized_to_sharpe}.}
+
+\folio{run}{REPRODUCIBILITY \quad / \quad LEAN 4.36.0}{Checking the proofs and reading the evidence}
+Open \name{START_HERE.html} in the extracted folder to search the statements and read the code offline. The module links open the source files. The HTML works offline even as a single file. For source locations see \name{THEOREMS.md} and \name{declarations.json}.
+
+\sub{Run a fresh check}
+Extract the whole ZIP into a short writable path or use a clean checkout. Install Git. On Windows use Git for Windows. The first run may download several gigabytes of public dependencies. Run one command at the repository root.
+
+\noindent\begin{tabular}{@{}ll@{}}
+Windows PowerShell & \verb|.\verify.cmd verify|\\
+macOS or Linux & \verb|bash verify.sh verify|
+\end{tabular}
+
+The launcher checks file hashes and can install Elan locally. The same Lean runner serves a terminal or a coding assistant. With Git, Lean and Lake already available, the direct command from the \name{lean} directory is \name{lean --run Recheck.lean}.
+
+\sub{What a successful run establishes}
+The runner builds the proof library, checks dependency revisions, imports the library in a separate file and compares the printed statements, expression hashes and transitive axiom sets with the supplied record. It then checks six importing files with worked applications and reductions. A rerun may reuse unchanged build products.
+
+The allowable axioms are \name{propext}, \name{Classical.choice} and \name{Quot.sound}. A declaration may use a subset, including none. The inventory distinguishes theorems from definitions and compiler-generated helpers. The number of declarations includes intermediate lemmas.
+
+\note{\textbf{Check the exit code.} A successful launcher run exits with zero and displays \name{VERIFIED} on the last line. A file match, a prerequisite check or a setup message supplies no fresh proof result. If a check fails, preserve the output and use the recovery steps in \name{ONBOARDING.md}.}
+
+\route{Interpreting a successful run}{Lean checks the formal statements against their hypotheses. Readers can assess the translation by comparing the formulas here with the source. The proofs do not establish the trace and sampling assumptions, empirical magnitudes or economic interpretation.}
+\end{document}

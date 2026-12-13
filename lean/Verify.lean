@@ -1,0 +1,374 @@
+import ResidualComplexity
+import Lean
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let mut rows := #[]
+  for (n, ci) in env.constants.toList do
+    if (`ResidualComplexity).isPrefixOf n && !n.isInternal then
+      let kind := if ci.isTheorem then "proof" else "data"
+      rows := rows.push s!"{n}|{kind}|{hash ci.type}"
+  for row in rows.qsort (· < ·) do
+    logInfo row
+
+#check ResidualComplexity.realize_predictor_space
+#print axioms ResidualComplexity.realize_predictor_space
+#check ResidualComplexity.transformed_directions_injective
+#print axioms ResidualComplexity.transformed_directions_injective
+#check ResidualComplexity.trace_eigenspace
+#print axioms ResidualComplexity.trace_eigenspace
+#check ResidualComplexity.simpleShare_maximum_of_trace
+#print axioms ResidualComplexity.simpleShare_maximum_of_trace
+#check ResidualComplexity.trace_euclidean
+#print axioms ResidualComplexity.trace_euclidean
+#check ResidualComplexity.expected_transformed_inner
+#print axioms ResidualComplexity.expected_transformed_inner
+#check ResidualComplexity.simpleShare
+#print axioms ResidualComplexity.simpleShare
+#check ResidualComplexity.simpleShare_eq_trace
+#print axioms ResidualComplexity.simpleShare_eq_trace
+#check ResidualComplexity.predictive_content_posSemidef
+#print axioms ResidualComplexity.predictive_content_posSemidef
+#check ResidualComplexity.simpleShare_maximum
+#print axioms ResidualComplexity.simpleShare_maximum
+#check ResidualComplexity.simpleShare_eigenspace
+#print axioms ResidualComplexity.simpleShare_eigenspace
+#check ResidualComplexity.predictor_gram_invertible
+#print axioms ResidualComplexity.predictor_gram_invertible
+#check ResidualComplexity.ols_projection
+#print axioms ResidualComplexity.ols_projection
+#check ResidualComplexity.ols_captured_variance
+#print axioms ResidualComplexity.ols_captured_variance
+#check ResidualComplexity.predictive_spectrum_invariant
+#print axioms ResidualComplexity.predictive_spectrum_invariant
+#check ResidualComplexity.signal_energy
+#print axioms ResidualComplexity.signal_energy
+#check ResidualComplexity.populationSlope
+#print axioms ResidualComplexity.populationSlope
+#check ResidualComplexity.populationSlope_minimizes
+#print axioms ResidualComplexity.populationSlope_minimizes
+#check ResidualComplexity.simpleShare_eq_population
+#print axioms ResidualComplexity.simpleShare_eq_population
+#check ResidualComplexity.covariance_factor_exists
+#print axioms ResidualComplexity.covariance_factor_exists
+#check ResidualComplexity.BoundaryChecks.singularCov
+#print axioms ResidualComplexity.BoundaryChecks.singularCov
+#check ResidualComplexity.BoundaryChecks.singularCov_psd
+#print axioms ResidualComplexity.BoundaryChecks.singularCov_psd
+#check ResidualComplexity.BoundaryChecks.singular_finite_sharpe
+#print axioms ResidualComplexity.BoundaryChecks.singular_finite_sharpe
+#check ResidualComplexity.BoundaryChecks.singular_premium_bound
+#print axioms ResidualComplexity.BoundaryChecks.singular_premium_bound
+#check ResidualComplexity.BoundaryChecks.null_direction_arbitrage
+#print axioms ResidualComplexity.BoundaryChecks.null_direction_arbitrage
+#check ResidualComplexity.intercept
+#print axioms ResidualComplexity.intercept
+#check ResidualComplexity.centeredL2
+#print axioms ResidualComplexity.centeredL2
+#check ResidualComplexity.centeredL2_ae
+#print axioms ResidualComplexity.centeredL2_ae
+#check ResidualComplexity.centered_inner
+#print axioms ResidualComplexity.centered_inner
+#check ResidualComplexity.centered_norm_sq
+#print axioms ResidualComplexity.centered_norm_sq
+#check ResidualComplexity.intercept_inner
+#print axioms ResidualComplexity.intercept_inner
+#check ResidualComplexity.regressionFit
+#print axioms ResidualComplexity.regressionFit
+#check ResidualComplexity.centered_gram
+#print axioms ResidualComplexity.centered_gram
+#check ResidualComplexity.centered_regression
+#print axioms ResidualComplexity.centered_regression
+#check ResidualComplexity.population_redundancy
+#print axioms ResidualComplexity.population_redundancy
+#check ResidualComplexity.standardized_share
+#print axioms ResidualComplexity.standardized_share
+#check ResidualComplexity.signal_count
+#print axioms ResidualComplexity.signal_count
+#check ResidualComplexity.pricing_kernel_bound
+#print axioms ResidualComplexity.pricing_kernel_bound
+#check ResidualComplexity.portfolio_moments
+#print axioms ResidualComplexity.portfolio_moments
+#check ResidualComplexity.centered_orthogonal_intercept
+#print axioms ResidualComplexity.centered_orthogonal_intercept
+#check ResidualComplexity.orthogonal_shares
+#print axioms ResidualComplexity.orthogonal_shares
+#check ResidualComplexity.modelShares
+#print axioms ResidualComplexity.modelShares
+#check ResidualComplexity.isotropic_maximum
+#print axioms ResidualComplexity.isotropic_maximum
+#check ResidualComplexity.isotropic_bounds
+#print axioms ResidualComplexity.isotropic_bounds
+#check ResidualComplexity.isotropic_limit
+#print axioms ResidualComplexity.isotropic_limit
+#check ResidualComplexity.inverse_weighted_trace
+#print axioms ResidualComplexity.inverse_weighted_trace
+#check ResidualComplexity.observed_block_limit
+#print axioms ResidualComplexity.observed_block_limit
+#check ResidualComplexity.positive_pair
+#print axioms ResidualComplexity.positive_pair
+#check ResidualComplexity.small_cross_large_projection
+#print axioms ResidualComplexity.small_cross_large_projection
+#check ResidualComplexity.common_factor_limit
+#print axioms ResidualComplexity.common_factor_limit
+#check ResidualComplexity.normalized_to_sharpe
+#print axioms ResidualComplexity.normalized_to_sharpe
+#check ResidualComplexity.slope_loss_difference
+#print axioms ResidualComplexity.slope_loss_difference
+#check ResidualComplexity.inner_sq_le
+#print axioms ResidualComplexity.inner_sq_le
+#check ResidualComplexity.covariance_redundancy
+#print axioms ResidualComplexity.covariance_redundancy
+#check ResidualComplexity.heterogeneous_bounds
+#print axioms ResidualComplexity.heterogeneous_bounds
+#check ResidualComplexity.heterogeneous_necessary
+#print axioms ResidualComplexity.heterogeneous_necessary
+#check ResidualComplexity.heterogeneous_caps
+#print axioms ResidualComplexity.heterogeneous_caps
+#check ResidualComplexity.heterogeneous_trace_rate
+#print axioms ResidualComplexity.heterogeneous_trace_rate
+#check ResidualComplexity.heterogeneous_limit
+#print axioms ResidualComplexity.heterogeneous_limit
+#check ResidualComplexity.coefficient_cap_of_shape
+#print axioms ResidualComplexity.coefficient_cap_of_shape
+#check ResidualComplexity.heterogeneous_model_bound
+#print axioms ResidualComplexity.heterogeneous_model_bound
+#check ResidualComplexity.heterogeneous_eigenvalue
+#print axioms ResidualComplexity.heterogeneous_eigenvalue
+#check ResidualComplexity.heterogeneous_content_bound
+#print axioms ResidualComplexity.heterogeneous_content_bound
+#check ResidualComplexity.best_limit_iff
+#print axioms ResidualComplexity.best_limit_iff
+#check ResidualComplexity.vanishing_share
+#print axioms ResidualComplexity.vanishing_share
+#check ResidualComplexity.predictive_rayleigh
+#print axioms ResidualComplexity.predictive_rayleigh
+#check ResidualComplexity.isotropic_transport
+#print axioms ResidualComplexity.isotropic_transport
+#check ResidualComplexity.fixed_rank_limit
+#print axioms ResidualComplexity.fixed_rank_limit
+#check ResidualComplexity.infinite_bulk_limit
+#print axioms ResidualComplexity.infinite_bulk_limit
+#check ResidualComplexity.finite_rank_capture
+#print axioms ResidualComplexity.finite_rank_capture
+#check ResidualComplexity.secondMoment
+#print axioms ResidualComplexity.secondMoment
+#check ResidualComplexity.expected_quadratic_form
+#print axioms ResidualComplexity.expected_quadratic_form
+#check ResidualComplexity.expected_total_energy
+#print axioms ResidualComplexity.expected_total_energy
+#check ResidualComplexity.projection_energy_identity
+#print axioms ResidualComplexity.projection_energy_identity
+#check ResidualComplexity.expected_projected_energy
+#print axioms ResidualComplexity.expected_projected_energy
+#check ResidualComplexity.secondMoment_linear_image
+#print axioms ResidualComplexity.secondMoment_linear_image
+#check ResidualComplexity.AllPortfolioSharpeBound
+#print axioms ResidualComplexity.AllPortfolioSharpeBound
+#check ResidualComplexity.premium_norm_bound
+#print axioms ResidualComplexity.premium_norm_bound
+#check ResidualComplexity.zero_variance_zero_mean
+#print axioms ResidualComplexity.zero_variance_zero_mean
+#check ResidualComplexity.premium_count_bound
+#print axioms ResidualComplexity.premium_count_bound
+#check ResidualComplexity.square_summable_of_uniform_bound
+#print axioms ResidualComplexity.square_summable_of_uniform_bound
+#check ResidualComplexity.covariance_factor_on_eigenvector
+#print axioms ResidualComplexity.covariance_factor_on_eigenvector
+#check ResidualComplexity.principal_space_preserved
+#print axioms ResidualComplexity.principal_space_preserved
+#check ResidualComplexity.principal_attains
+#print axioms ResidualComplexity.principal_attains
+#check ResidualComplexity.frameProjection
+#print axioms ResidualComplexity.frameProjection
+#check ResidualComplexity.frameProjection_apply
+#print axioms ResidualComplexity.frameProjection_apply
+#check ResidualComplexity.trace_frameProjection
+#print axioms ResidualComplexity.trace_frameProjection
+#check ResidualComplexity.frameProjection_eq_starProjection
+#print axioms ResidualComplexity.frameProjection_eq_starProjection
+#check ResidualComplexity.ky_fan_projection
+#print axioms ResidualComplexity.ky_fan_projection
+#check ResidualComplexity.projection_share_bound
+#print axioms ResidualComplexity.projection_share_bound
+#check ResidualComplexity.eigenframe_attains
+#print axioms ResidualComplexity.eigenframe_attains
+#check ResidualComplexity.projection_dimension_bound
+#print axioms ResidualComplexity.projection_dimension_bound
+#check ResidualComplexity.share_scale_invariant
+#print axioms ResidualComplexity.share_scale_invariant
+#check ResidualComplexity.ky_fan_symmetric_operator
+#print axioms ResidualComplexity.ky_fan_symmetric_operator
+#check ResidualComplexity.ky_fan_top_k
+#print axioms ResidualComplexity.ky_fan_top_k
+#check ResidualComplexity.ridge_signal_noise_decomposition
+#print axioms ResidualComplexity.ridge_signal_noise_decomposition
+#check ResidualComplexity.hybrid_payoff_linearity
+#print axioms ResidualComplexity.hybrid_payoff_linearity
+#check ResidualComplexity.squaredSharpeSet
+#print axioms ResidualComplexity.squaredSharpeSet
+#check ResidualComplexity.squaredSharpeSup
+#print axioms ResidualComplexity.squaredSharpeSup
+#check ResidualComplexity.sharpe_bound_iff
+#print axioms ResidualComplexity.sharpe_bound_iff
+#check ResidualComplexity.tangency_attains
+#print axioms ResidualComplexity.tangency_attains
+#check ResidualComplexity.tangency_of_no_null_premium
+#print axioms ResidualComplexity.tangency_of_no_null_premium
+#check ResidualComplexity.premium_bound_of_sup
+#print axioms ResidualComplexity.premium_bound_of_sup
+#check ResidualComplexity.sharpe_cases
+#print axioms ResidualComplexity.sharpe_cases
+#check ResidualComplexity.infinite_premia
+#print axioms ResidualComplexity.infinite_premia
+#check ResidualComplexity.premium_spike
+#print axioms ResidualComplexity.premium_spike
+#check ResidualComplexity.unbounded_sharpe_sequence
+#print axioms ResidualComplexity.unbounded_sharpe_sequence
+#check ResidualComplexity.ordinary_sharpe_iff
+#print axioms ResidualComplexity.ordinary_sharpe_iff
+#check ResidualComplexity.scaled_sharpe_iff
+#print axioms ResidualComplexity.scaled_sharpe_iff
+#check ResidualComplexity.rayleigh_attained
+#print axioms ResidualComplexity.rayleigh_attained
+#check ResidualComplexity.ridgeGram
+#print axioms ResidualComplexity.ridgeGram
+#check ResidualComplexity.ridgeFit
+#print axioms ResidualComplexity.ridgeFit
+#check ResidualComplexity.ridgeSignal
+#print axioms ResidualComplexity.ridgeSignal
+#check ResidualComplexity.ridgeCross
+#print axioms ResidualComplexity.ridgeCross
+#check ResidualComplexity.ridge_posDef
+#print axioms ResidualComplexity.ridge_posDef
+#check ResidualComplexity.ridge_score_split
+#print axioms ResidualComplexity.ridge_score_split
+#check ResidualComplexity.ridge_energy_bound
+#print axioms ResidualComplexity.ridge_energy_bound
+#check ResidualComplexity.mixed_linear_moment
+#print axioms ResidualComplexity.mixed_linear_moment
+#check ResidualComplexity.ridge_cross_second_moment
+#print axioms ResidualComplexity.ridge_cross_second_moment
+#check ResidualComplexity.score_tendsto_zero
+#print axioms ResidualComplexity.score_tendsto_zero
+#check ResidualComplexity.score_add_limit
+#print axioms ResidualComplexity.score_add_limit
+#check ResidualComplexity.ridge_cross_vanishes
+#print axioms ResidualComplexity.ridge_cross_vanishes
+#check ResidualComplexity.ridgeTrace
+#print axioms ResidualComplexity.ridgeTrace
+#check ResidualComplexity.score_scale_limit
+#print axioms ResidualComplexity.score_scale_limit
+#check ResidualComplexity.ridge_score_limit
+#print axioms ResidualComplexity.ridge_score_limit
+#check ResidualComplexity.test_affine_score
+#print axioms ResidualComplexity.test_affine_score
+#check ResidualComplexity.hybrid_score_limit
+#print axioms ResidualComplexity.hybrid_score_limit
+#check ResidualComplexity.simple_score_limit
+#print axioms ResidualComplexity.simple_score_limit
+#check ResidualComplexity.ridge_direction_bounds
+#print axioms ResidualComplexity.ridge_direction_bounds
+#check ResidualComplexity.ridge_trace_bounds
+#print axioms ResidualComplexity.ridge_trace_bounds
+#check ResidualComplexity.score_floor_of_events
+#print axioms ResidualComplexity.score_floor_of_events
+#check ResidualComplexity.ridge_trace_strict
+#print axioms ResidualComplexity.ridge_trace_strict
+#check ResidualComplexity.centeredProduct
+#print axioms ResidualComplexity.centeredProduct
+#check ResidualComplexity.pairedMoments
+#print axioms ResidualComplexity.pairedMoments
+#check ResidualComplexity.centered_quadratic_form
+#print axioms ResidualComplexity.centered_quadratic_form
+#check ResidualComplexity.paired_variance_bound
+#print axioms ResidualComplexity.paired_variance_bound
+#check ResidualComplexity.ridge_filter_contraction
+#print axioms ResidualComplexity.ridge_filter_contraction
+#check ResidualComplexity.ridge_matrix_energy
+#print axioms ResidualComplexity.ridge_matrix_energy
+#check ResidualComplexity.ridge_signal_variance
+#print axioms ResidualComplexity.ridge_signal_variance
+#check ResidualComplexity.score_rescale_limit
+#print axioms ResidualComplexity.score_rescale_limit
+#check ResidualComplexity.ridge_quadratic_concentration
+#print axioms ResidualComplexity.ridge_quadratic_concentration
+#check ResidualComplexity.ridge_return_of_trace
+#print axioms ResidualComplexity.ridge_return_of_trace
+#check ResidualComplexity.weighted_selection_bound
+#print axioms ResidualComplexity.weighted_selection_bound
+#check ResidualComplexity.quadratic_form_eigenbasis
+#print axioms ResidualComplexity.quadratic_form_eigenbasis
+#check ResidualComplexity.quadratic_form_le_eigen_cap
+#print axioms ResidualComplexity.quadratic_form_le_eigen_cap
+#check ResidualComplexity.frame_overlap_properties
+#print axioms ResidualComplexity.frame_overlap_properties
+#check ResidualComplexity.ky_fan_frame
+#print axioms ResidualComplexity.ky_fan_frame
+#check ResidualComplexity.matrix_rayleigh_bound
+#print axioms ResidualComplexity.matrix_rayleigh_bound
+#check ResidualComplexity.largestEigenvalue
+#print axioms ResidualComplexity.largestEigenvalue
+#check ResidualComplexity.eigenvalue_le_largest
+#print axioms ResidualComplexity.eigenvalue_le_largest
+#check ResidualComplexity.largestEigenvalue_nonneg
+#print axioms ResidualComplexity.largestEigenvalue_nonneg
+#check ResidualComplexity.covariance_redundancy_eigenvalue
+#print axioms ResidualComplexity.covariance_redundancy_eigenvalue
+#check ResidualComplexity.redundancy_projection_ratio
+#print axioms ResidualComplexity.redundancy_projection_ratio
+#check ResidualComplexity.score_mapping
+#print axioms ResidualComplexity.score_mapping
+#check ResidualComplexity.ols_consistency
+#print axioms ResidualComplexity.ols_consistency
+#check ResidualComplexity.timing_optimum
+#print axioms ResidualComplexity.timing_optimum
+#check ResidualComplexity.lag_payoff
+#print axioms ResidualComplexity.lag_payoff
+#check ResidualComplexity.integrable_second_products
+#print axioms ResidualComplexity.integrable_second_products
+#check ResidualComplexity.centered_signal_variance
+#print axioms ResidualComplexity.centered_signal_variance
+#check ResidualComplexity.varianceShare
+#print axioms ResidualComplexity.varianceShare
+#check ResidualComplexity.varianceShare_eq_simpleShare
+#print axioms ResidualComplexity.varianceShare_eq_simpleShare
+#check ResidualComplexity.varianceShare_maximum
+#print axioms ResidualComplexity.varianceShare_maximum
+#check ResidualComplexity.approximationContinuousENorm
+#print axioms ResidualComplexity.approximationContinuousENorm
+#check ResidualComplexity.centeredL2.congr_simp
+#print axioms ResidualComplexity.centeredL2.congr_simp
+#check ResidualComplexity.centeredProduct.eq_1
+#print axioms ResidualComplexity.centeredProduct.eq_1
+#check ResidualComplexity.frameProjection.eq_1
+#print axioms ResidualComplexity.frameProjection.eq_1
+#check ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1
+#print axioms ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity_1
+#check ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity
+#print axioms ResidualComplexity.instContinuousENormMatrixRealOfFintype_residualComplexity
+#check ResidualComplexity.instContinuousENormMatrixReal_residualComplexity
+#print axioms ResidualComplexity.instContinuousENormMatrixReal_residualComplexity
+#check ResidualComplexity.intercept.congr_simp
+#print axioms ResidualComplexity.intercept.congr_simp
+#check ResidualComplexity.intercept.eq_1
+#print axioms ResidualComplexity.intercept.eq_1
+#check ResidualComplexity.largestEigenvalue.congr_simp
+#print axioms ResidualComplexity.largestEigenvalue.congr_simp
+#check ResidualComplexity.pairedMoments.eq_1
+#print axioms ResidualComplexity.pairedMoments.eq_1
+#check ResidualComplexity.principalContinuousENorm
+#print axioms ResidualComplexity.principalContinuousENorm
+#check ResidualComplexity.regressionFit.congr_simp
+#print axioms ResidualComplexity.regressionFit.congr_simp
+#check ResidualComplexity.ridgeFit.eq_1
+#print axioms ResidualComplexity.ridgeFit.eq_1
+#check ResidualComplexity.ridgeGram.eq_1
+#print axioms ResidualComplexity.ridgeGram.eq_1
+#check ResidualComplexity.secondMoment.eq_1
+#print axioms ResidualComplexity.secondMoment.eq_1
+#check ResidualComplexity.signalContinuousENorm
+#print axioms ResidualComplexity.signalContinuousENorm
+#check ResidualComplexity.varianceContinuousENorm
+#print axioms ResidualComplexity.varianceContinuousENorm

@@ -17,14 +17,14 @@ def render():
  rows=json.loads(load('declarations.json'))
  if len(rows)!=len({r['name'] for r in rows}):raise ValueError('Duplicate declaration')
  html=load('reader.template.html')
- nav=[];cards=[];md=['# Theorem map\n','Residual Complexity · V9 · 30 November 2026\n','Each heading links to the offline reader. Download the [PDF](report/verification.pdf) and [HTML](START_HERE.html) to use their internal links. Source line numbers below refer to the Lean modules. The [index](declarations.json) includes the printed types. Names below omit the common namespace '+chr(96)+'ResidualComplexity'+chr(96)+'.\n']
+ nav=[];cards=[];md=['# Theorem map\n','[Residual Complexity](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771622) · Public version on SSRN · 30 November 2026\n','Each heading links to the offline reader. Download the [PDF](report/verification.pdf) and [HTML](START_HERE.html) to use their internal links. Source line numbers below refer to the Lean modules. The [index](declarations.json) includes the printed types. Names below omit the common namespace '+chr(96)+'ResidualComplexity'+chr(96)+'.\n']
  for page,title,short,loc,main,desc in topics:
   group=[x for x in rows if x['page']==page]
   group.sort(key=lambda x:(not x['name'].endswith('.'+main),x['module'],x['line']))
   assert group[0]['name'].endswith('.'+main)
   nav.append(f'<a href="#s{page}"><small>{title}</small>{short}</a>')
-  cards.append(f'<section id="s{page}"><header><div class="eyebrow">{title} &nbsp; / &nbsp; V9 pp. {loc}</div><h2>{short}</h2><p>{desc}</p><a class="pdf" href="report/verification.pdf#page={page}">Supplement p. {page} ↗</a></header>')
-  md+=['## ['+title+' · '+short+'](START_HERE.html#s'+str(page)+')\n',desc+'\n',f'V9 PDF pp. {loc}. Supplement p. {page}.\n','| Name | Kind | Source |','|---|---|---|']
+  cards.append(f'<section id="s{page}"><header><div class="eyebrow">{title} &nbsp; / &nbsp; Paper pp. {loc}</div><h2>{short}</h2><p>{desc}</p><a class="pdf" href="report/verification.pdf#page={page}">Supplement p. {page} ↗</a></header>')
+  md+=['## ['+title+' · '+short+'](START_HERE.html#s'+str(page)+')\n',desc+'\n',f'Paper PDF pp. {loc}. Supplement p. {page}.\n','| Name | Kind | Source |','|---|---|---|']
   for x in group:
    n=x['name'].split('.',1)[1];m=x['module'];p='lean/'+x['file'];l=x['line'];end=x['last']
    code='\n'.join(load(p).splitlines()[l-1:end])

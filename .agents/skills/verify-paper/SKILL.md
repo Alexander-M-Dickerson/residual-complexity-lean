@@ -1,6 +1,6 @@
 ---
 name: verify-paper
-description: Verify the mathematics and Lean proofs in Residual Complexity V9, prepare dependencies and explain the scope of a theorem or the printed result.
+description: Verify the mathematics and Lean proofs in the public SSRN version of Residual Complexity and its Internet Appendix, prepare dependencies and explain the scope of a theorem or the printed result.
 ---
 
 Locate the root with README.md and verify.sh. Follow ONBOARDING.md. Start with `.\verify.cmd doctor` in Windows PowerShell or `bash verify.sh doctor` on macOS or Linux. A request for a prerequisite check ends there. Explain missing tools and use only authorized installation routes. Preserve sources and evidence intact.

@@ -1,4 +1,4 @@
-name: Check V9 proofs
+name: Verify Residual Complexity proofs
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read

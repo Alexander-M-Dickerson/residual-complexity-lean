@@ -23,15 +23,15 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
 @media(max-width:800px){.grid{display:block}.inner,.grid{padding-left:18px;padding-right:18px}aside{position:static;max-height:none;margin-bottom:18px}nav{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}summary{padding:11px}.inside{padding:10px}pre{font-size:13px;padding:12px}}
 @media print{.banner,pre.proof{color:black;background:white}.banner p,.banner .eyebrow{color:black}aside,.tools{display:none}.grid{display:block}}
 </style></head>
-<body id="top"><div class="banner"><div class="inner"><div class="eyebrow">Mathematical supplement &nbsp; / &nbsp; V9 &nbsp; · &nbsp; 30 November 2026</div>
+<body id="top"><div class="banner"><div class="inner"><div class="eyebrow">Mathematical supplement &nbsp; / &nbsp; Public version &nbsp; · &nbsp; 30 November 2026</div>
 <h1>Residual Complexity</h1><p>Select a result to read its Lean statement and proof offline. Extract the full folder to open the PDF and the source files.</p>
-<a href="report/verification.pdf">Verification PDF ↗</a><a href="ONBOARDING.md">Run Lean ↗</a><a href="declarations.csv">CSV index ↗</a></div></div>
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771622" rel="noreferrer">Paper on SSRN ↗</a><a href="report/verification.pdf">Verification PDF ↗</a><a href="ONBOARDING.md">Run Lean ↗</a><a href="declarations.csv">CSV index ↗</a></div></div>
 <div class="grid"><aside><nav aria-label="Proof topics"><a href="#s2"><small>Lemma 1</small>Signal overlap</a><a href="#s3"><small>Proposition 1</small>Risk premia</a><a href="#s4"><small>Proposition 2</small>Optimal fixed predictors</a><a href="#s5"><small>Corollary 1 · IA.1</small>Principal components</a><a href="#s6"><small>Proposition 3</small>The simple strategy</a><a href="#s7"><small>Proposition 3</small>Residual ridge</a><a href="#s8"><small>Remark IA.2</small>Omitted signals</a><a href="#s9"><small>Remark IA.3 · Examples</small>Spectral limits and optimal timing</a></nav><a href="#top">Back to search ↑</a></aside>
 <main><div class="scope"><b>Formal scope</b><br>141 theorems and 21 definitions. The residual ridge return result assumes a mixed trace limit and moment conditions. Read the hypotheses before applying a result.</div>
 <div class="tools" hidden><input type="search" id="q" placeholder="Search names, formulas or proof text" aria-label="Search proofs">
 <select id="kind" aria-label="Declaration kind"><option value="">All declarations</option><option value="theorem">Theorems</option><option value="definition">Definitions</option></select>
 <button id="clear">Reset</button><output id="count" aria-live="polite"></output></div>
-<section id="s2"><header><div class="eyebrow">Lemma 1 &nbsp; / &nbsp; V9 pp. 5, 20–21</div><h2>Signal overlap</h2><p>For standardized signals, the sum of the individual R² values is at most the largest signal covariance eigenvalue times the joint R². The proof includes the intercept and allows collinear signals.</p><a class="pdf" href="report/verification.pdf#page=2">Supplement p. 2 ↗</a></header>
+<section id="s2"><header><div class="eyebrow">Lemma 1 &nbsp; / &nbsp; Paper pp. 5, 20–21</div><h2>Signal overlap</h2><p>For standardized signals, the sum of the individual R² values is at most the largest signal covariance eigenvalue times the joint R². The proof includes the intercept and allows collinear signals.</p><a class="pdf" href="report/verification.pdf#page=2">Supplement p. 2 ↗</a></header>
 <details class="result" id="population_redundancy" data-kind="theorem"><summary><span><small>theorem · Centered</small><b>population_redundancy</b></span></summary>
 <div class="inside"><a href="#population_redundancy">Permalink</a> · <a href="lean/ResidualComplexity/Centered.lean">Centered.lean · lines 91–113</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.population_redundancy.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω]
@@ -437,7 +437,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
       ((div_le_one hy2).2 hp)</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s3"><header><div class="eyebrow">Proposition 1 &nbsp; / &nbsp; V9 pp. 5–7, 21</div><h2>Risk premia</h2><p>A finite Sharpe cap controls all portfolios, including those with zero variance. Uniform caps control one infinite sequence of premia. A separate theorem constructs portfolios when no cap exists.</p><a class="pdf" href="report/verification.pdf#page=3">Supplement p. 3 ↗</a></header>
+<section id="s3"><header><div class="eyebrow">Proposition 1 &nbsp; / &nbsp; Paper pp. 5–7, 21</div><h2>Risk premia</h2><p>A finite Sharpe cap controls all portfolios, including those with zero variance. Uniform caps control one infinite sequence of premia. A separate theorem constructs portfolios when no cap exists.</p><a class="pdf" href="report/verification.pdf#page=3">Supplement p. 3 ↗</a></header>
 <details class="result" id="infinite_premia" data-kind="theorem"><summary><span><small>theorem · Returns</small><b>infinite_premia</b></span></summary>
 <div class="inside"><a href="#infinite_premia">Permalink</a> · <a href="lean/ResidualComplexity/Returns.lean">Returns.lean · lines 106–142</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.infinite_premia (μ : ℕ → ℝ) (C : (n : ℕ) → Matrix (Fin (n + 1)) (Fin (n + 1)) ℝ)
@@ -913,7 +913,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   exact hi.symm</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s4"><header><div class="eyebrow">Proposition 2 &nbsp; / &nbsp; V9 pp. 8–10, 21</div><h2>Optimal fixed predictors</h2><p>Choose the predictors before drawing the coefficients. The maximum fraction of expected predictive variance explained equals the sum of the leading eigenvalues divided by the trace. We average the variances before dividing.</p><a class="pdf" href="report/verification.pdf#page=4">Supplement p. 4 ↗</a></header>
+<section id="s4"><header><div class="eyebrow">Proposition 2 &nbsp; / &nbsp; Paper pp. 8–10, 21</div><h2>Optimal fixed predictors</h2><p>Choose the predictors before drawing the coefficients. The maximum fraction of expected predictive variance explained equals the sum of the leading eigenvalues divided by the trace. We average the variances before dividing.</p><a class="pdf" href="report/verification.pdf#page=4">Supplement p. 4 ↗</a></header>
 <details class="result" id="varianceShare_maximum" data-kind="theorem"><summary><span><small>theorem · VarianceShare</small><b>varianceShare_maximum</b></span></summary>
 <div class="inside"><a href="#varianceShare_maximum">Permalink</a> · <a href="lean/ResidualComplexity/VarianceShare.lean">VarianceShare.lean · lines 65–99</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.varianceShare_maximum.{u_1, u_2, u_3} {ι : Type u_1} {X : Type u_2} {Y : Type u_3} [Fintype ι]
@@ -1890,7 +1890,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   exact (simpleShare_eq_population ν S (integrable_second_products ν S hS) H hΨ hH V hV μ β).symm</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s5"><header><div class="eyebrow">Corollary 1 · IA.1 &nbsp; / &nbsp; V9 pp. 10–11, 27–28</div><h2>Principal components</h2><p>With positive isotropic scale, principal components attain the maximum. If average signal variance is bounded away from zero and the largest eigenvalue is bounded, predictors of sublinear rank explain a vanishing fraction of expected predictive variance. The result for unequal prior variances uses a bound on total predictability.</p><a class="pdf" href="report/verification.pdf#page=5">Supplement p. 5 ↗</a></header>
+<section id="s5"><header><div class="eyebrow">Corollary 1 · IA.1 &nbsp; / &nbsp; Paper pp. 10–11, 27–28</div><h2>Principal components</h2><p>With positive isotropic scale, principal components attain the maximum. If average signal variance is bounded away from zero and the largest eigenvalue is bounded, predictors of sublinear rank explain a vanishing fraction of expected predictive variance. The result for unequal prior variances uses a bound on total predictability.</p><a class="pdf" href="report/verification.pdf#page=5">Supplement p. 5 ↗</a></header>
 <details class="result" id="isotropic_limit" data-kind="theorem"><summary><span><small>theorem · Corollary</small><b>isotropic_limit</b></span></summary>
 <div class="inside"><a href="#isotropic_limit">Permalink</a> · <a href="lean/ResidualComplexity/Corollary.lean">Corollary.lean · lines 91–106</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.isotropic_limit.{u_2} {X : Type u_2} [MeasurableSpace X] (P K : ℕ → ℕ)
@@ -2457,7 +2457,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   exact congrArg (fun r : ℝ =&gt; r / Ψ.trace) (trace_eigenspace _ b _ heig J _ hr)</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s6"><header><div class="eyebrow">Proposition 3 &nbsp; / &nbsp; V9 pp. 13–14, 21</div><h2>The simple strategy</h2><p>The test expectation holds the true and fitted coefficients fixed. Consistency of OLS uses a joint limit for the sample Gram matrix and response moments. That law of large numbers is an input.</p><a class="pdf" href="report/verification.pdf#page=6">Supplement p. 6 ↗</a></header>
+<section id="s6"><header><div class="eyebrow">Proposition 3 &nbsp; / &nbsp; Paper pp. 13–14, 21</div><h2>The simple strategy</h2><p>The test expectation holds the true and fitted coefficients fixed. Consistency of OLS uses a joint limit for the sample Gram matrix and response moments. That law of large numbers is an input.</p><a class="pdf" href="report/verification.pdf#page=6">Supplement p. 6 ↗</a></header>
 <details class="result" id="test_affine_score" data-kind="theorem"><summary><span><small>theorem · Ridge</small><b>test_affine_score</b></span></summary>
 <div class="inside"><a href="#test_affine_score">Permalink</a> · <a href="lean/ResidualComplexity/Ridge.lean">Ridge.lean · lines 270–295</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.test_affine_score.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
@@ -2615,7 +2615,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   exact res</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s7"><header><div class="eyebrow">Proposition 3 &nbsp; / &nbsp; V9 pp. 14, 21</div><h2>Residual ridge</h2><p>The ridge cross term and centered quadratic term vanish in probability under the stated moments. The normalized mixed trace limit is assumed. Strict inequalities use additional nondegeneracy.</p><a class="pdf" href="report/verification.pdf#page=7">Supplement p. 7 ↗</a></header>
+<section id="s7"><header><div class="eyebrow">Proposition 3 &nbsp; / &nbsp; Paper pp. 14, 21</div><h2>Residual ridge</h2><p>The ridge cross term and centered quadratic term vanish in probability under the stated moments. The normalized mixed trace limit is assumed. Strict inequalities use additional nondegeneracy.</p><a class="pdf" href="report/verification.pdf#page=7">Supplement p. 7 ↗</a></header>
 <details class="result" id="ridge_return_of_trace" data-kind="theorem"><summary><span><small>theorem · RidgeMoment</small><b>ridge_return_of_trace</b></span></summary>
 <div class="inside"><a href="#ridge_return_of_trace">Permalink</a> · <a href="lean/ResidualComplexity/RidgeMoment.lean">RidgeMoment.lean · lines 197–237</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.ridge_return_of_trace.{u_1, u_2} {Ω : Type u_1} {Θ : Type u_2} [MeasurableSpace Ω]
@@ -3512,7 +3512,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   · exact ((tendsto_natCast_atTop_atTop (R := ℝ)).comp hp).const_div_atTop _</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s8"><header><div class="eyebrow">Remark IA.2 &nbsp; / &nbsp; V9 pp. 28–29</div><h2>Omitted signals</h2><p>A uniform positive lower bound on the observed eigenvalues suffices to control the inverse-weighted trace. In the paired example, small cross covariances still account for a positive fraction of expected predictive variance.</p><a class="pdf" href="report/verification.pdf#page=8">Supplement p. 8 ↗</a></header>
+<section id="s8"><header><div class="eyebrow">Remark IA.2 &nbsp; / &nbsp; Paper pp. 28–29</div><h2>Omitted signals</h2><p>A uniform positive lower bound on the observed eigenvalues suffices to control the inverse-weighted trace. In the paired example, small cross covariances still account for a positive fraction of expected predictive variance.</p><a class="pdf" href="report/verification.pdf#page=8">Supplement p. 8 ↗</a></header>
 <details class="result" id="inverse_weighted_trace" data-kind="theorem"><summary><span><small>theorem · Extensions</small><b>inverse_weighted_trace</b></span></summary>
 <div class="inside"><a href="#inverse_weighted_trace">Permalink</a> · <a href="lean/ResidualComplexity/Extensions.lean">Extensions.lean · lines 12–35</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.inverse_weighted_trace.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ]
@@ -3618,7 +3618,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   exact hq.add (((hq.const_sub 1).mul ht).div tendsto_const_nhds hp)</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<section id="s9"><header><div class="eyebrow">Remark IA.3 · Examples &nbsp; / &nbsp; V9 pp. 12, 29–32</div><h2>Spectral limits and optimal timing</h2><p>The spectral limits hold at each fixed rank. Growing ranks require separate bounds. Optimal timing is a separate calculation over square-integrable exposures. The kernel limit, market spanning and numerical calibrations remain outside Lean.</p><a class="pdf" href="report/verification.pdf#page=9">Supplement p. 9 ↗</a></header>
+<section id="s9"><header><div class="eyebrow">Remark IA.3 · Examples &nbsp; / &nbsp; Paper pp. 12, 29–32</div><h2>Spectral limits and optimal timing</h2><p>The spectral limits hold at each fixed rank. Growing ranks require separate bounds. Optimal timing is a separate calculation over square-integrable exposures. The kernel limit, market spanning and numerical calibrations remain outside Lean.</p><a class="pdf" href="report/verification.pdf#page=9">Supplement p. 9 ↗</a></header>
 <details class="result" id="finite_rank_capture" data-kind="theorem"><summary><span><small>theorem · Limits</small><b>finite_rank_capture</b></span></summary>
 <div class="inside"><a href="#finite_rank_capture">Permalink</a> · <a href="lean/ResidualComplexity/Limits.lean">Limits.lean · lines 79–87</a>
 <h3>Printed statement</h3><pre class="statement" tabindex="0">ResidualComplexity.finite_rank_capture (a : ℕ → ℕ → ℝ) (κ trace : ℕ → ℝ)
@@ -3728,7 +3728,7 @@ footer{font-size:.9rem;margin:36px 0;padding:24px 0;border-top:1px solid var(--r
   ring</pre>
 <p class="meta">Transitive axioms &nbsp; Classical.choice, Quot.sound, propext</p></div></details>
 </section>
-<footer>V9 proof reader &nbsp; / &nbsp; Lean 4.36.0 &nbsp; / &nbsp; <a href="#top">Back to search</a></footer></main></div>
+<footer>Residual Complexity proof reader &nbsp; / &nbsp; Lean 4.36.0 &nbsp; / &nbsp; <a href="#top">Back to search</a></footer></main></div>
 <script>
 const el=id=>document.getElementById(id),q=el('q'),kind=el('kind'),items=[...document.querySelectorAll('.result')],groups=[...document.querySelectorAll('section')];
 document.querySelector('.tools').hidden=false;

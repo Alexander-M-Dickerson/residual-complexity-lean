@@ -1,6 +1,6 @@
 # Theorem map
 
-Residual Complexity · V9 · 30 November 2026
+[Residual Complexity](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771622) · Public version on SSRN · 30 November 2026
 
 Each heading links to the offline reader. Download the [PDF](report/verification.pdf) and [HTML](START_HERE.html) to use their internal links. Source line numbers below refer to the Lean modules. The [index](declarations.json) includes the printed types. Names below omit the common namespace `ResidualComplexity`.
 
@@ -8,7 +8,7 @@ Each heading links to the offline reader. Download the [PDF](report/verification
 
 For standardized signals, the sum of the individual R² values is at most the largest signal covariance eigenvalue times the joint R². The proof includes the intercept and allows collinear signals.
 
-V9 PDF pp. 5, 20–21. Supplement p. 2.
+Paper PDF pp. 5, 20–21. Supplement p. 2.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -39,7 +39,7 @@ V9 PDF pp. 5, 20–21. Supplement p. 2.
 
 A finite Sharpe cap controls all portfolios, including those with zero variance. Uniform caps control one infinite sequence of premia. A separate theorem constructs portfolios when no cap exists.
 
-V9 PDF pp. 5–7, 21. Supplement p. 3.
+Paper PDF pp. 5–7, 21. Supplement p. 3.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -73,7 +73,7 @@ V9 PDF pp. 5–7, 21. Supplement p. 3.
 
 Choose the predictors before drawing the coefficients. The maximum fraction of expected predictive variance explained equals the sum of the leading eigenvalues divided by the trace. We average the variances before dividing.
 
-V9 PDF pp. 8–10, 21. Supplement p. 4.
+Paper PDF pp. 8–10, 21. Supplement p. 4.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -130,7 +130,7 @@ V9 PDF pp. 8–10, 21. Supplement p. 4.
 
 With positive isotropic scale, principal components attain the maximum. If average signal variance is bounded away from zero and the largest eigenvalue is bounded, predictors of sublinear rank explain a vanishing fraction of expected predictive variance. The result for unequal prior variances uses a bound on total predictability.
 
-V9 PDF pp. 10–11, 27–28. Supplement p. 5.
+Paper PDF pp. 10–11, 27–28. Supplement p. 5.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -158,7 +158,7 @@ V9 PDF pp. 10–11, 27–28. Supplement p. 5.
 
 The test expectation holds the true and fitted coefficients fixed. Consistency of OLS uses a joint limit for the sample Gram matrix and response moments. That law of large numbers is an input.
 
-V9 PDF pp. 13–14, 21. Supplement p. 6.
+Paper PDF pp. 13–14, 21. Supplement p. 6.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -174,7 +174,7 @@ V9 PDF pp. 13–14, 21. Supplement p. 6.
 
 The ridge cross term and centered quadratic term vanish in probability under the stated moments. The normalized mixed trace limit is assumed. Strict inequalities use additional nondegeneracy.
 
-V9 PDF pp. 14, 21. Supplement p. 7.
+Paper PDF pp. 14, 21. Supplement p. 7.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -212,7 +212,7 @@ V9 PDF pp. 14, 21. Supplement p. 7.
 
 A uniform positive lower bound on the observed eigenvalues suffices to control the inverse-weighted trace. In the paired example, small cross covariances still account for a positive fraction of expected predictive variance.
 
-V9 PDF pp. 28–29. Supplement p. 8.
+Paper PDF pp. 28–29. Supplement p. 8.
 
 | Name | Kind | Source |
 |---|---|---|
@@ -226,7 +226,7 @@ V9 PDF pp. 28–29. Supplement p. 8.
 
 The spectral limits hold at each fixed rank. Growing ranks require separate bounds. Optimal timing is a separate calculation over square-integrable exposures. The kernel limit, market spanning and numerical calibrations remain outside Lean.
 
-V9 PDF pp. 12, 29–32. Supplement p. 9.
+Paper PDF pp. 12, 29–32. Supplement p. 9.
 
 | Name | Kind | Source |
 |---|---|---|

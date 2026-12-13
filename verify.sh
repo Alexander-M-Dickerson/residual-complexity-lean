@@ -185,4 +185,4 @@ grep -Fxq 'PASS  141 theorems, 21 definitions, 6 import tests. Standard axioms o
   die 'Missing proof confirmation in this run.' 6
 cd "$root"
 integrity
-echo 'VERIFIED  141 theorems in the V9 supplement under their stated hypotheses.'
+echo 'VERIFIED  141 theorems in the Residual Complexity supplement under their stated hypotheses.'

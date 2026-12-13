@@ -1,6 +1,6 @@
 # Residual Complexity
 
-**Lean 4 mathematical supplement · V9 · 30 November 2026**
+**Lean 4 mathematical supplement · [Public version on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771622) · 30 November 2026**
 
 [Read the verification PDF](report/verification.pdf) · [Download the offline reader](START_HERE.html) · [Browse the theorem map](THEOREMS.md) · [Run the proofs](ONBOARDING.md)
 
@@ -23,7 +23,7 @@ Run one command in the folder containing this file.
 Wait for exit code zero and the final line
 
 ```text
-VERIFIED  141 theorems in the V9 supplement under their stated hypotheses.
+VERIFIED  141 theorems in the Residual Complexity supplement under their stated hypotheses.
 ```
 
 The [Lean runner](lean/Recheck.lean) checks 141 theorems, 21 definitions, 18 associated helpers and six files with 65 applications and formula tests. Counts include intermediate results. No AI, editor, Python installation or account is needed to run Lean.

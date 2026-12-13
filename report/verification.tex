@@ -8,7 +8,7 @@
 \definecolor{light}{HTML}{E8F4F0}
 \definecolor{mid}{HTML}{435C6B}
 \usepackage[colorlinks,linkcolor=bay,urlcolor=bay,pdftitle={Residual Complexity | Mathematical supplement},
-pdfauthor={},pdfsubject={Lean proofs for V9, 30 November 2026},bookmarksopen]{hyperref}
+pdfauthor={},pdfsubject={Lean proofs for the public version of Residual Complexity on SSRN, 30 November 2026},bookmarksopen]{hyperref}
 \pdfinfoomitdate=1
 \pdftrailerid{}
 \pdfsuppressptexinfo=15
@@ -28,7 +28,7 @@ pdfauthor={},pdfsubject={Lean proofs for V9, 30 November 2026},bookmarksopen]{hy
 \newcommand{\route}[2]{\par\vfill{\color{bay}\rule{\linewidth}{.6pt}}\par
 {\small\sffamily\color{mid}#1}\par{\small\raggedright #2\par}}
 \makeatletter
-\def\ps@paper{\def\@oddhead{\sffamily\small\color{mid}RESIDUAL COMPLEXITY\hfil V9\quad/\quad MATHEMATICAL SUPPLEMENT}
+\def\ps@paper{\def\@oddhead{\sffamily\small\color{mid}RESIDUAL COMPLEXITY\hfil LEAN 4 MATHEMATICAL SUPPLEMENT}
 \def\@oddfoot{\sffamily\small\color{mid}\hyperref[start]{Contents}\qquad\hyperref[run]{Run the proofs}\hfil\thepage}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \makeatother
@@ -39,7 +39,7 @@ pdfauthor={},pdfsubject={Lean proofs for V9, 30 November 2026},bookmarksopen]{hy
 {\color{bay}\rule{\linewidth}{2pt}}\par\vspace{14pt}
 {\fontsize{31}{35}\selectfont\bfseries Residual Complexity}\par
 {\Large\sffamily Population prediction and timing returns}\par
-{\sffamily\color{mid}Lean 4 supplement to the manuscript and Internet Appendix of 30 November 2026}
+{\sffamily\color{mid}Lean 4 supplement to the \href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771622}{public version on SSRN} and its Internet Appendix\\30 November 2026}
 \bigskip
 
 Suppose we choose a few linear combinations of signals before we know the coefficients of the full model. The largest fraction of expected predictive variance we can explain equals the sum of the leading eigenvalues of the predictive covariance matrix divided by its trace. We prove attainment, allow for ties and study the limit as the number of signals increases.
@@ -59,9 +59,9 @@ For traded assets, a uniform bound on Sharpe ratios relates squared risk premia 
 \entry{bulk}{Remark IA.3 and timing examples\quad Spectral limits and optimal timing}
 \entry{run}{Checking the proofs and reading the evidence}
 
-\route{Reader edition \quad / \quad 13 December 2026}{The offline reader includes the Lean statements and proof sources. Page references to V9 count the cover as PDF page 1. Printed pages 1--20 are PDF pages 2--21. The appendix cover is PDF page 22 and IA-1 starts on PDF page 23.}
+\route{Reader edition \quad / \quad 13 December 2026}{The offline reader includes the Lean statements and proof sources. Page references to the paper count the cover as PDF page 1. Printed pages 1--20 are PDF pages 2--21. The appendix cover is PDF page 22 and IA-1 starts on PDF page 23.}
 
-\folio{overlap}{LEMMA 1 \quad / \quad V9 pp. 5, 20--21}{Individual and joint regressions}
+\folio{overlap}{LEMMA 1 \quad / \quad Paper pp. 5, 20--21}{Individual and joint regressions}
 Let $Y$ have positive, finite variance. Each signal $S_i$ has a finite second moment.
 Let $\widehat Y$ be the population fit on the signals and an intercept. Write $\Psi$ for the signal covariance matrix, $L$ for its largest eigenvalue and $R^2=\Var(\widehat Y)/\Var(Y)$. For any positive number of signals,
 \[
@@ -86,7 +86,7 @@ If $c=0$ the first bound is immediate. Otherwise cancel $\|c\|^2$. Orthogonal pr
 \note{\textbf{Counting informative signals.} If $R^2>0$ and $\theta>0$, at most $L/\theta$ standardized signals can each explain a fraction $\theta$ or more of the joint explained variance. With zero joint fit a relative threshold has no content.}
 \route{Lean \quad / \quad Centered, Spectral}{\name{population_redundancy}, \name{standardized_share}, \name{signal_count} and \name{orthogonal_shares}. For orthonormal signals the individual coefficients of determination sum to the joint coefficient.}
 
-\folio{premia}{PROPOSITION 1 \quad / \quad V9 pp. 5--7, 21}{Risk premia and singular covariance}
+\folio{premia}{PROPOSITION 1 \quad / \quad Paper pp. 5--7, 21}{Risk premia and singular covariance}
 Let $\mu$ and $C$ be the mean vector and covariance matrix of excess returns. All real portfolio weights are available. A finite Sharpe cap $r\ge0$ is equivalent to
 \[
      (w^\top\mu)^2\le r^2 w^\top Cw\qquad\text{for every }w.
@@ -114,7 +114,7 @@ If at least a fraction $\delta>0$ of the assets have absolute premia at least as
 \note{Without a uniform cap, portfolios can be scaled to make their means diverge and their variances tend to zero. This construction uses unrestricted scaling of excess returns.}
 \route{Lean \quad / \quad Returns, Centered, BoundaryChecks}{\name{ordinary_sharpe_iff}, \name{sharpe_cases}, \name{premium_bound_of_sup}, \name{infinite_premia}, \name{premium_spike} and \name{unbounded_sharpe_sequence}. A pricing-kernel implication uses a nonzero kernel mean.}
 
-\folio{best}{PROPOSITION 2 \quad / \quad V9 pp. 8--10, 21}{Optimal fixed predictors}
+\folio{best}{PROPOSITION 2 \quad / \quad Paper pp. 8--10, 21}{Optimal fixed predictors}
 A simple model uses $V^\top S$ for a fixed full-column-rank $P\times K$ matrix $V$, with $0\le K\le P$. Signals are centered. Evaluate every coefficient draw under the same signal law. We integrate under the product of the signal and coefficient laws. Write
 \[
  \Psi=\E[SS^\top]>0,\quad B=\E[\beta\beta^\top],\quad
@@ -140,7 +140,7 @@ At a tie choose any compatible orthonormal eigenbasis. Along any admissible sequ
 \note{An invertible change of signal coordinates accompanied by the inverse change of coefficients preserves the spectrum. A rule that selects $V$ after observing $\beta$ solves a different optimization problem.}
 \route{Lean \quad / \quad VarianceShare, ApproximationOLS, Approximation, Limits}{\name{varianceShare_maximum}, \name{ols_captured_variance}, \name{realize_predictor_space}, \name{predictive_spectrum_invariant} and \name{best_limit_iff}.}
 
-\folio{prior}{COROLLARY 1 AND REMARK IA.1 \quad / \quad V9 pp. 10--11, 21, 27--28}{Restrictions on small models}
+\folio{prior}{COROLLARY 1 AND REMARK IA.1 \quad / \quad Paper pp. 10--11, 21, 27--28}{Restrictions on small models}
 Suppose $B=(b_P/P)I$ with $b_P>0$. This is the second-moment restriction in equation (2). It suffices for the population result. The distribution of coefficients need not be Gaussian.
 
 \sub{Optimality of principal components}
@@ -163,7 +163,7 @@ If total predictability is bounded away from zero and rank is sublinear, the max
 
 \route{Lean \quad / \quad Corollary, Principal, Heterogeneous}{\name{isotropic_maximum}, \name{principal_attains}, \name{isotropic_limit}, \name{heterogeneous_bounds}, \name{heterogeneous_trace_rate} and \name{heterogeneous_limit}.}
 
-\folio{ridge}{PROPOSITION 3 \quad / \quad V9 pp. 13--14, 21}{Expected test returns and estimation}
+\folio{ridge}{PROPOSITION 3 \quad / \quad Paper pp. 13--14, 21}{Expected test returns and estimation}
 For a new observation write
 \[
  R=m+f^\top\gamma+u^\top\beta+\varepsilon .
@@ -187,7 +187,7 @@ The law of large numbers for those moments remains an input. For the usual deriv
 
 \route{Lean \quad / \quad Timing, Ridge}{\name{test_affine_score}, \name{ols_consistency} and \name{simple_score_limit}. The limit of the sum uses \name{hybrid_score_limit}.}
 
-\folio{limit}{PROPOSITION 3 \quad / \quad V9 pp. 14, 21}{Concentration and strict bounds}
+\folio{limit}{PROPOSITION 3 \quad / \quad Paper pp. 14, 21}{Concentration and strict bounds}
 Write $X$ for the matrix of residual training signals and $\eta$ for the remaining response, including the intercept. Set $A=X^\top X/T$ and $D=(zI+A)^{-1}$ with fixed $z>0$. From the fitted ridge coefficients Lean derives
 \[
  \hat\beta^\top\Psi\beta
@@ -214,7 +214,7 @@ Then the residual score tends to $b_*\nu$. The expected return on the combined p
 \note{For strict bounds set $p=\tr(\Psi)/P\to\psi$, $x=\tr(A\Psi)/P$ and $y=\tr(A^2\Psi)/P$. If $p,x\ge a>0$ and $zx+y,zp+x\le k$ on events of probability uniformly bounded below, the score and the oracle shortfall have positive limits. This proves $0<b_*\nu<b_*\psi$ conditionally.}
 \route{Lean \quad / \quad Ridge, RidgeMoment, RidgeBounds}{\name{ridge_return_of_trace} and \name{ridge_trace_strict}. The mixed trace convergence and the event hypotheses must be established for the chosen training law.}
 
-\folio{block}{REMARK IA.2 \quad / \quad V9 pp. 28--29}{Observed and omitted signals}
+\folio{block}{REMARK IA.2 \quad / \quad Paper pp. 28--29}{Observed and omitted signals}
 Partition the signal covariance into an observed block $A$, a cross block $B$ and an omitted block $C$. Under isotropy and with $A$ invertible, the population fraction of expected predictive variance explained is
 \[
  s=\frac{\tr A+\tr(B^\top A^{-1}B)}{\tr\Psi}.
@@ -241,7 +241,7 @@ Each growing prefix has limiting spectral law with equal mass at zero and one. I
 
 \route{Lean \quad / \quad Extensions}{\name{inverse_weighted_trace}, \name{observed_block_limit}, \name{positive_pair} and \name{small_cross_large_projection}. The equal-loading example is treated separately in \name{common_factor_limit}.}
 
-\folio{bulk}{REMARK IA.3 AND TIMING EXAMPLES \quad / \quad V9 pp. 12, 29--32}{Spectral limits and optimal timing}
+\folio{bulk}{REMARK IA.3 AND TIMING EXAMPLES \quad / \quad Paper pp. 12, 29--32}{Spectral limits and optimal timing}
 Suppose the ordered covariance eigenvalues, divided by a common scale $c_P$, tend to $\kappa_j$ for each fixed $j$. Divide the trace by the same scale. If its limit $M$ is finite and strictly positive, then for each fixed rank $K$ the maximum fraction of expected predictive variance explained under isotropy satisfies
 \[
   s_K\longrightarrow \frac{\sum_{j\le K}\kappa_j}{M}.
